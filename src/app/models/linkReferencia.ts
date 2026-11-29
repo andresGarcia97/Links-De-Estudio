@@ -577,12 +577,12 @@ export const EJECUCION_REF = new Map<string, Referencia>([
 
 export const CONOCIMIENTO_EMPIRICO_KEY = 'Empirico';
 export const CONOCIMIENTO_EMPIRICO_REF = new Map<string, Referencia>([
-    [Keys.CONOCIMIENTOS_EMPIRICOS_CRISTALES_ROTOS, new Referencia('https://lamenteesmaravillosa.com/la-teoria-las-ventanas-rotas/', 'Cristales rotos ó Ventanas rotas', CONOCIMIENTO_EMPIRICO_KEY, 'Cristales rotos', '', '2026/04/18')
+    [Keys.CONOCIMIENTOS_EMPIRICOS_CRISTALES_ROTOS, new Referencia('https://lamenteesmaravillosa.com/la-teoria-las-ventanas-rotas/', 'Cristales rotos ó Ventanas rotas', CONOCIMIENTO_EMPIRICO_KEY, 'Cristales rotos', '2021/04/17', '2026/04/18')
         .addRelatedItems(Keys.CALIDAD_CLEAN_CODE)
     ],
-    [Keys.CONOCIMIENTOS_EMPIRICOS_TIPOS_PROGRAMADORES, new Referencia('https://stevenbenner.com/2010/07/the-5-types-of-programmers/', 'Tipos de programadores', CONOCIMIENTO_EMPIRICO_KEY, 'Programadores')],
-    [Keys.CONOCIMIENTOS_EMPIRICOS_MULTI_TASKING, new Referencia('https://www.nationalgeographicla.com/ciencia/2022/11/como-nos-afecta-el-multitasking-3-efectos-de-la-multitarea', 'Pros y Contras del Multitasking', CONOCIMIENTO_EMPIRICO_KEY, 'Multitarea', '', '2025/07/08')],
-    [Keys.CONOCIMIENTOS_EMPIRICOS_PASTA_THEORY, new Referencia('https://www.techtarget.com/it-infrastructure/tip/Fix-spaghetti-code-and-other-pasta-theory-antipatterns', 'Teoria de la pasta', CONOCIMIENTO_EMPIRICO_KEY, 'Código como pasta')
+    [Keys.CONOCIMIENTOS_EMPIRICOS_TIPOS_PROGRAMADORES, new Referencia('https://stevenbenner.com/2010/07/the-5-types-of-programmers/', 'Tipos de programadores', CONOCIMIENTO_EMPIRICO_KEY, 'Programadores', '2021/04/18')],
+    [Keys.CONOCIMIENTOS_EMPIRICOS_MULTI_TASKING, new Referencia('https://www.nationalgeographicla.com/ciencia/2022/11/como-nos-afecta-el-multitasking-3-efectos-de-la-multitarea', 'Pros y Contras del Multitasking', CONOCIMIENTO_EMPIRICO_KEY, 'Multitarea', '2021/05/24', '2025/07/08')],
+    [Keys.CONOCIMIENTOS_EMPIRICOS_PASTA_THEORY, new Referencia('https://www.techtarget.com/it-infrastructure/tip/Fix-spaghetti-code-and-other-pasta-theory-antipatterns', 'Teoria de la pasta', CONOCIMIENTO_EMPIRICO_KEY, 'Código como pasta', '2022/07/17')
         .addRelatedItems(Keys.ANALISIS_COHESERS_DECOUPLERS)
         .addMoreReferences('https://www.evozon.com/where-pasta-and-programming-meet/')
     ],
@@ -625,19 +625,19 @@ export const CONOCIMIENTO_EMPIRICO_REF = new Map<string, Referencia>([
 
 export const CONOCIMIENTO_PSICOLOGICO_KEY = 'Psicologico';
 export const CONOCIMIENTO_PSICOLOGICO_REF = new Map<string, Referencia>([
-    [Keys.CONOCIMIENTOS_PSICOLOGICOS_STATUS_QUO, new Referencia('https://psicologiaymente.com/social/sesgo-statu-quo/', 'Status Quo', CONOCIMIENTO_PSICOLOGICO_KEY, 'Status Quo', '', '2025/07/08')],
-    [Keys.CONOCIMIENTOS_PSICOLOGICOS_COSTO_HUNDIDO, new Referencia('https://psicologiaymente.com/psicologia/falacia-costo-hundido/', 'Falacia del costo hundido', CONOCIMIENTO_PSICOLOGICO_KEY, 'Costo Hundido', '', '2026/04/18')
+    [Keys.CONOCIMIENTOS_PSICOLOGICOS_STATUS_QUO, new Referencia('https://psicologiaymente.com/social/sesgo-statu-quo/', 'Status Quo', CONOCIMIENTO_PSICOLOGICO_KEY, 'Status Quo', '2021/04/24', '2025/07/08')],
+    [Keys.CONOCIMIENTOS_PSICOLOGICOS_COSTO_HUNDIDO, new Referencia('https://psicologiaymente.com/psicologia/falacia-costo-hundido/', 'Falacia del costo hundido', CONOCIMIENTO_PSICOLOGICO_KEY, 'Costo Hundido', '2021/04/24', '2026/04/18')
         .addRelatedItems(Keys.REFACTORING_REWRITE_TRAP)
     ],
-    [Keys.CONOCIMIENTOS_PSICOLOGICOS_SESGOS_COGNITIVOS, new Referencia('https://www.brainvestigations.com/neurociencia/sesgo-cognitivo-negocios/', 'Algunos Sesgos cognitivos', CONOCIMIENTO_PSICOLOGICO_KEY, 'Sesgos Cognitivos', '', '2026/11/01')
+    [Keys.CONOCIMIENTOS_PSICOLOGICOS_SESGOS_COGNITIVOS, new Referencia('https://www.brainvestigations.com/neurociencia/sesgo-cognitivo-negocios/', 'Algunos Sesgos cognitivos', CONOCIMIENTO_PSICOLOGICO_KEY, 'Sesgos Cognitivos', '2021/05/01', '2026/11/01')
         .addRelatedItems(Keys.TESTING_GRAFOS_CAUSA_EFECTO, Keys.OBSERVABILIDAD_CORRELATION_CAUSATION, Keys.REQUISITOS_REQUIREMENTS_ENGINEERING)
         .addMoreReferences('https://jcduran.es/que-es-la-falacia-causa-falsa/', 'https://psicologiaymente.com/inteligencia/sesgos-cognitivos-efecto-psicologico')
     ],
-    [Keys.CONOCIMIENTOS_PSICOLOGICOS_PREJUICIOS, new Referencia('https://www.boream.com/insights/sesgos-cognitivos-y-prejuicios-en-los-procesos-de-diseno-de-interfaz-como-combatirlos', 'Prejuicios', CONOCIMIENTO_PSICOLOGICO_KEY, 'Prejuicios')],
-    [Keys.CONOCIMIENTOS_PSICOLOGICOS_MAXWELL_CURVE, new Referencia('https://www.scrumnetwork.com/blog/scrum-no-te-apresures-no-te-detengas', 'La curva de Maxwell', CONOCIMIENTO_PSICOLOGICO_KEY, 'Curva de Maxwell', '', '2024/04/16')],
-    [Keys.CONOCIMIENTOS_PSICOLOGICOS_DUNNIN_KRUGGER, new Referencia('https://www.awenpsicologia.com/efecto-dunning-kruger/', 'Efecto Dunning-Kruger', CONOCIMIENTO_PSICOLOGICO_KEY, 'Dunning-Kruger')],
-    [Keys.CONOCIMIENTOS_PSICOLOGICOS_REFORZAMIENTO_SKINNER, new Referencia('https://psicologiaymente.com/psicologia/teoria-reforzamiento-skinner', 'Reforzamiento de conductas', CONOCIMIENTO_PSICOLOGICO_KEY, 'Reforzamiento')],
-    [Keys.CONOCIMIENTOS_PSICOLOGICOS_AVESTRUZ, new Referencia('https://www.baeldung.com/cs/ostrich-algorithm', 'Algoritmo del Avestruz', CONOCIMIENTO_PSICOLOGICO_KEY, 'Avestruz', '', '2025/01/18')
+    [Keys.CONOCIMIENTOS_PSICOLOGICOS_PREJUICIOS, new Referencia('https://www.boream.com/insights/sesgos-cognitivos-y-prejuicios-en-los-procesos-de-diseno-de-interfaz-como-combatirlos', 'Prejuicios', CONOCIMIENTO_PSICOLOGICO_KEY, 'Prejuicios', '2021/12/17')],
+    [Keys.CONOCIMIENTOS_PSICOLOGICOS_MAXWELL_CURVE, new Referencia('https://www.scrumnetwork.com/blog/scrum-no-te-apresures-no-te-detengas', 'La curva de Maxwell', CONOCIMIENTO_PSICOLOGICO_KEY, 'Curva de Maxwell', '2021/06/14', '2024/04/16')],
+    [Keys.CONOCIMIENTOS_PSICOLOGICOS_DUNNIN_KRUGGER, new Referencia('https://www.awenpsicologia.com/efecto-dunning-kruger/', 'Efecto Dunning-Kruger', CONOCIMIENTO_PSICOLOGICO_KEY, 'Dunning-Kruger', '2022/02/09')],
+    [Keys.CONOCIMIENTOS_PSICOLOGICOS_REFORZAMIENTO_SKINNER, new Referencia('https://psicologiaymente.com/psicologia/teoria-reforzamiento-skinner', 'Reforzamiento de conductas', CONOCIMIENTO_PSICOLOGICO_KEY, 'Reforzamiento', '2022/05/03')],
+    [Keys.CONOCIMIENTOS_PSICOLOGICOS_AVESTRUZ, new Referencia('https://www.baeldung.com/cs/ostrich-algorithm', 'Algoritmo del Avestruz', CONOCIMIENTO_PSICOLOGICO_KEY, 'Avestruz', '2021/12/17', '2025/01/18')
         .addRelatedItems(Keys.EJECUCION_DEAD_LOCKS, Keys.HARDWARE_OPERATIVE_SYSTEM)
     ],
     [Keys.CONOCIMIENTOS_PSICOLOGICOS_BOILING_FROG, new Referencia('https://www.linkedin.com/pulse/boiling-frog-syndrome-suyash-jaju/', 'Sindrome de la Rana Hervida', CONOCIMIENTO_PSICOLOGICO_KEY, 'Rana Hervida', '2024/04/16')],
@@ -648,19 +648,19 @@ export const CONOCIMIENTO_PSICOLOGICO_REF = new Map<string, Referencia>([
 
 export const LEYES_KEY = 'Leyes';
 export const LEYES_REF = new Map<string, Referencia>([
-    [Keys.LEYES_SILVER_BULLETS, new Referencia('https://gist.github.com/esparta/582e43af7b803e0aaf69', 'Balas de Plata', LEYES_KEY, 'Balas de Plata', '', '2024/07/14')],
-    [Keys.LEYES_LEHMAN, new Referencia('https://medium.com/@cartontabla/las-leyes-de-lehman-b57c623c3404', 'Leyes de Lehman - Evolución del software', LEYES_KEY, 'Leyes de Lehman', '', '2024/09/22')],
-    [Keys.LEYES_CONWAY, new Referencia('https://www.javiergarzas.com/2015/06/conway.html', 'Ley de Conway', LEYES_KEY, 'Ley de Conway')
+    [Keys.LEYES_SILVER_BULLETS, new Referencia('https://gist.github.com/esparta/582e43af7b803e0aaf69', 'Balas de Plata', LEYES_KEY, 'Balas de Plata', '2021/03/29', '2024/07/14')],
+    [Keys.LEYES_LEHMAN, new Referencia('https://medium.com/@cartontabla/las-leyes-de-lehman-b57c623c3404', 'Leyes de Lehman - Evolución del software', LEYES_KEY, 'Leyes de Lehman', '2021/03/29', '2024/09/22')],
+    [Keys.LEYES_CONWAY, new Referencia('https://www.javiergarzas.com/2015/06/conway.html', 'Ley de Conway', LEYES_KEY, 'Ley de Conway', '2021/04/04')
         .addRelatedItems(Keys.PEOPLE_LANGUAGE_UBICUOS)
     ],
-    [Keys.LEYES_MURPHY, new Referencia('https://www.caracteristicas.co/ley-de-murphy/', 'Ley de Murphy', LEYES_KEY, 'Ley de Murphy')],
-    [Keys.LEYES_PENDULO, new Referencia('http://www.grupocrece.es/blog/Psicolog%C3%ADala-ley-del-pndulo-en-psicologa', 'Ley del pendulo', LEYES_KEY, 'Ley del pendulo')],
-    [Keys.LEYES_HYRUM, new Referencia('https://thebootstrappedfounder.com/hyrums-law/', 'Ley de Hyrum', LEYES_KEY, 'Ley de Hyrum')],
-    [Keys.LEYES_LEBLANC, new Referencia('https://www.quora.com/What-resources-could-I-read-about-Leblancs-law', 'Ley de Leblanc', LEYES_KEY, 'Ley de Leblanc´s', '', '2026/07/25')
+    [Keys.LEYES_MURPHY, new Referencia('https://www.caracteristicas.co/ley-de-murphy/', 'Ley de Murphy', LEYES_KEY, 'Ley de Murphy', '2021/04/04')],
+    [Keys.LEYES_PENDULO, new Referencia('http://www.grupocrece.es/blog/Psicolog%C3%ADala-ley-del-pndulo-en-psicologa', 'Ley del pendulo', LEYES_KEY, 'Ley del pendulo', '2021/07/14')],
+    [Keys.LEYES_HYRUM, new Referencia('https://thebootstrappedfounder.com/hyrums-law/', 'Ley de Hyrum', LEYES_KEY, 'Ley de Hyrum', '2022/05/27')],
+    [Keys.LEYES_LEBLANC, new Referencia('https://www.quora.com/What-resources-could-I-read-about-Leblancs-law', 'Ley de Leblanc', LEYES_KEY, 'Ley de Leblanc´s', '2022/06/04', '2026/07/25')
         .addRelatedItems(Keys.CONOCIMIENTOS_EMPIRICOS_BOYS_SCOUTS, Keys.REFACTORING_REWRITE_TRAP)
         .addMoreReferences('https://www.karllhughes.com/posts/five-takeaways-from-clean-code-a-handbook-of-agile-software-craftsmanship')
     ],
-    [Keys.LEYES_INTERNET, new Referencia('https://www.bbc.com/mundo/noticias-46102313.amp', 'Conductas en internet', LEYES_KEY, 'Leyes En Internet')],
+    [Keys.LEYES_INTERNET, new Referencia('https://www.bbc.com/mundo/noticias-46102313.amp', 'Conductas en internet', LEYES_KEY, 'Leyes En Internet', '2022/06/16')],
     [Keys.LEYES_PARETO, new Referencia('https://www.becas-santander.com/es/blog/ley-de-pareto.html', 'Ley de Pareto', LEYES_KEY, 'Ley de Pareto', '2023/02/04')],
     [Keys.LEYES_BROOKS, new Referencia('https://www.genbeta.com/desarrollo/ley-brooks-desarrollo-software-clasico-profesion-que-habria-hecho-imposible-linux/amp', 'Ley de Brooks', LEYES_KEY, 'Ley de Brooks', '2023/03/24')],
     [Keys.LEYES_MOORE_AND_WIRTH, new Referencia('https://blogs.uoc.edu/informatica/la-ley-de-wirth-la-ley-de-moore-inversa-del-software/', 'Ley de Moore & Ley de Wirth', LEYES_KEY, 'Moore & Wirth', '2023/07/04')],
@@ -694,18 +694,18 @@ export const LEYES_REF = new Map<string, Referencia>([
 
 export const CONTENEDORES_KEY = 'Contenedores';
 export const CONTAINERS_REF = new Map<string, Referencia>([
-    [Keys.CONTENEDORES_LXC, new Referencia('https://earthly.dev/blog/lxc-vs-docker/', 'Linux Containers', CONTENEDORES_KEY, 'Linux Containers', '', '2024/04/06')],
-    [Keys.CONTENEDORES_DOCKER, new Referencia('https://www.xataka.com/otros/docker-a-kubernetes-entendiendo-que-contenedores-que-mayores-revoluciones-industria-desarrollo', '¿ Que es Docker ?', CONTENEDORES_KEY, 'Docker')],
-    [Keys.CONTENEDORES_IMAGES, new Referencia('https://clouding.io/hc/es/articles/360010283060-Trabajando-con-im%C3%A1genes-en-Docker', '¿ Que es una imagen ?', CONTENEDORES_KEY, 'Imagenes', '', '2026/03/18')],
-    [Keys.CONTENEDORES_CONTAINERS, new Referencia('https://aws.amazon.com/es/what-is/containerization/', '¿ Que es un contenedor ?', CONTENEDORES_KEY, 'Contenedores', '', '2026/03/24')
+    [Keys.CONTENEDORES_LXC, new Referencia('https://earthly.dev/blog/lxc-vs-docker/', 'Linux Containers', CONTENEDORES_KEY, 'Linux Containers', '2022/05/13', '2024/04/06')],
+    [Keys.CONTENEDORES_DOCKER, new Referencia('https://www.xataka.com/otros/docker-a-kubernetes-entendiendo-que-contenedores-que-mayores-revoluciones-industria-desarrollo', '¿ Que es Docker ?', CONTENEDORES_KEY, 'Docker', '2021/01/28')],
+    [Keys.CONTENEDORES_IMAGES, new Referencia('https://clouding.io/hc/es/articles/360010283060-Trabajando-con-im%C3%A1genes-en-Docker', '¿ Que es una imagen ?', CONTENEDORES_KEY, 'Imagenes', '2021/05/01', '2026/03/18')],
+    [Keys.CONTENEDORES_CONTAINERS, new Referencia('https://aws.amazon.com/es/what-is/containerization/', '¿ Que es un contenedor ?', CONTENEDORES_KEY, 'Contenedores', '2021/05/01', '2026/03/24')
         .addRelatedItems(Keys.REFACTORING_MODERNIZATION_LEGACY)
         .addMoreReferences('Keys.https://aulasoftwarelibre.github.io/taller-de-docker/containers/')
     ],
-    [Keys.CONTENEDORES_VOLUMES, new Referencia('https://www.josedomingo.org/pledin/2016/05/gestion-del-almacenamiento-en-docker', '¿ Que es un volumen ?', CONTENEDORES_KEY, 'Volumenes')],
+    [Keys.CONTENEDORES_VOLUMES, new Referencia('https://www.josedomingo.org/pledin/2016/05/gestion-del-almacenamiento-en-docker', '¿ Que es un volumen ?', CONTENEDORES_KEY, 'Volumenes', '2021/05/01')],
     [Keys.CONTENEDORES_REDES, new Referencia('https://docs.docker.com/network/', 'Redes en Docker', CONTENEDORES_KEY, 'Redes', '2024/04/06', '2025/03/09')],
-    [Keys.CONTENEDORES_FILE, new Referencia('https://docs.docker.com/develop/develop-images/dockerfile_best-practices/', 'Construcción de imagenes', CONTENEDORES_KEY, 'Docker File')],
+    [Keys.CONTENEDORES_FILE, new Referencia('https://docs.docker.com/develop/develop-images/dockerfile_best-practices/', 'Construcción de imagenes', CONTENEDORES_KEY, 'Docker File', '2021/05/01')],
     [Keys.CONTENEDORES_DOCKER_COMPOSE, new Referencia('https://docs.docker.com/compose/intro/features-uses/', 'Orquestación con Docker Compose', CONTENEDORES_KEY, 'Docker Compose', '2024/04/06', '2025/03/10')],
-    [Keys.CONTENEDORES_KUBERNETES, new Referencia('https://kubernetes.io/es/docs/concepts/overview/what-is-kubernetes/', 'Kubernetes', CONTENEDORES_KEY, 'Kubernetes', '', '2025/04/02')
+    [Keys.CONTENEDORES_KUBERNETES, new Referencia('https://kubernetes.io/es/docs/concepts/overview/what-is-kubernetes/', 'Kubernetes', CONTENEDORES_KEY, 'Kubernetes', '2022/05/13', '2025/04/02')
         .addRelatedItems(Keys.NUBE_IAAS_PAAS_SAAS)
     ],
     [Keys.CONTENEDORES_ORCHESTRATION, new Referencia('https://geekflare.com/container-orchestration-software/', 'Orquestación', CONTENEDORES_KEY, 'Orquestación', '2023/07/07')],
