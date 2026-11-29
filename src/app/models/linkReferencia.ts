@@ -728,20 +728,20 @@ export const CONTAINERS_REF = new Map<string, Referencia>([
 
 export const ESTRATEGIAS_DESARROLLO_KEY = 'Estrategias-Desarrollo';
 export const ESTRATEGIAS_DESARROLLO_REF = new Map<string, Referencia>([
-    [Keys.ESTRATEGIAS_DESARROLLO_DDD, new Referencia('https://github.com/jatubio/5minutos_laravel/wiki/Resumen-sobre-DDD.-Domain-Driven-Design', 'Diseño Orientado a Dominios', ESTRATEGIAS_DESARROLLO_KEY, 'DDD', '', '2025/02/28')
+    [Keys.ESTRATEGIAS_DESARROLLO_DDD, new Referencia('https://github.com/jatubio/5minutos_laravel/wiki/Resumen-sobre-DDD.-Domain-Driven-Design', 'Diseño Orientado a Dominios', ESTRATEGIAS_DESARROLLO_KEY, 'DDD', '2021/01/10', '2025/02/28')
         .addRelatedItems(Keys.ARQUITECTURAS_IMPL_HEXAGONAL)
     ],
-    [Keys.ESTRATEGIAS_DESARROLLO_BDD, new Referencia('https://www.itdo.com/blog/que-es-bdd-behavior-driven-development/', 'Desarrollo Dirigido por Comportamiento', ESTRATEGIAS_DESARROLLO_KEY, 'BDD', '', '2025/02/02')
+    [Keys.ESTRATEGIAS_DESARROLLO_BDD, new Referencia('https://www.itdo.com/blog/que-es-bdd-behavior-driven-development/', 'Desarrollo Dirigido por Comportamiento', ESTRATEGIAS_DESARROLLO_KEY, 'BDD', '2021/02/11', '2025/02/02')
         .addRelatedItems(Keys.USER_HISTORIES_FORMATS)
     ],
-    [Keys.ESTRATEGIAS_DESARROLLO_TDD, new Referencia('https://www.paradigmadigital.com/dev/tdd-como-metodologia-de-diseno-de-software/', 'Desarrollo Dirigido por Tests', ESTRATEGIAS_DESARROLLO_KEY, 'TDD', '', '2026/08/23')
+    [Keys.ESTRATEGIAS_DESARROLLO_TDD, new Referencia('https://www.paradigmadigital.com/dev/tdd-como-metodologia-de-diseno-de-software/', 'Desarrollo Dirigido por Tests', ESTRATEGIAS_DESARROLLO_KEY, 'TDD', '2021/02/11', '2026/08/23')
         .addRelatedItems(Keys.REFACTORING_HOW, Keys.TESTING_COBERTURA)
         .addMoreReferences('https://softwarecrafters.io/javascript/tdd-test-driven-development')
     ],
-    [Keys.ESTRATEGIAS_DESARROLLO_ATDD, new Referencia('https://www.javiergarzas.com/2015/07/que-es-eso-de-atdd.html', 'Desarrollo por pruebas de aceptación', ESTRATEGIAS_DESARROLLO_KEY, 'ATDD', '', '2026/03/18')],
-    [Keys.ESTRATEGIAS_DESARROLLO_BOTTOM_UP_AND_TOP_DOWN, new Referencia('https://asana.com/es/resources/top-down-approach', 'Bottom Up & Top Down', ESTRATEGIAS_DESARROLLO_KEY, 'Enfoques Up & Down', '', '2025/02/02')],
-    [Keys.ESTRATEGIAS_DESARROLLO_TLD_TDD, new Referencia('https://medium.com/swlh/tdd-vs-tld-and-what-is-the-minimum-code-coverage-needed-f380181d3400', 'Tests al final del desarrollo', ESTRATEGIAS_DESARROLLO_KEY, 'TLD vs TDD', '', '2025/02/02')],
-    [Keys.ESTRATEGIAS_DESARROLLO_BDUF, new Referencia('https://www.freecodecamp.org/news/the-pros-and-cons-of-big-design-up-front-and-what-i-do-instead-375f00542dec/', 'Big Design Up Front', ESTRATEGIAS_DESARROLLO_KEY, 'BDUF', '', '2025/06/30')
+    [Keys.ESTRATEGIAS_DESARROLLO_ATDD, new Referencia('https://www.javiergarzas.com/2015/07/que-es-eso-de-atdd.html', 'Desarrollo por pruebas de aceptación', ESTRATEGIAS_DESARROLLO_KEY, 'ATDD', '2021/02/11', '2026/03/18')],
+    [Keys.ESTRATEGIAS_DESARROLLO_BOTTOM_UP_AND_TOP_DOWN, new Referencia('https://asana.com/es/resources/top-down-approach', 'Bottom Up & Top Down', ESTRATEGIAS_DESARROLLO_KEY, 'Enfoques Up & Down', '2021/04/04', '2025/02/02')],
+    [Keys.ESTRATEGIAS_DESARROLLO_TLD_TDD, new Referencia('https://medium.com/swlh/tdd-vs-tld-and-what-is-the-minimum-code-coverage-needed-f380181d3400', 'Tests al final del desarrollo', ESTRATEGIAS_DESARROLLO_KEY, 'TLD vs TDD', '2021/07/03', '2025/02/02')],
+    [Keys.ESTRATEGIAS_DESARROLLO_BDUF, new Referencia('https://www.freecodecamp.org/news/the-pros-and-cons-of-big-design-up-front-and-what-i-do-instead-375f00542dec/', 'Big Design Up Front', ESTRATEGIAS_DESARROLLO_KEY, 'BDUF', '2022/07/20', '2025/06/30')
         .addRelatedItems(Keys.METODOLOGIAS_CASCADA)
     ],
     [Keys.ESTRATEGIAS_DESARROLLO_SCREAMING_DESIGN, new Referencia('https://medium.com/@mubashirhussain29/the-screaming-architecture-story-08750691291f', 'Diseño a gritos', ESTRATEGIAS_DESARROLLO_KEY, 'Gritos', '2024/05/25')
@@ -765,14 +765,14 @@ export const ESTRATEGIAS_DESARROLLO_REF = new Map<string, Referencia>([
 
 export const FRAMEWORKS_KEY = 'Frameworks';
 export const FRAMEWORKS_REF = new Map<string, Referencia>([
-    [Keys.FRAMEWORKS_FRAMEWORKS, new Referencia('https://aws.amazon.com/es/what-is/framework/', '¿ Que es un framework ?', FRAMEWORKS_KEY, '¿ Que es un framework ?', '', '2026/07/04')],
+    [Keys.FRAMEWORKS_FRAMEWORKS, new Referencia('https://aws.amazon.com/es/what-is/framework/', '¿ Que es un framework ?', FRAMEWORKS_KEY, '¿ Que es un framework ?', '2021/01/14', '2026/07/04')],
     [Keys.FRAMEWORKS_CASE, new Referencia('https://www.geeksforgeeks.org/software-engineering/software-engineering-case-tool-and-its-scope/', 'Herramientas CASE', FRAMEWORKS_KEY, 'Herramientas CASE', '2025/08/02', '2026/07/04')
         .addRelatedItems(Keys.ESTRATEGIAS_DESARROLLO_SDLC)
     ],
-    [Keys.FRAMEWORKS_IOC, new Referencia('https://medium.com/all-you-need-is-clean-code/inversi%C3%B3n-de-control-principio-de-hollywood-dont-call-us-we-ll-call-you-179e9c70e3d0', 'Inversión de Control', FRAMEWORKS_KEY, 'Inversión de Control', '', '2026/07/18')
+    [Keys.FRAMEWORKS_IOC, new Referencia('https://medium.com/all-you-need-is-clean-code/inversi%C3%B3n-de-control-principio-de-hollywood-dont-call-us-we-ll-call-you-179e9c70e3d0', 'Inversión de Control', FRAMEWORKS_KEY, 'Inversión de Control', '2021/01/19', '2026/07/18')
         .addRelatedItems(Keys.PRINCIPIOS_HOLLYWOOD, Keys.PRINCIPIOS_DIP, Keys.PATRONES_DESGLOSE_GOF)
     ],
-    [Keys.FRAMEWORKS_IOD, new Referencia('https://www.arquitecturajava.com/el-patron-de-inyeccion-de-dependencia/', 'Inyección de Dependencias', FRAMEWORKS_KEY, 'Inyección Dependencias', '', '2024/06/09')
+    [Keys.FRAMEWORKS_IOD, new Referencia('https://www.arquitecturajava.com/el-patron-de-inyeccion-de-dependencia/', 'Inyección de Dependencias', FRAMEWORKS_KEY, 'Inyección Dependencias', '2021/01/19', '2024/06/09')
         .addRelatedItems(Keys.PRINCIPIOS_HOLLYWOOD, Keys.PRINCIPIOS_DIP)
     ],
     [Keys.FRAMEWORKS_SCAFFOLDING, new Referencia('https://medium.com/@srinathsrs104/scaffolding-54ac4e47e133', 'Creación automatica de codigo', FRAMEWORKS_KEY, 'Scaffolding', '2023/12/27', '2025/07/13')
@@ -864,11 +864,11 @@ export const USER_HISTORIES_REF = new Map<string, Referencia>([
 
 export const MALAS_PRACTICAS_KEY = 'Malas-Practicas';
 export const MALAS_PRACTICAS_REF = new Map<string, Referencia>([
-    [Keys.MALAS_PRACTICAS_CALLBACK_HELL, new Referencia('https://dev.to/shameel/callback-callback-hell-promise-chaining-and-asyncawait-in-javascript-120i', 'Cadena de llamados asincronos', MALAS_PRACTICAS_KEY, 'Callback Hell', '', '2025/04/05')],
-    [Keys.MALAS_PRACTICAS_CONTRA_CALIDAD, new Referencia('https://softgrade.mx/5-causas-afectan-la-calidad-software/', 'En contra de la calidad', MALAS_PRACTICAS_KEY, 'Contra la calidad', '', '2025/10/05')
+    [Keys.MALAS_PRACTICAS_CALLBACK_HELL, new Referencia('https://dev.to/shameel/callback-callback-hell-promise-chaining-and-asyncawait-in-javascript-120i', 'Cadena de llamados asincronos', MALAS_PRACTICAS_KEY, 'Callback Hell', '2021/01/13', '2025/04/05')],
+    [Keys.MALAS_PRACTICAS_CONTRA_CALIDAD, new Referencia('https://softgrade.mx/5-causas-afectan-la-calidad-software/', 'En contra de la calidad', MALAS_PRACTICAS_KEY, 'Contra la calidad', '2021/01/15', '2025/10/05')
         .addRelatedItems(Keys.AGILES_ESTIMATION_LAWS, Keys.REQUISITOS_BUSINESS_VALUE, Keys.PATRONES_GOF)
     ],
-    [Keys.MALAS_PRACTICAS_CONTRA_GESTION, new Referencia('https://asana.com/es/resources/why-projects-fail', 'En contra de la gestión', MALAS_PRACTICAS_KEY, 'Contra la gestion', '', '2026/07/13')
+    [Keys.MALAS_PRACTICAS_CONTRA_GESTION, new Referencia('https://asana.com/es/resources/why-projects-fail', 'En contra de la gestión', MALAS_PRACTICAS_KEY, 'Contra la gestion', '2021/01/15', '2026/07/13')
         .addRelatedItems(Keys.TESTING_TRIANGULO, Keys.PEOPLE_GESTION_EXPECTATIVAS)
         .addMoreReferences('https://www.pwc.com/my/en/perspective/workforce/190724-the-rise-of-value-management-office.html')
     ],
@@ -1097,6 +1097,10 @@ export const APIS_REF = new Map<string, Referencia>([
     [Keys.APIS_HTTP_METHODS, new Referencia('https://newsletter.systemdesignclassroom.com/p/a-survival-kit-to-beat-apis-interview', 'Metodos HTTP', APIS_KEY, 'Metodos HTTP', '2026/09/28')
         .addRelatedItems(Keys.PERSISTENCY_CRUD, Keys.SECURITY_AUTHENTICATION_WAYS, Keys.VERSIONAMIENTO_VERSIONAMIENTO, Keys.PERSISTENCY_ADVANCED_UPSERT, Keys.BUILD_SINTAXIS_SEMANTICA)
         .addMoreReferences('https://escueladeprogramacion.net/blog/el-nuevo-metodo-http-query-rfc-10008-guia-de-implementacion')
+    ],
+    [Keys.APIS_HTTP_HEADERS, new Referencia('https://blog.postman.com/what-are-http-headers/', 'Headers HTTP', APIS_KEY, 'Headers HTTP', '2026/11/29')
+        .addRelatedItems(Keys.SECURITY_AUTHENTICATION_WAYS, Keys.META_ESTRUCTURAS_SERIALIZATION_FORMATS, Keys.ARQUITECTURAS_IMPL_CLIENTE_SERVIDOR, Keys.SECURITY_ATTACK_CSP)
+        .addMoreReferences('https://www.linkedin.com/posts/codingwithroby_your-api-headers-matter-more-than-you-think-share-7529880151745040384-qKW3/')
     ],
     [Keys.APIS_HATEOAS, new Referencia('https://www.adictosaltrabajo.com/2013/12/02/spring-hateoas/', 'HATEOAS', APIS_KEY, 'HATEOAS', '2022/11/04')],
     [Keys.APIS_STANDARS, new Referencia('https://medium.com/@trgoodwill/writing-api-design-standards-84cb7cbb3fd7', 'Standares API', APIS_KEY, 'Standares API', '2023/01/03')],
