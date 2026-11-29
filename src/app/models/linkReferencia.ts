@@ -112,11 +112,11 @@ export const AGILES_REF = new Map<string, Referencia>([
 
 export const ANALISIS_KEY = 'Analisis';
 export const ANALISIS_REF = new Map<string, Referencia>([
-    [Keys.ANALISIS_COMPORTAMIENTO, new Referencia('https://es.wikipedia.org/wiki/Modelo_de_comportamiento_(inform%C3%A1tica)', 'Comportamiento del sistema', ANALISIS_KEY, 'Comportamiento', '', '2025/03/29')
+    [Keys.ANALISIS_COMPORTAMIENTO, new Referencia('https://es.wikipedia.org/wiki/Modelo_de_comportamiento_(inform%C3%A1tica)', 'Comportamiento del sistema', ANALISIS_KEY, 'Comportamiento', '2021/04/24', '2025/03/29')
         .addRelatedItems(Keys.META_ESTRUCTURAS_MAQUINA_ESTADOS, Keys.ESTRATEGIAS_DESARROLLO_BDD)
     ],
-    [Keys.ANALISIS_DISENO, new Referencia('https://www.bravent.net/la-importancia-de-un-buen-diseno-del-software/', 'Ventajas de un buen diseño', ANALISIS_KEY, 'Un buen diseño')],
-    [Keys.ANALISIS_MODEL_DOMAIN, new Referencia('https://es.stackoverflow.com/questions/102490/que-es-el-modelo-de-dominio-en-dise%C3%B1o-de-software', 'Modelo de Dominio', ANALISIS_KEY, 'Modelo de dominio', '', '2026/08/23')
+    [Keys.ANALISIS_DISENO, new Referencia('https://www.bravent.net/la-importancia-de-un-buen-diseno-del-software/', 'Ventajas de un buen diseño', ANALISIS_KEY, 'Un buen diseño', '2021/04/24')],
+    [Keys.ANALISIS_MODEL_DOMAIN, new Referencia('https://es.stackoverflow.com/questions/102490/que-es-el-modelo-de-dominio-en-dise%C3%B1o-de-software', 'Modelo de Dominio', ANALISIS_KEY, 'Modelo de dominio', '2022/03/24', '2026/08/23')
         .addRelatedItems(Keys.ESTRATEGIAS_DESARROLLO_DDD, Keys.POO_COMPOSICION, Keys.POO_POO)
         .addMoreReferences('https://www.redalyc.org/jatsRepo/4768/476862530003/html/index.html', 'https://www.thoughtworks.com/es-es/insights/blog/agile-project-management/domain-modeling-what-you-need-to-know-before-coding')
     ],
@@ -267,15 +267,15 @@ export const SYSTEM_DESIGN_REF = new Map<string, Referencia>([
 
 export const ARQUITECTURAS_KEY = 'Arquitecturas';
 export const ARQUITECTURAS_REF = new Map<string, Referencia>([
-    [Keys.ARQUITECTURAS_DEFINICION, new Referencia('https://www.gluo.mx/blog/arquitectura-de-software-que-es-y-que-tipos-hay', '¿ Que es una arquitectura ?', ARQUITECTURAS_KEY, 'Definición', '', '2024/06/17')],
-    [Keys.ARQUITECTURAS_ETAPAS_ROLES, new Referencia('https://sg.com.mx/revista/27/arquitectura-software', 'Etapas & Roles', ARQUITECTURAS_KEY, 'Etapas & Roles', '', '2025/04/13')
+    [Keys.ARQUITECTURAS_DEFINICION, new Referencia('https://www.gluo.mx/blog/arquitectura-de-software-que-es-y-que-tipos-hay', '¿ Que es una arquitectura ?', ARQUITECTURAS_KEY, 'Definición', '2021/01/09', '2024/06/17')],
+    [Keys.ARQUITECTURAS_ETAPAS_ROLES, new Referencia('https://sg.com.mx/revista/27/arquitectura-software', 'Etapas & Roles', ARQUITECTURAS_KEY, 'Etapas & Roles', '2022/06/16', '2025/04/13')
         .addRelatedItems(Keys.REQUISITOS_REQUIREMENTS_ENGINEERING, Keys.VERSIONAMIENTO_DOCUMENT_ARQUITECTURE, Keys.VERSIONAMIENTO_DOCUMENTATION)
     ],
-    [Keys.ARQUITECTURAS_IMPORTANT_CONCEPTS, new Referencia('https://www.freecodecamp.org/news/an-introduction-to-software-architecture-patterns/', 'Conceptos de Arquitecturas', ARQUITECTURAS_KEY, 'Conceptos', '', '2025/03/06')],
+    [Keys.ARQUITECTURAS_IMPORTANT_CONCEPTS, new Referencia('https://www.freecodecamp.org/news/an-introduction-to-software-architecture-patterns/', 'Conceptos de Arquitecturas', ARQUITECTURAS_KEY, 'Conceptos', '2022/11/20', '2025/03/06')],
     [Keys.ARQUITECTURAS_PRINCIPLES, new Referencia('https://www.genbeta.com/desarrollo/principios-de-una-arquitectura-limpia-mantenible-y-testeable', 'Principios de las arquitecturas', ARQUITECTURAS_KEY, 'Principios', '2023/12/17', '2025/08/18')
         .addRelatedItems(Keys.POO_COUPLING_AND_COHESION, Keys.ANALISIS_COHESERS_DECOUPLERS, Keys.PRINCIPIOS_SOLID)
     ],
-    [Keys.ARQUITECTURAS_CLEAN, new Referencia('https://medium.com/@diego.coder/introducci%C3%B3n-a-las-clean-architectures-723fe9fe17fa', 'Arquitecturas Limpias', ARQUITECTURAS_KEY, 'Limpias', '', '2026/09/12')
+    [Keys.ARQUITECTURAS_CLEAN, new Referencia('https://medium.com/@diego.coder/introducci%C3%B3n-a-las-clean-architectures-723fe9fe17fa', 'Arquitecturas Limpias', ARQUITECTURAS_KEY, 'Limpias', '2022/03/06', '2026/09/12')
         .addRelatedItems(Keys.REQUISITOS_BUSINESS_VALUE, Keys.ESTRATEGIAS_DESARROLLO_DDD, Keys.PRINCIPIOS_CQS, Keys.FRAMEWORKS_IOD)
         .addMoreReferences('https://blog.scalablebackend.com/understand-the-theory-behind-clean-architecture')
     ],
@@ -307,19 +307,19 @@ export const ARQUITECTURAS_IMPL_REF = new Map<string, Referencia>([
         .addRelatedItems(Keys.PATRONES_ADVANCED_PERSISTENCE_PATTERNS)
         .addMoreReferences('https://federicomete.medium.com/part-ii-architecture-styles-219a4f159e51')
     ],
-    [Keys.ARQUITECTURAS_IMPL_CLIENTE_SERVIDOR, new Referencia('https://desarrolloweb.com/articulos/arquitectura-cliente-servidor.html', 'Arquitectura Cliente-Servidor', ARQUITECTURAS_IMPL_KEY, 'Cliente Servidor')],
-    [Keys.ARQUITECTURAS_IMPL_HEXAGONAL, new Referencia('https://medium.com/@edusalguero/arquitectura-hexagonal-59834bb44b7f', 'Hexagonal', ARQUITECTURAS_IMPL_KEY, 'Hexagonal', '', '2024/11/24')
+    [Keys.ARQUITECTURAS_IMPL_CLIENTE_SERVIDOR, new Referencia('https://desarrolloweb.com/articulos/arquitectura-cliente-servidor.html', 'Arquitectura Cliente-Servidor', ARQUITECTURAS_IMPL_KEY, 'Cliente Servidor', '2021/01/09')],
+    [Keys.ARQUITECTURAS_IMPL_HEXAGONAL, new Referencia('https://medium.com/@edusalguero/arquitectura-hexagonal-59834bb44b7f', 'Hexagonal', ARQUITECTURAS_IMPL_KEY, 'Hexagonal', '2021/01/09', '2024/11/24')
         .addRelatedItems(Keys.ESTRATEGIAS_DESARROLLO_DDD)
     ],
-    [Keys.ARQUITECTURAS_IMPL_NO_HEXAGONAL, new Referencia('https://javiervelezreyes.com/articulos/recortes/opinion/ni-nueva-ni-arquitectura-ni-hexagonal/', 'Ni Nueva, Ni Hexagonal', ARQUITECTURAS_IMPL_KEY, 'Ni Nueva, Ni hexagonal', '', '2026/01/31')
+    [Keys.ARQUITECTURAS_IMPL_NO_HEXAGONAL, new Referencia('https://javiervelezreyes.com/articulos/recortes/opinion/ni-nueva-ni-arquitectura-ni-hexagonal/', 'Ni Nueva, Ni Hexagonal', ARQUITECTURAS_IMPL_KEY, 'Ni Nueva, Ni hexagonal', '2022/03/27', '2026/01/31')
         .addRelatedItems(Keys.ANALISIS_COHESERS_DECOUPLERS)
         .addMoreReferences('https://www.thoughtworks.com/insights/blog/architecture/demystify-software-architecture-patterns')
     ],
     [Keys.ARQUITECTURAS_IMPL_MVC, new Referencia('https://developer.mozilla.org/es/docs/Glossary/MVC', 'Modelo-Vista-Controlador', ARQUITECTURAS_IMPL_KEY, 'MVC', '2025/03/06')],
-    [Keys.ARQUITECTURAS_IMPL_MVP_MVC, new Referencia('https://keepcoding.io/blog/que-es-mvc-mvp-y-mvvm-en-android/', 'Modelo-Vista-Presentador', ARQUITECTURAS_IMPL_KEY, 'MVP', '', '2024/06/17')
+    [Keys.ARQUITECTURAS_IMPL_MVP_MVC, new Referencia('https://keepcoding.io/blog/que-es-mvc-mvp-y-mvvm-en-android/', 'Modelo-Vista-Presentador', ARQUITECTURAS_IMPL_KEY, 'MVP', '2022/03/21', '2024/06/17')
         .addRelatedItems(Keys.META_CARACTERISTICAS_BOILER_PLATE)
     ],
-    [Keys.ARQUITECTURAS_IMPL_MONOLITOS, new Referencia('https://www.paradigmadigital.com/techbiz/microservicios-vs-microlitos-vs-monolitos-ventajas-desventajas/', 'Monolitos VS Microservicios', ARQUITECTURAS_IMPL_KEY, 'Monolitos')],
+    [Keys.ARQUITECTURAS_IMPL_MONOLITOS, new Referencia('https://www.paradigmadigital.com/techbiz/microservicios-vs-microlitos-vs-monolitos-ventajas-desventajas/', 'Monolitos VS Microservicios', ARQUITECTURAS_IMPL_KEY, 'Monolitos', '2021/09/05')],
     [Keys.ARQUITECTURAS_IMPL_MODULITHS, new Referencia('https://levelup.gitconnected.com/architecture-style-modulith-vs-microservices-90c7c75713db', 'Monolitos Modulares', ARQUITECTURAS_IMPL_KEY, 'Monolitos Modulares', '2024/02/02', '2025/07/13')
         .addRelatedItems(Keys.MICROSERVICES_ARQUITECTURAS, Keys.ESTRATEGIAS_DESARROLLO_DDD, Keys.APIS_LATENCY_THROUGHPUT_BANDWITH, Keys.SYSTEM_DESIGN_SINGLE_POINT_OF_FAILURE, Keys.POO_DESIGN_BY_CONTRACT)
         .addMoreReferences('https://medium.com/mr-plan-publication/modular-monoliths-software-architecture-part-4-3cc7fa376e58')
@@ -340,11 +340,11 @@ export const ARQUITECTURAS_IMPL_REF = new Map<string, Referencia>([
         .addRelatedItems(Keys.ANALISIS_DATA_BATCH_VS_STREAM, Keys.PATRONES_ADVANCED_SAGA, Keys.BUILD_INSTRUMENTS, Keys.CD_CI_FAILOVER, Keys.ANALISIS_LIGHT_EVENTS_VS_RICH_EVENTS, Keys.NUBE_PACELC, Keys.PERSISTENCY_ADVANCED_CONSISTENCY)
         .addMoreReferences('https://dev.to/jaiminbariya/understanding-quorum-based-approaches-in-distributed-systems-jaimin-bariya-5h1b/')
     ],
-    [Keys.ARQUITECTURAS_IMPL_STYLES_I, new Referencia('https://blog.bytebytego.com/p/ep68-top-architectural-styles?open=false#%C2%A7top-architectural-styles', 'Estilos de Arquitecturas I', ARQUITECTURAS_IMPL_KEY, 'Estilos & Patrones I', '', '2025/04/01')
+    [Keys.ARQUITECTURAS_IMPL_STYLES_I, new Referencia('https://blog.bytebytego.com/p/ep68-top-architectural-styles?open=false#%C2%A7top-architectural-styles', 'Estilos de Arquitecturas I', ARQUITECTURAS_IMPL_KEY, 'Estilos & Patrones I', '2023/08/11', '2025/04/01')
         .addRelatedItems(Keys.POO_PILARES, Keys.MICROSERVICES_ARQUITECTURAS, Keys.NUBE_FALACIES_DYSTRIBUTED_SYSTEMS)
         .addMoreReferences('https://hdnmetatech.com/news/our-press/detail/introduction-to-architecture-styles-and-patterns-as-a-blueprint-for-designing-a-system')
     ],
-    [Keys.ARQUITECTURAS_IMPL_STYLES_II, new Referencia('https://blog.bytebytego.com/p/ep68-top-architectural-styles?open=false#%C2%A7top-architectural-styles', 'Estilos de Arquitecturas II', ARQUITECTURAS_IMPL_KEY, 'Estilos & Patrones II', '', '2025/04/01')
+    [Keys.ARQUITECTURAS_IMPL_STYLES_II, new Referencia('https://blog.bytebytego.com/p/ep68-top-architectural-styles?open=false#%C2%A7top-architectural-styles', 'Estilos de Arquitecturas II', ARQUITECTURAS_IMPL_KEY, 'Estilos & Patrones II', '2023/08/11', '2025/04/01')
         .addRelatedItems(Keys.ANALISIS_DATA_ARQUITECTURE_PATTERNS, Keys.ANALISIS_DOMAIN_EVENTS)
         .addMoreReferences('https://hdnmetatech.com/news/our-press/detail/introduction-to-architecture-styles-and-patterns-as-a-blueprint-for-designing-a-system')
     ]
@@ -356,23 +356,23 @@ export const BUENAS_PRACTICAS_REF = new Map<string, Referencia>([
         .addRelatedItems(Keys.METODOLOGIAS_AGILES)
         .addMoreReferences('https://blog.stackademic.com/dont-just-code-the-15-essential-practices-senior-developers-want-you-to-learn-now-84246fb2f6ed')
     ],
-    [Keys.BUENAS_PRACTICAS_BUENAS_PRACTICAS_II, new Referencia('https://sg.com.mx/revista/mejores-pr%C3%A1cticas-para-el-desarrollo-software', 'Buenas practicas II', BUENAS_PRACTICAS_KEY, 'Buenas Practicas II', '', '2026/03/21')
+    [Keys.BUENAS_PRACTICAS_BUENAS_PRACTICAS_II, new Referencia('https://sg.com.mx/revista/mejores-pr%C3%A1cticas-para-el-desarrollo-software', 'Buenas practicas II', BUENAS_PRACTICAS_KEY, 'Buenas Practicas II', '2021/01/10', '2026/03/21')
         .addRelatedItems(Keys.ANALISIS_MODEL_DOMAIN)
         .addMoreReferences('https://velneo.es/15-buenas-practicas-proyectos-desarrollo-software/')
     ],
-    [Keys.BUENAS_PRACTICAS_DEMETER, new Referencia('https://www.adictosaltrabajo.com/2015/07/24/ley-de-demeter/', 'Ley de Demeter', BUENAS_PRACTICAS_KEY, 'Ley de Demeter')],
-    [Keys.BUENAS_PRACTICAS_COMPLEJIDAD, new Referencia('https://mpijierro.medium.com/complejidad-ciclom%C3%A1tica-y-como-reducirla-7374c215f666', 'Complejidad Ciclomatica', BUENAS_PRACTICAS_KEY, 'Complejidad')],
-    [Keys.BUENAS_PRACTICAS_LOGGING, new Referencia('https://itnext.io/logger-or-debugger-which-one-to-choose-3f6a72200b15', 'Logging VS Debugging', BUENAS_PRACTICAS_KEY, 'Logs VS Debug', '', '2026/11/15')
+    [Keys.BUENAS_PRACTICAS_DEMETER, new Referencia('https://www.adictosaltrabajo.com/2015/07/24/ley-de-demeter/', 'Ley de Demeter', BUENAS_PRACTICAS_KEY, 'Ley de Demeter', '2021/01/19')],
+    [Keys.BUENAS_PRACTICAS_COMPLEJIDAD, new Referencia('https://mpijierro.medium.com/complejidad-ciclom%C3%A1tica-y-como-reducirla-7374c215f666', 'Complejidad Ciclomatica', BUENAS_PRACTICAS_KEY, 'Complejidad', '2021/05/23')],
+    [Keys.BUENAS_PRACTICAS_LOGGING, new Referencia('https://itnext.io/logger-or-debugger-which-one-to-choose-3f6a72200b15', 'Logging VS Debugging', BUENAS_PRACTICAS_KEY, 'Logs VS Debug', '2021/04/17', '2026/11/15')
         .addMoreReferences(Keys.TESTING_BUG, Keys.META_ESTRUCTURAS_LOGS, Keys.OBSERVABILIDAD_OBSERVABILITY)
         .addMoreReferences('https://www.linkedin.com/posts/alexandre-zajac_the-7-levels-of-debugging-btw-my-system-share-7523783168865239040-Fg0U/')
     ],
-    [Keys.BUENAS_PRACTICAS_DEBUGGING, new Referencia('https://www.freecodecamp.org/news/what-is-debugging-how-to-debug-code/', 'Como Depurar', BUENAS_PRACTICAS_KEY, 'Debugging', '', '2025/02/23')],
+    [Keys.BUENAS_PRACTICAS_DEBUGGING, new Referencia('https://www.freecodecamp.org/news/what-is-debugging-how-to-debug-code/', 'Como Depurar', BUENAS_PRACTICAS_KEY, 'Debugging', '2022/03/21', '2025/02/23')],
     [Keys.BUENAS_PRACTICAS_LEY_DE_KERNIGHAN, new Referencia('https://lawsofsoftwareengineering.com/laws/kernighans-law/', 'Ley de Kernighans', BUENAS_PRACTICAS_KEY, 'Ley de Kernighans', '2026/10/30')
         .addRelatedItems(Keys.PRINCIPIOS_KISS, Keys.VERSIONAMIENTO_DOCUMENTATION)
     ],
-    [Keys.BUENAS_PRACTICAS_COMPLEJIDAD_COGNITIVA, new Referencia('https://enmilocalfunciona.io/complejidad-cognitiva/', 'Complejidad Cognitiva', BUENAS_PRACTICAS_KEY, 'Complejidad Cognitiva')],
-    [Keys.BUENAS_PRACTICAS_COMPLEJIDAD_ALGORITMICA, new Referencia('https://medium.com/@joseguillermo_/qu%C3%A9-es-la-complejidad-algor%C3%ADtmica-y-con-qu%C3%A9-se-come-2638e7fd9e8c', 'Complejidad Algoritmica', BUENAS_PRACTICAS_KEY, 'Complejidad Algoritmica')],
-    [Keys.BUENAS_PRACTICAS_NAMING_CONVENTION, new Referencia('https://www.pluralsight.com/resources/blog/software-development/programming-naming-conventions-explained', 'Convenciones de nombramiento', BUENAS_PRACTICAS_KEY, 'Nomenclatura', '', '2025/04/05')],
+    [Keys.BUENAS_PRACTICAS_COMPLEJIDAD_COGNITIVA, new Referencia('https://enmilocalfunciona.io/complejidad-cognitiva/', 'Complejidad Cognitiva', BUENAS_PRACTICAS_KEY, 'Complejidad Cognitiva', '2021/08/08')],
+    [Keys.BUENAS_PRACTICAS_COMPLEJIDAD_ALGORITMICA, new Referencia('https://medium.com/@joseguillermo_/qu%C3%A9-es-la-complejidad-algor%C3%ADtmica-y-con-qu%C3%A9-se-come-2638e7fd9e8c', 'Complejidad Algoritmica', BUENAS_PRACTICAS_KEY, 'Complejidad Algoritmica', '2021/11/18')],
+    [Keys.BUENAS_PRACTICAS_NAMING_CONVENTION, new Referencia('https://www.pluralsight.com/resources/blog/software-development/programming-naming-conventions-explained', 'Convenciones de nombramiento', BUENAS_PRACTICAS_KEY, 'Nomenclatura', '2021/11/29', '2025/04/05')],
     [Keys.BUENAS_PRACTICAS_STATIC_CODE_ANALYSIS, new Referencia('https://www.checkpoint.com/es/cyber-hub/cloud-security/what-is-static-code-analysis/', 'Analisis de código estatico', BUENAS_PRACTICAS_KEY, 'Analisis de código I', '2023/12/17', '2025/10/11')
         .addRelatedItems(Keys.ESTRATEGIAS_DESARROLLO_SDLC, Keys.SMELL_CODES_SMELLS_CODES, Keys.SECURITY_CVE)
         .addMoreReferences('https://www.welivesecurity.com/la-es/2021/01/18/analisis-estatico-codigo-fuente-orientado-a-seguridad/')
@@ -381,13 +381,13 @@ export const BUENAS_PRACTICAS_REF = new Map<string, Referencia>([
         .addRelatedItems(Keys.TESTING_ADVANCED_CAJA_NEGRA_CAJA_BLANCA)
         .addMoreReferences('https://about.gitlab.com/es/topics/devsecops/sast-vs-dast/')
     ],
-    [Keys.BUENAS_PRACTICAS_GUARD_CLAUSES, new Referencia('https://artansoft.com/2017/01/guard-clauses-definicion-beneficios/', 'Guard clauses', BUENAS_PRACTICAS_KEY, 'Guard Clauses')],
-    [Keys.BUENAS_PRACTICAS_SEMANTIC_CONSTRUCTORS, new Referencia('https://medium.com/all-you-need-is-clean-code/constructores-sem%C3%A1nticos-ae7ac70b23aa', 'Constructores Semanticos', BUENAS_PRACTICAS_KEY, 'Constructores Semanticos')],
-    [Keys.BUENAS_PRACTICAS_EXCEPTIONS, new Referencia('https://javachallengers.com/mistakes-when-using-exceptions/', 'Manejo de Excepciones', BUENAS_PRACTICAS_KEY, 'Manejo de Excepciones', '', '2025/12/16')
+    [Keys.BUENAS_PRACTICAS_GUARD_CLAUSES, new Referencia('https://artansoft.com/2017/01/guard-clauses-definicion-beneficios/', 'Guard clauses', BUENAS_PRACTICAS_KEY, 'Guard Clauses', '2022/11/07')],
+    [Keys.BUENAS_PRACTICAS_SEMANTIC_CONSTRUCTORS, new Referencia('https://medium.com/all-you-need-is-clean-code/constructores-sem%C3%A1nticos-ae7ac70b23aa', 'Constructores Semanticos', BUENAS_PRACTICAS_KEY, 'Constructores Semanticos', '2022/11/07')],
+    [Keys.BUENAS_PRACTICAS_EXCEPTIONS, new Referencia('https://javachallengers.com/mistakes-when-using-exceptions/', 'Manejo de Excepciones', BUENAS_PRACTICAS_KEY, 'Manejo de Excepciones', '2023/03/09', '2025/12/16')
         .addRelatedItems(Keys.BUILD_ERRORS_AND_EXCEPTIONS, Keys.META_CARACTERISTICAS_EXCEPTIONS, Keys.OBSERVABILIDAD_MONITORING, Keys.APIS_ERRORS, Keys.OBSERVABILIDAD_OBSERVABILITY, Keys.PATRONES_ADVANCED_RESILIENCIA)
         .addMoreReferences('https://medium.com/@csvaibhavpasrija/838292f305fd')
     ],
-    [Keys.BUENAS_PRACTICAS_GOOD_HABITS_I, new Referencia('https://vadimkravcenko.com/shorts/habits-of-great-software-engineers/', 'Buenos habitos de un desarrollador I', BUENAS_PRACTICAS_KEY, 'Buenos habitos I', '', '2026/08/16')
+    [Keys.BUENAS_PRACTICAS_GOOD_HABITS_I, new Referencia('https://vadimkravcenko.com/shorts/habits-of-great-software-engineers/', 'Buenos habitos de un desarrollador I', BUENAS_PRACTICAS_KEY, 'Buenos habitos I', '2023/12/17', '2026/08/16')
         .addRelatedItems(Keys.REQUISITOS_PRAGMATIC_ENGINEER, Keys.PEOPLE_PRODUCT_CHALLENGES)
     ],
     [Keys.BUENAS_PRACTICAS_GOOD_HABITS_II, new Referencia('https://medium.com/skillstuff/7-small-coding-decisions-that-prevent-expensive-production-bugs-512c3dbedc5b', 'Buenos habitos de un desarrollador II', BUENAS_PRACTICAS_KEY, 'Buenos habitos II', '2026/08/16')
@@ -414,25 +414,25 @@ export const BUENAS_PRACTICAS_REF = new Map<string, Referencia>([
 
 export const CALIDAD_KEY = 'Calidad';
 export const CALIDAD_REF = new Map<string, Referencia>([
-    [Keys.CALIDAD_METRICS_SOFTWARE, new Referencia('https://www.computerweekly.com/es/consejo/23-metricas-de-desarrollo-de-software-que-monitorear-hoy', 'Metricas del Software', CALIDAD_KEY, 'Metricas I')],
-    [Keys.CALIDAD_METRICS_CODE, new Referencia('https://blog.desafiolatam.com/metricas-de-calidad-de-software', 'Metricas del codigo', CALIDAD_KEY, 'Metricas II')],
+    [Keys.CALIDAD_METRICS_SOFTWARE, new Referencia('https://www.computerweekly.com/es/consejo/23-metricas-de-desarrollo-de-software-que-monitorear-hoy', 'Metricas del Software', CALIDAD_KEY, 'Metricas I', '2021/07/24')],
+    [Keys.CALIDAD_METRICS_CODE, new Referencia('https://blog.desafiolatam.com/metricas-de-calidad-de-software', 'Metricas del codigo', CALIDAD_KEY, 'Metricas II', '2021/07/24')],
     [Keys.CALIDAD_CLEAN_CODE, new Referencia('https://medium.com/@tijuhasz/in-one-of-the-most-groundbreaking-practical-books-on-software-development-clean-code-right-in-3ef3006c68f2', 'Clean Code & Code Rot', CALIDAD_KEY, 'Clean Code', '2026/07/28')
         .addRelatedItems(Keys.BUENAS_PRACTICAS_FUNCTIONS)
         .addMoreReferences('https://medium.com/@paulotaylor/code-quality-measurement-wtfs-minute-774225fb7394', 'https://www.goodreads.com/quotes/4440041-ward-s-principle-you-know-you-are-working-on-clean-code')
     ],
-    [Keys.CALIDAD_MANIFEST_CRAFTMANSHIP, new Referencia('https://manifesto.softwarecraftsmanship.org/#/es', 'Artesanos de software', CALIDAD_KEY, 'Artesanos')
+    [Keys.CALIDAD_MANIFEST_CRAFTMANSHIP, new Referencia('https://manifesto.softwarecraftsmanship.org/#/es', 'Artesanos de software', CALIDAD_KEY, 'Artesanos', '2021/07/19')
         .addRelatedItems(Keys.AGILES_MANIFEST_AGIL)
     ],
-    [Keys.CALIDAD_COST_QUALITY_I, new Referencia('https://blog.softexpert.com/es/cuales-son-los-costos-de-la-calidad', 'Costo de la calidad I', CALIDAD_KEY, 'Costo de la calidad I')
+    [Keys.CALIDAD_COST_QUALITY_I, new Referencia('https://blog.softexpert.com/es/cuales-son-los-costos-de-la-calidad', 'Costo de la calidad I', CALIDAD_KEY, 'Costo de la calidad I', '2022/04/07')
         .addRelatedItems(Keys.SYSTEM_DESIGN_FAILS_I)
     ],
     [Keys.CALIDAD_COST_QUALITY_II, new Referencia('https://fyccorp.com/10-grandes-errores-de-software/', 'Costo de la calidad II', CALIDAD_KEY, 'Costo de la calidad II', '2026/08/01')
         .addRelatedItems(Keys.SYSTEM_DESIGN_FAILS_II)
         .addMoreReferences('https://qawerk.es/blog/errores-de-programacion-que-cuestan-vidas-tiempo-y-dinero/', 'https://javiergarzas.com/2013/05/top-7-de-errores-informaticos.html')
     ],
-    [Keys.CALIDAD_QUALITY_GATES, new Referencia('https://docs.sonarqube.org/latest/user-guide/quality-gates/', 'Politicas de calidad', CALIDAD_KEY, 'Politicas de calidad')],
-    [Keys.CALIDAD_QUALITY_METRICS, new Referencia('https://docs.sonarqube.org/latest/user-guide/metric-definitions/', 'Definición de Metricas', CALIDAD_KEY, 'Metricas de calidad')],
-    [Keys.CALIDAD_CODE_REVIEWS, new Referencia('https://www.atlassian.com/blog/add-ons/code-review-best-practices', 'Revisiones de codigo', CALIDAD_KEY, 'Revisiones')],
+    [Keys.CALIDAD_QUALITY_GATES, new Referencia('https://docs.sonarqube.org/latest/user-guide/quality-gates/', 'Politicas de calidad', CALIDAD_KEY, 'Politicas de calidad', '2022/10/27')],
+    [Keys.CALIDAD_QUALITY_METRICS, new Referencia('https://docs.sonarqube.org/latest/user-guide/metric-definitions/', 'Definición de Metricas', CALIDAD_KEY, 'Metricas de calidad', '2023/01/01')],
+    [Keys.CALIDAD_CODE_REVIEWS, new Referencia('https://www.atlassian.com/blog/add-ons/code-review-best-practices', 'Revisiones de codigo', CALIDAD_KEY, 'Revisiones', '2023/01/01')],
     [Keys.CALIDAD_CODE_REVIEWS_ARCHITECTURE, new Referencia('https://medium.com/@vndpal/how-i-review-tech-architecture-as-a-senior-developer-for-better-results-aca52c80fbbe', 'Revisiones de arquitectura', CALIDAD_KEY, 'Revisiones de Arquitectura', '2026/09/26')
         .addRelatedItems(Keys.ARQUITECTURAS_DECISIONS, Keys.SYSTEM_DESIGN_FAILS_I, Keys.SYSTEM_DESIGN_III, Keys.EJECUCION_CACHE_AND_TYPES, Keys.CD_CI_FAILOVER, Keys.SYSTEM_DESIGN_SINGLE_POINT_OF_FAILURE, Keys.CD_CI_STATELESS_STATEFUL, Keys.SYSTEM_DESIGN_RESILIENCE, Keys.EJECUCION_CACHE_EVICTION)
         .addMoreReferences('https://medium.com/javarevisited/the-architecture-decisions-i-expect-a-staff-engineer-to-defend-ac4b530c843f')
@@ -441,14 +441,14 @@ export const CALIDAD_REF = new Map<string, Referencia>([
         .addRelatedItems(Keys.BUENAS_PRACTICAS_DEBUGGING, Keys.REQUISITOS_KPI_OKR, Keys.CD_CI_DEV_SEC_OPS)
         .addMoreReferences('https://redwerk.es/blog/revisiones-de-codigo-impulsadas-por-ia/')
     ],
-    [Keys.CALIDAD_LINTING, new Referencia('https://www.freecodecamp.org/espanol/news/que-es-linting-y-eslint/', 'Linting', CALIDAD_KEY, 'Linting', '', '2024/12/26')],
-    [Keys.CALIDAD_ANALYST_QA, new Referencia('https://ed.team/blog/que-es-y-que-hace-un-analista-qa', 'Analista de QA', CALIDAD_KEY, 'Analista de QA')],
-    [Keys.CALIDAD_CODE_REVIEW_PYRAMID, new Referencia('https://www.morling.dev/blog/the-code-review-pyramid/', 'Piramide del CodeReview', CALIDAD_KEY, 'Piramide del Code Review')],
-    [Keys.CALIDAD_DORA_SPACE_METRICS, new Referencia('https://echometerapp.com/es/dora-and-space-metrics/', 'Metricas DORA & SPACE', CALIDAD_KEY, 'DORA & SPACE')
+    [Keys.CALIDAD_LINTING, new Referencia('https://www.freecodecamp.org/espanol/news/que-es-linting-y-eslint/', 'Linting', CALIDAD_KEY, 'Linting', '2021/11/05', '2024/12/26')],
+    [Keys.CALIDAD_ANALYST_QA, new Referencia('https://ed.team/blog/que-es-y-que-hace-un-analista-qa', 'Analista de QA', CALIDAD_KEY, 'Analista de QA', '2023/08/29')],
+    [Keys.CALIDAD_CODE_REVIEW_PYRAMID, new Referencia('https://www.morling.dev/blog/the-code-review-pyramid/', 'Piramide del CodeReview', CALIDAD_KEY, 'Piramide del Code Review', '2023/12/21')],
+    [Keys.CALIDAD_DORA_SPACE_METRICS, new Referencia('https://echometerapp.com/es/dora-and-space-metrics/', 'Metricas DORA & SPACE', CALIDAD_KEY, 'DORA & SPACE', '2023/12/21')
         .addRelatedItems(Keys.CD_CI_DEV_OPS)
     ],
-    [Keys.CALIDAD_CODING_PRINCIPLES, new Referencia('https://blog.bytebytego.com/p/ep97-10-good-coding-principles-to#%C2%A7good-coding-principles-to-improve-code-quality', 'Principios para una buena codificación', CALIDAD_KEY, 'Good Coding Principles')],
-    [Keys.CALIDAD_CODE_ROT, new Referencia('https://betterprogramming.pub/code-rot-is-a-process-decision-d4b37cf1e26b', 'Control de la Degradación', CALIDAD_KEY, 'Degradación')],
+    [Keys.CALIDAD_CODING_PRINCIPLES, new Referencia('https://blog.bytebytego.com/p/ep97-10-good-coding-principles-to#%C2%A7good-coding-principles-to-improve-code-quality', 'Principios para una buena codificación', CALIDAD_KEY, 'Good Coding Principles', '2024/03/21')],
+    [Keys.CALIDAD_CODE_ROT, new Referencia('https://betterprogramming.pub/code-rot-is-a-process-decision-d4b37cf1e26b', 'Control de la Degradación', CALIDAD_KEY, 'Degradación', '2024/05/01')],
     [Keys.CALIDAD_IF_ELSE, new Referencia('https://medium.com/@akintopbas96/refactoring-java-spring-boot-code-eliminating-if-else-statements-for-cleaner-extensible-logic-f1314cf9724e', 'Como Reducir los if/else', CALIDAD_KEY, 'Reducción de if/else', '2024/08/11', '2025/12/26')
         .addRelatedItems(Keys.REFACTORING_CLEAN_CODE, Keys.BUENAS_PRACTICAS_COMPLEJIDAD_COGNITIVA, Keys.BUENAS_PRACTICAS_GUARD_CLAUSES, Keys.PRINCIPIOS_SOLID)
         .addMoreReferences('https://blog.stackademic.com/junior-developers-use-if-else-senior-developers-use-these-java-design-patterns-instead-d8b3baabb367')
