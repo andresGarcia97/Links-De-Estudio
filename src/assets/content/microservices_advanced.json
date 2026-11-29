@@ -220,11 +220,15 @@
     "- Ya sea un evento de confirmación ó un evento de compensación, cada microservicio es responsable de cumplir su parte de la secuencia ",
     "- Esta comunicación debe ser eficiente igual que las operaciones realizadas, ya que es necesario sumarles la latencia del uso de la red ",
     "",
-    "<strong>TCC Protocol:</strong> Try-Confirm-Cancel, cualquiera de las transacciones puede empezar en cualquier fase sin orden aparente ",
-    "- Try: Se coloca el recurso con un estado pendiente, hasta que no se confirme la posibilidad del siguiente paso o se agote el tiempo ",
-    "- Confirm: Se valida el exito de la transacción o se reintenta hasta que sea necesaria una intervención manual para solucionar el estado ",
-    "- Cancel: Invalida o revierte una transacción para volver al estado inicial y compensar todas las acciones realizadas ",
-    "- Este protocolo es lento y obliga a tener implementaciones que lo soporten, incrementado la complejidad particular pero no la general "
+    "<strong>TCC Protocol:</strong> <em>Try Confirm Cancel</em>, cualquiera de las transacciones puede empezar en cualquier fase sin orden aparente ",
+    "&bull; <strong>Try:</strong> Se coloca el recurso con un estado pendiente, hasta que no se confirme la posibilidad del siguiente paso o se agote el tiempo ",
+    "&bull; <strong>Confirm:</strong> Se valida el exito de la transacción o se reintenta hasta que sea necesaria una intervención manual para solucionar el estado ",
+    "&bull; <strong>Cancel:</strong> Invalida o revierte una transacción para volver al estado inicial y compensar todas las acciones realizadas ",
+    "- Este protocolo es lento y obliga a tener implementaciones que lo soporten, incrementado la complejidad particular pero no la general ",
+    "",
+    "<strong>Conciliación:</strong> Siempre puede haber un porcentaje de operaciones que entre en un estado desconocido ",
+    "- Esto a multiples causas como timeouts, respuestas interrumpidas, bloqueos o corrupción de datos ",
+    "- Cualquier % de errores genera trabajo operativo, ya que requiere investigar el proceso, comparar registros entre las fuentes, etc. "
   ],
   "microservicesProblems": [
     "- Los microservicios son una arquitectura moderna que tiene grandes ventajas, pero eso no los libra de tener problemas ya sea de diseño o de construcción ",

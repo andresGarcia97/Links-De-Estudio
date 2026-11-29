@@ -324,5 +324,18 @@
     "",
     "<strong>Configuración:</strong> La metodologia de 12 factores para aplicaciones <strong>SaaS</strong> expone de manera explicita que la configuración y el código no se mezclan ",
     "- Toda configuración que no cambie entre ambientes y no comprometa secretos de funcionamiento, puede vivir en el código "
+  ],
+  "input-validation": [
+    "- Validar los datos en cada operación comprueba que cumplan los requisitos de una aplicación antes de que sean utilizados de alguna forma ",
+    "- Reduce el riesgo de datos mal formados, operaciones invalidas y consumo adicional de recursos ",
+    "- Validar tanto la <em>sintaxis</em> (tipo y formato esperado) como la <em>semántica</em> (sentido de la operación) ",
+    "- Definir que valores son permitidos y rechazar todo lo demás con errores claros limita la superficie de ataque del sistema ",
+    "",
+    "- Datos como HTML o Markdown pueden ser <em>sanitizados</em>; imágenes y archivos requieren validar tipo, tamaño y metadata ",
+    "- Tambien se pueden usar expresiones regulares para validar datos de forma personalizada ",
+    "- Los escaneos de seguridad se automatizan mediante herramientas <em>SAST</em> y <em>DAST</em> que detectan vulnerabilidades como ",
+    "&bull; Inyección de SQL ",
+    "&bull; Codificación de salida inadecuada en HTML, JavaScript, CSS, URL ",
+    "&bull; cross-site scripting (XSS) "
   ]
 }

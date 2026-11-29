@@ -1672,6 +1672,10 @@ export const SECURITY_REF = new Map<string, Referencia>([
     [Keys.SECURITY_ENVINROMENT_VARIABLES, new Referencia('https://medium.com/@aedemirsen/948438ef66cc', 'Environment Variables', SECURITY_KEY, 'Variables de Ambiente', '2026/08/13')
         .addRelatedItems(Keys.TESTING_ADVANCED_ENVIRONMENT, Keys.NUBE_12_FACTORES, Keys.NUBE_IAAS_PAAS_SAAS, Keys.SECURITY_ATTACK_OWASTOP)
         .addMoreReferences('https://www.geeksforgeeks.org/javascript/what-are-environment-variables-in-development/')
+    ],
+    [Keys.SECURITY_ENVINROMENT_INPUT_VALIDATION, new Referencia('https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html', 'Input Validation', SECURITY_KEY, 'Input Validation', '2026/11/28')
+        .addRelatedItems(Keys.SECURITY_ATTACK_OWASTOP, Keys.META_ESTRUCTURAS_SERIALIZATION_DESERIALIZATION, Keys.BUENAS_PRACTICAS_GOOD_HABITS_II, Keys.BUILD_SINTAXIS_SEMANTICA, Keys.APIS_ERRORS, Keys.META_ESTRUCTURAS_REGEX, Keys.CD_CI_DEV_SEC_OPS, Keys.APIS_SECURITY, Keys.META_CARACTERISTICAS_META_DATOS)
+        .addMoreReferences('https://top10proactive.owasp.org/archive/2024/the-top-10/c3-validate-input-and-handle-exceptions', 'https://quality.arc42.org/approaches/input-sanitization-output-encoding')
     ]
 ]);
 
@@ -2210,8 +2214,9 @@ export const MICRO_SERVICES_ADVANCED_REF = new Map<string, Referencia>([
     [Keys.MICROSERVICES_ADVANCED_DEAD_LETTER_QUEUE, new Referencia('https://www.geeksforgeeks.org/dead-letter-queue-system-design/', 'Dead Letter Queue - DLQ & DLT', MICRO_SERVICES_ADVANCED_KEY, 'Dead Letter Queue', '2025/02/26')
         .addRelatedItems(Keys.SYSTEM_DESIGN_QUEUES)
     ],
-    [Keys.MICROSERVICES_ADVANCED_DISTRIBUTED_TRANSACTIONS, new Referencia('https://gist.github.com/rponte/9477858e619d8b986e17771c8be7827f', 'Transacciones Distribuidas', MICRO_SERVICES_ADVANCED_KEY, 'Transacciones Distribuidas', '2025/03/14')
+    [Keys.MICROSERVICES_ADVANCED_DISTRIBUTED_TRANSACTIONS, new Referencia('https://gist.github.com/rponte/9477858e619d8b986e17771c8be7827f', 'Transacciones Distribuidas', MICRO_SERVICES_ADVANCED_KEY, 'Transacciones Distribuidas', '2025/03/14', '2026/11/28')
         .addRelatedItems(Keys.NUBE_TWO_PHASE_COMMIT, Keys.PERSISTENCY_ACID, Keys.PATRONES_ADVANCED_SAGA, Keys.OBSERVABILIDAD_OBSERVABILITY, Keys.NUBE_FALACIES_DYSTRIBUTED_SYSTEMS, Keys.PERSISTENCY_ADVANCED_CONSISTENCY)
+        .addMoreReferences('https://medium.com/javarevisited/10-advanced-distributed-transaction-patterns-every-principal-engineer-should-master-118091ce04cb')
     ],
     [Keys.MICROSERVICES_ADVANCED_PROBLEMS, new Referencia('https://blog.container-solutions.com/why-im-no-longer-talking-to-architects-about-microservices', 'Problemas de los Microservicios', MICRO_SERVICES_ADVANCED_KEY, 'Problemas', '2025/03/17')
         .addRelatedItems(Keys.CONTENEDORES_ORCHESTRATION, Keys.MALAS_PRACTICAS_DEATH_BY_MICROSERVICES, Keys.CD_CI_DEV_OPS, Keys.METODOLOGIAS_AGILES, Keys.OBSERVABILIDAD_SRE, Keys.OBSERVABILIDAD_OBSERVABILITY, Keys.PEOPLE_ONA)

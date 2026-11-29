@@ -451,6 +451,7 @@ export const SECURITY_CHECKSUM_FINGERPRINT = 'checksum-fingerprint';
 export const SECURITY_IDOR = 'insecure-direct-object-reference';
 export const SECURITY_ENTROPIA_KEYS = 'entropy-source-in-key-generation';
 export const SECURITY_ENVINROMENT_VARIABLES = 'environment-variables';
+export const SECURITY_ENVINROMENT_INPUT_VALIDATION = 'input-validation';
 export const SECURITY_ATTACK_FIREWALL = 'firewall';
 export const SECURITY_ATTACK_MIDDLEWARE = 'middleware';
 export const SECURITY_ATTACK_PROTOCOLOS = 'protocols-security';
