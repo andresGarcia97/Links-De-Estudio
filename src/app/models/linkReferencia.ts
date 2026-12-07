@@ -1680,6 +1680,10 @@ export const SECURITY_REF = new Map<string, Referencia>([
     [Keys.SECURITY_ENVINROMENT_INPUT_VALIDATION, new Referencia('https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html', 'Input Validation', SECURITY_KEY, 'Input Validation', '2026/11/28')
         .addRelatedItems(Keys.SECURITY_ATTACK_OWASTOP, Keys.META_ESTRUCTURAS_SERIALIZATION_DESERIALIZATION, Keys.BUENAS_PRACTICAS_GOOD_HABITS_II, Keys.BUILD_SINTAXIS_SEMANTICA, Keys.APIS_ERRORS, Keys.META_ESTRUCTURAS_REGEX, Keys.CD_CI_DEV_SEC_OPS, Keys.APIS_SECURITY, Keys.META_CARACTERISTICAS_META_DATOS)
         .addMoreReferences('https://top10proactive.owasp.org/archive/2024/the-top-10/c3-validate-input-and-handle-exceptions', 'https://quality.arc42.org/approaches/input-sanitization-output-encoding')
+    ],
+    [Keys.SECURITY_CRIPTOGRAFIA_POST_CUANTICA, new Referencia('https://www.fundacionbankinter.org/noticias/criptografia-post-cuantica/', 'Criptografia post-cuantica', SECURITY_KEY, 'Criptografia post-cuantica', '2026/12/06')
+        .addRelatedItems(Keys.BUENAS_PRACTICAS_COMPLEJIDAD_ALGORITMICA, Keys.ANALISIS_TIME_COMPLEXITY, Keys.ANALISIS_DATA_P_VS_NP)
+        .addMoreReferences('https://sudbrackmadalena.com.br/es/publicaciones/puede-la-inteligencia-artificial-haber-roto-el-rsa', 'https://sudbrackmadalena.com.br/es/publicaciones/puede-la-inteligencia-artificial-haber-roto-el-rsa-parte-2')
     ]
 ]);
 

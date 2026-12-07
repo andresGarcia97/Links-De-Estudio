@@ -337,5 +337,33 @@
     "&bull; Inyección de SQL ",
     "&bull; Codificación de salida inadecuada en HTML, JavaScript, CSS, URL ",
     "&bull; cross-site scripting (XSS) "
+  ],
+  "criptografia-post-cuantica": [
+    "- La criptografía postcuántica (Post-Quantum Cryptography o PQC) es una nueva generación de algoritmos criptográficos diseñados para proteger la información ",
+    " - ante los futuros ordenadores cuanticos, sin necesitar hardware cuantico, funciona sobre los ordenadores y las redes actuales ",
+    "- La implementación y migración a los nuevos estandares sera algo que llevara un tiempo considerable, por lo que algunos gobiernos y empresas ya han empezado ",
+    "",
+    "- <strong>Harvest Now, Decrypt Later (HNDL):</strong> Es el riesgo creciente de que los datos interceptados hoy, puedan ser descifrados en el futuro ",
+    "- Mas que una necesidad tecnologica, se ha convertido en una estrategia para infraestructuras criticas como: ",
+    " - servicios financieros, sistemas de salud, administración pública, etc.. además de entidades que gestionen información con un largo ciclo de vida ",
+    "",
+    "- Desde hace décadas, la seguridad de internet depende de algoritmos criptográficos como <em>RSA</em> o la <em>criptografía de curva elíptica (ECC)</em> ",
+    "- Estos sistemas permiten intercambiar claves de cifrado, autenticar usuarios, firmar documentos digitales y proteger pagos bancarios ",
+    "- Su seguridad descansa sobre problemas matemáticos que resultan prácticamente imposibles de resolver con los ordenadores clásicos en un tiempo razonable ",
+    "",
+    "- La criptografía postcuántica nace para responder al desafio de desarrollar algoritmos criptográficos resistentes ",
+    " - tanto a los ataques clásicos como a los futuros ataques cuánticos, sin dejar de usar la infraestructura informatica existente ",
+    "- Cuando un usuario accede a una página web mediante HTTPS, firma digitalmente un documento o establece una conexión VPN, probablemente está utilizando: ",
+    "<strong>RSA:</strong> Se basa en la dificultad de factorizar números enteros muy grandes para generar una clave pública y otra privada ",
+    "<em>P x Q = N</em>     Clave pública facil de generar ",
+    "<em>N = P ? x Q ?</em> Clave privada computacionalmente casi imposible de alcanzar con recursos clasicos, no cuanticos ",
+    "<strong>ECC:</strong> Utiliza problemas relacionados con el logaritmo discreto sobre curvas elípticas ",
+    "<em>Q = K ? x G</em> La seguridad depende de la dificultad de recuperar el escalar secreto K a partir del punto público Q y del punto generador G ",
+    "",
+    "<strong>RSA y la IA</strong>",
+    "- En noviembre del 2026 han existido rumores de que laboratorios de investigación de OpenAI y Anthropic habrian alcanzado avances cientificos capaces de ",
+    " - comprometer los fundamentos matematicos del <em>RSA</em> algoritmo fundamental para la criptografia contemporanea ",
+    "- La confirmación de que un determinado algoritmo criptográfico presenta una vulnerabilidad no implica automáticamente ",
+    " - la ocurrencia de un incidente de seguridad que afecte a datos personales, empresas o gobiernos "
   ]
 }
