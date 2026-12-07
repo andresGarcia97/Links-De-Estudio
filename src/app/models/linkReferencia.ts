@@ -1242,19 +1242,19 @@ export const PARADIGMAS_REF = new Map<string, Referencia>([
 export const PATRONES_KEY = 'Patrones';
 export const PATRONES_REF = new Map<string, Referencia>([
     [Keys.PATRONES_DEFINITION, new Referencia('http://www.ecured.cu/Patrones_de_dise%C3%B1o_y_arquitectura', '¿ Que son los patrones ?', PATRONES_KEY, 'Definición', '2026/04/12')],
-    [Keys.PATRONES_GOF, new Referencia('https://cleformacion.com/patrones-gof-fecha-de-publicacion/', 'Gang of Four (GoF)', PATRONES_KEY, 'GOF', '', '2024/05/25')],
+    [Keys.PATRONES_GOF, new Referencia('https://cleformacion.com/patrones-gof-fecha-de-publicacion/', 'Gang of Four (GoF)', PATRONES_KEY, 'GOF', '2021/01/09', '2024/05/25')],
     [Keys.PATRONES_DECISION_TREE, new Referencia('https://medium.com/womenintechnology/stop-memorizing-design-patterns-use-this-decision-tree-instead-e84f22fca9fa', 'Como escoger un Patron', PATRONES_KEY, 'Como escoger un Patron', '2026/05/03')
         .addRelatedItems(Keys.CALIDAD_IF_ELSE)
     ],
-    [Keys.PATRONES_DESGLOSE_GOF, new Referencia('https://refactoring.guru/es/design-patterns/catalog', 'Definiciones de los GoF', PATRONES_KEY, 'Desglose GOF', '', '2026/05/03')],
-    [Keys.PATRONES_GRASP, new Referencia('https://www.adictosaltrabajo.com/2003/12/22/grasp/', 'Asignación de responsabilidades', PATRONES_KEY, 'GRASP')],
-    [Keys.PATRONES_DESGLOSE_GRASP, new Referencia('https://www.codescouts.academy/blog/grasp/', 'Patrones GRASP', PATRONES_KEY, 'Desglose Grasp', '', '2024/12/15')],
-    [Keys.PATRONES_ANTI_PATTERNS, new Referencia('https://sg.com.mx/revista/11/anti-patrones-la-mejor-forma-hacer-un-pesimo-sistema-software', 'Antipatrones, Desarrollo', PATRONES_KEY, 'Anti Patrones, Desarrollo', '', '2026/06/28')
+    [Keys.PATRONES_DESGLOSE_GOF, new Referencia('https://refactoring.guru/es/design-patterns/catalog', 'Definiciones de los GoF', PATRONES_KEY, 'Desglose GOF', '2021/01/10', '2026/05/03')],
+    [Keys.PATRONES_GRASP, new Referencia('https://www.adictosaltrabajo.com/2003/12/22/grasp/', 'Asignación de responsabilidades', PATRONES_KEY, 'GRASP', '2021/01/09')],
+    [Keys.PATRONES_DESGLOSE_GRASP, new Referencia('https://www.codescouts.academy/blog/grasp/', 'Patrones GRASP', PATRONES_KEY, 'Desglose Grasp', '2021/05/17', '2024/12/15')],
+    [Keys.PATRONES_ANTI_PATTERNS, new Referencia('https://sg.com.mx/revista/11/anti-patrones-la-mejor-forma-hacer-un-pesimo-sistema-software', 'Antipatrones, Desarrollo', PATRONES_KEY, 'Anti Patrones, Desarrollo', '2021/01/09', '2026/06/28')
         .addRelatedItems(Keys.MALAS_PRACTICAS_OVER_ENGINEERING, Keys.CONOCIMIENTOS_EMPIRICOS_CODE_MAINTAINER)
         .addMoreReferences('https://medium.com/skillstuff/9-coding-habits-i-learned-from-senior-engineers-eaff0937e100')
     ],
-    [Keys.PATRONES_TYPES, new Referencia('https://www.javiergarzas.com/2014/08/tipos-patrones-software.html', 'Tipos de patrones', PATRONES_KEY, 'Tipos de Patrones')],
-    [Keys.PATRONES_ANTI_PATRONES_PM, new Referencia('https://sourcemaking.com/antipatterns', 'Antipatrones, Product Management', PATRONES_KEY, 'Anti Patrones, PM')],
+    [Keys.PATRONES_TYPES, new Referencia('https://www.javiergarzas.com/2014/08/tipos-patrones-software.html', 'Tipos de patrones', PATRONES_KEY, 'Tipos de Patrones', '2022/02/17')],
+    [Keys.PATRONES_ANTI_PATRONES_PM, new Referencia('https://sourcemaking.com/antipatterns', 'Antipatrones, Product Management', PATRONES_KEY, 'Anti Patrones, PM', '2023/07/30')],
     [Keys.PATRONES_ENRICHED_MODEL, new Referencia('https://memobackend.com.ar/2024-06-11-modelos-anemicos-enriquecidos/', 'Modelo Enriquecido', PATRONES_KEY, 'Modelo Enriquecido', '2024/12/15', '2026/04/12')
         .addRelatedItems(Keys.MALAS_PRACTICAS_ANEMIC_DOMAIN, Keys.ESTRATEGIAS_DESARROLLO_DDD, Keys.POO_INMUTABILITY, Keys.POO_POO, Keys.PRINCIPIOS_TELL_DONT_ASK)
     ],
@@ -1280,15 +1280,15 @@ export const PATRONES_REF = new Map<string, Referencia>([
 
 export const PATRONES_ADVANCED_KEY = 'Patrones-avanzado';
 export const PATRONES_ADVANCED_REF = new Map<string, Referencia>([
-    [Keys.PATRONES_ADVANCED_PERSISTENCE_PATTERNS, new Referencia('https://www.infoq.com/articles/architecting-java-persistence-patterns-and-strategies/', 'Persistencia & manejo de datos', PATRONES_ADVANCED_KEY, 'Persistencia & Datos', '', '2024/05/26')
+    [Keys.PATRONES_ADVANCED_PERSISTENCE_PATTERNS, new Referencia('https://www.infoq.com/articles/architecting-java-persistence-patterns-and-strategies/', 'Persistencia & manejo de datos', PATRONES_ADVANCED_KEY, 'Persistencia & Datos', '2024/05/26', '2024/05/26')
         .addRelatedItems(Keys.POO_POO, Keys.POO_INMUTABILITY, Keys.PARADIGMAS_PARADIGMA_DATOS)
     ],
-    [Keys.PATRONES_ADVANCED_SAGA, new Referencia('https://docs.aws.amazon.com/es_es/prescriptive-guidance/latest/cloud-design-patterns/saga.html', 'Patron Saga', PATRONES_ADVANCED_KEY, 'Patron Saga', '', '2025/03/14')
+    [Keys.PATRONES_ADVANCED_SAGA, new Referencia('https://docs.aws.amazon.com/es_es/prescriptive-guidance/latest/cloud-design-patterns/saga.html', 'Patron Saga', PATRONES_ADVANCED_KEY, 'Patron Saga', '2021/08/15', '2025/03/14')
         .addRelatedItems(Keys.SYSTEM_DESIGN_SINGLE_POINT_OF_FAILURE, Keys.APIS_IDEMPOTENCIA)
     ],
-    [Keys.PATRONES_ADVANCED_CQRS, new Referencia('https://learn.microsoft.com/es-mx/azure/architecture/patterns/cqrs', 'Patron CQRS', PATRONES_ADVANCED_KEY, 'Patron CQRS', '', '2024/10/18')],
-    [Keys.PATRONES_ADVANCED_UNDO_REDO, new Referencia('https://medium.com/dottech/implementando-undo-redo-con-ngrx-o-redux-f8ef5de535ef', 'Patron Undo-Redo', PATRONES_ADVANCED_KEY, 'Patron undo-redo', '', '2025/04/02')],
-    [Keys.PATRONES_ADVANCED_STRANGLER_FIG, new Referencia('https://martinfowler.com/bliki/StranglerFigApplication.html', 'StranglerFig App', PATRONES_ADVANCED_KEY, 'StranglerFig App', '', '2024/09/22')
+    [Keys.PATRONES_ADVANCED_CQRS, new Referencia('https://learn.microsoft.com/es-mx/azure/architecture/patterns/cqrs', 'Patron CQRS', PATRONES_ADVANCED_KEY, 'Patron CQRS', '2021/09/11', '2024/10/18')],
+    [Keys.PATRONES_ADVANCED_UNDO_REDO, new Referencia('https://medium.com/dottech/implementando-undo-redo-con-ngrx-o-redux-f8ef5de535ef', 'Patron Undo-Redo', PATRONES_ADVANCED_KEY, 'Patron undo-redo', '2021/11/04', '2025/04/02')],
+    [Keys.PATRONES_ADVANCED_STRANGLER_FIG, new Referencia('https://martinfowler.com/bliki/StranglerFigApplication.html', 'StranglerFig App', PATRONES_ADVANCED_KEY, 'StranglerFig App', '2023/02/12', '2024/09/22')
         .addRelatedItems(Keys.LEYES_CONWAY)
     ],
     [Keys.PATRONES_ADVANCED_CLOUD_DESIGN_PATTERNS, new Referencia('https://learn.microsoft.com/es-mx/azure/architecture/patterns/', 'Patrones Para la Nube', PATRONES_ADVANCED_KEY, 'Patrones Nube', '2024/06/02')
@@ -1329,19 +1329,19 @@ export const PATRONES_ADVANCED_REF = new Map<string, Referencia>([
 
 export const PEOPLE_KEY = 'Personas';
 export const PEOPLE_REF = new Map<string, Referencia>([
-    [Keys.PEOPLE_PEOPLE_PROCESS_TECNOLOGY, new Referencia('https://blog.invgate.com/es/procesos-personas-y-tecnologia', 'Personas-Procesos-Tecnologia', PEOPLE_KEY, 'Personas y Procesos', '2025/01/08', '2025/06/01')
+    [Keys.PEOPLE_PEOPLE_PROCESS_TECNOLOGY, new Referencia('https://blog.invgate.com/es/procesos-personas-y-tecnologia', 'Personas-Procesos-Tecnologia', PEOPLE_KEY, 'Personas y Procesos', '2021/07/05', '2025/06/01')
         .addMoreReferences('https://www.heflo.com/es/blog/personas-procesos-tecnologia')
     ],
-    [Keys.PEOPLE_SERVICE_MANAGEMENT, new Referencia('https://www.ambit-bst.com/blog/itsm.-todo-lo-que-debes-saber-sobre-la-gesti%C3%B3n-de-servicios-it', 'Gestión de servicios tecnologicos', PEOPLE_KEY, 'Gestión de servicios')],
-    [Keys.PEOPLE_ASSET_MANAGEMENT, new Referencia('https://freshservice.com/latam/it-asset-management-software/', 'Gestión de activos', PEOPLE_KEY, 'Gestión de activos')],
-    [Keys.PEOPLE_CUSTOMER_LOYALTY, new Referencia('https://elviajedelcliente.com/fidelizacion-de-clientes/', 'Fidelización de los clientes', PEOPLE_KEY, 'Fidelizacion')],
-    [Keys.PEOPLE_DIKW, new Referencia('https://programmerclick.com/article/46021807934/', 'Datos-Información-Conocimiento-Sabiduría', PEOPLE_KEY, 'Modelo DIKW')],
-    [Keys.PEOPLE_GESTION_EXPECTATIVAS, new Referencia('https://brainsandbeards.com/blog/expectation-management', 'Gestion de expectativas', PEOPLE_KEY, 'Gestion de expectativas', '', '2026/06/27')],
-    [Keys.PEOPLE_CAPA_8, new Referencia('https://www.merca20.com/que-es-un-error-de-capa-8-y-como-evitas-que-arruine-tu-marketing/', 'Capa 8', PEOPLE_KEY, 'Error en capa 8', '', '2025/04/23')
+    [Keys.PEOPLE_SERVICE_MANAGEMENT, new Referencia('https://www.ambit-bst.com/blog/itsm.-todo-lo-que-debes-saber-sobre-la-gesti%C3%B3n-de-servicios-it', 'Gestión de servicios tecnologicos', PEOPLE_KEY, 'Gestión de servicios', '2021/07/05')],
+    [Keys.PEOPLE_ASSET_MANAGEMENT, new Referencia('https://freshservice.com/latam/it-asset-management-software/', 'Gestión de activos', PEOPLE_KEY, 'Gestión de activos', '2021/07/05')],
+    [Keys.PEOPLE_CUSTOMER_LOYALTY, new Referencia('https://elviajedelcliente.com/fidelizacion-de-clientes/', 'Fidelización de los clientes', PEOPLE_KEY, 'Fidelizacion', '2021/07/06')],
+    [Keys.PEOPLE_DIKW, new Referencia('https://programmerclick.com/article/46021807934/', 'Datos-Información-Conocimiento-Sabiduría', PEOPLE_KEY, 'Modelo DIKW', '2022/02/07')],
+    [Keys.PEOPLE_GESTION_EXPECTATIVAS, new Referencia('https://brainsandbeards.com/blog/expectation-management', 'Gestion de expectativas', PEOPLE_KEY, 'Gestion de expectativas', '2022/02/14', '2026/06/27')],
+    [Keys.PEOPLE_CAPA_8, new Referencia('https://www.merca20.com/que-es-un-error-de-capa-8-y-como-evitas-que-arruine-tu-marketing/', 'Capa 8', PEOPLE_KEY, 'Error en capa 8', '2022/04/17', '2025/04/23')
         .addRelatedItems(Keys.HARDWARE_MODEL_OSI)
     ],
-    [Keys.PEOPLE_NO_NEWS_GOOD_NEWS, new Referencia('https://blog.carreralinux.com.ar/2020/05/si-no-hay-noticias-son-buenas-noticias-no-news-good-news/', 'Sin noticias, Son buenas noticias', PEOPLE_KEY, 'No News Good News', '', '2025/02/02')],
-    [Keys.PEOPLE_HACKER_TYPES, new Referencia('https://www.freecodecamp.org/news/white-hat-black-hat-red-hat-hackers/', 'Tipos de Hackers (sombreros)', PEOPLE_KEY, 'Tipos de Hackers')],
+    [Keys.PEOPLE_NO_NEWS_GOOD_NEWS, new Referencia('https://blog.carreralinux.com.ar/2020/05/si-no-hay-noticias-son-buenas-noticias-no-news-good-news/', 'Sin noticias, Son buenas noticias', PEOPLE_KEY, 'No News Good News', '2022/05/19', '2025/02/02')],
+    [Keys.PEOPLE_HACKER_TYPES, new Referencia('https://www.freecodecamp.org/news/white-hat-black-hat-red-hat-hackers/', 'Tipos de Hackers (sombreros)', PEOPLE_KEY, 'Tipos de Hackers', '2022/09/18')],
     [Keys.PEOPLE_SINDROMES_LABORALES, new Referencia('https://www.sage.com/es-es/blog/burnout-procusto-y-otros-14-sindromes-tipicos-del-mundo-empresarial/#gate-263a5c00-99e4-4e71-8421-469deda8e674', 'Sindromes laborales', PEOPLE_KEY, 'Sindromes Laborales', '2023/06/26')],
     [Keys.PEOPLE_ICEBERG_IGNORANCE, new Referencia('https://prevencontrol.com/prevenblog/y-tu-cuanto-sabes-acerca-de-lo-que-ocurre-en-tu-organizacion/', 'Iceberg de la Ignorancia', PEOPLE_KEY, 'Iceberg de la Ignorancia', '2023/08/04')],
     [Keys.PEOPLE_LANGUAGE_UBICUOS, new Referencia('https://hackernoon.com/ubiquitous-language-a-key-to-success-in-professional-environments/', 'Lenguaje Ubicuo', PEOPLE_KEY, 'Lenguaje Ubicuo', '2023/09/03')
@@ -1371,44 +1371,44 @@ export const PEOPLE_REF = new Map<string, Referencia>([
 
 export const POO_KEY = 'POO';
 export const POO_REF = new Map<string, Referencia>([
-    [Keys.POO_POO, new Referencia('https://desarrolloweb.com/articulos/499.php', 'Programación Orientada a Objetos', POO_KEY, 'POO')],
-    [Keys.POO_PILARES, new Referencia('https://www.campusmvp.es/recursos/post/los-conceptos-fundamentales-sobre-programacion-orientada-objetos-explicados-de-manera-simple.aspx', 'Pilares de POO', POO_KEY, 'Pilares POO', '', '2025/12/21')
+    [Keys.POO_POO, new Referencia('https://desarrolloweb.com/articulos/499.php', 'Programación Orientada a Objetos', POO_KEY, 'POO', '2021/01/09')],
+    [Keys.POO_PILARES, new Referencia('https://www.campusmvp.es/recursos/post/los-conceptos-fundamentales-sobre-programacion-orientada-objetos-explicados-de-manera-simple.aspx', 'Pilares de POO', POO_KEY, 'Pilares POO', '2021/01/09', '2025/12/21')
         .addMoreReferences('https://blog.stackademic.com/every-java-developer-claims-to-know-oop-these-6-secrets-prove-who-actually-does-ef0b64ef2166')
     ],
-    [Keys.POO_COMPOSICION, new Referencia('https://www.seas.es/blog/informatica/agregacion-vs-composicion-en-diagramas-de-clases-uml/', 'Agregación & Composición', POO_KEY, 'Relaciones')],
-    [Keys.POO_STATIC, new Referencia('https://desarrolloweb.com/articulos/metodos-atributos-static-poo.html', 'palabra reservada static', POO_KEY, 'Static en POO')],
-    [Keys.POO_DESIGN_COUPLING, new Referencia('https://jummp.wordpress.com/2010/06/26/acoplamiento-aferente-acoplamiento-eferente-inestabilidad-y-abstraccion-i/', 'Tipos de acoplamiento', POO_KEY, 'Acoplamiento', '', '2026/03/08')
+    [Keys.POO_COMPOSICION, new Referencia('https://www.seas.es/blog/informatica/agregacion-vs-composicion-en-diagramas-de-clases-uml/', 'Agregación & Composición', POO_KEY, 'Relaciones', '2021/04/25')],
+    [Keys.POO_STATIC, new Referencia('https://desarrolloweb.com/articulos/metodos-atributos-static-poo.html', 'palabra reservada static', POO_KEY, 'Static en POO', '2021/01/09')],
+    [Keys.POO_DESIGN_COUPLING, new Referencia('https://jummp.wordpress.com/2010/06/26/acoplamiento-aferente-acoplamiento-eferente-inestabilidad-y-abstraccion-i/', 'Tipos de acoplamiento', POO_KEY, 'Acoplamiento', '2021/05/13', '2026/03/08')
         .addRelatedItems(Keys.ANALISIS_COHESERS_DECOUPLERS, Keys.SYSTEM_THINKING_II)
         .addMoreReferences('https://jummp.wordpress.com/2010/06/27/acoplamiento-aferente-acoplamiento-eferente-inestabilidad-y-abstraccion-ii/', 'https://jummp.wordpress.com/2010/09/19/desarrollo-de-software-la-cohesion/')
     ],
-    [Keys.POO_DESIGN_BY_CONTRACT, new Referencia('https://dosideas.com/wiki/Dise%C3%B1o_Por_Contrato', 'Diseño por Contratos', POO_KEY, 'Contratos I', '', '2025/01/08')],
+    [Keys.POO_DESIGN_BY_CONTRACT, new Referencia('https://dosideas.com/wiki/Dise%C3%B1o_Por_Contrato', 'Diseño por Contratos', POO_KEY, 'Contratos I', '2021/05/13', '2025/01/08')],
     [Keys.POO_DESIGN_BY_CONTRACT_PARTS, new Referencia('https://opendatascience.com/dissecting-the-software-designing-approach-of-design-by-contract/', 'Pre/Post condiciones, Invariantes', POO_KEY, 'Contratos II', '2025/01/08')
         .addRelatedItems(Keys.PRINCIPIOS_SOLID)
     ],
-    [Keys.POO_DESCOMPOSITION, new Referencia('http://miguedt.blogspot.com/2013/01/descomposicion-funcional.html', 'Descomposición', POO_KEY, 'Descomposición')],
-    [Keys.POO_HERENCIA, new Referencia('https://www.ecured.cu/Herencia_(Inform%C3%A1tica)', 'Herencia', POO_KEY, 'Herencia', '', '2024/12/10')],
+    [Keys.POO_DESCOMPOSITION, new Referencia('http://miguedt.blogspot.com/2013/01/descomposicion-funcional.html', 'Descomposición', POO_KEY, 'Descomposición', '2021/05/23')],
+    [Keys.POO_HERENCIA, new Referencia('https://www.ecured.cu/Herencia_(Inform%C3%A1tica)', 'Herencia', POO_KEY, 'Herencia', '2021/01/09', '2024/12/10')],
     [Keys.POO_INTERFACES, new Referencia('https://blog.stackademic.com/why-your-java-interfaces-are-just-fancy-comments-6cd86e97c382', 'Cuando usar Interfaces', POO_KEY, 'Interfaces', '2025/09/20')
         .addRelatedItems(Keys.ANALISIS_COMPORTAMIENTO, Keys.PRINCIPIOS_SOC, Keys.PRINCIPIOS_SOLID, Keys.FRAMEWORKS_IOD_SPRING, Keys.BUILD_SDK_VS_API, Keys.BUENAS_PRACTICAS_INDIRECTION, Keys.CALIDAD_CODING_PRINCIPLES, Keys.ARQUITECTURAS_IMPL_HEXAGONAL)
         .addMoreReferences('https://www.baeldung.com/cs/program-to-interface', 'https://stackoverflow.com/questions/639592/why-are-interfaces-preferred-to-abstract-classes')
     ],
-    [Keys.POO_POLIMORFISMO, new Referencia('https://ifgeekthen.nttdata.com/es/polimorfismo-en-java-programaci%C3%B3n-orientada-objetos', 'Polimorfismo & Sobrecarga', POO_KEY, 'Polimorfismo/Sobrecarga', '', '2025/03/19')
+    [Keys.POO_POLIMORFISMO, new Referencia('https://ifgeekthen.nttdata.com/es/polimorfismo-en-java-programaci%C3%B3n-orientada-objetos', 'Polimorfismo & Sobrecarga', POO_KEY, 'Polimorfismo/Sobrecarga', '2021/06/06', '2025/03/19')
         .addRelatedItems(Keys.COMPILACION_COMPILACION, Keys.META_CARACTERISTICAS_GENERICS, Keys.PRINCIPIOS_SOLID)
     ],
-    [Keys.POO_HERENCIA_COMPOSICION, new Referencia('https://devexperto.com/herencia-vs-composicion/', 'Herencia VS Composición', POO_KEY, 'Herencia VS Composición', '', '2025/03/20')],
-    [Keys.POO_ENLACES, new Referencia('https://www.geeksforgeeks.org/static-vs-dynamic-binding-in-java/', 'Enlace estatico & dinamico', POO_KEY, 'Enlaces', '', '2024/10/27')],
-    [Keys.POO_COUPLING_COMPONENTS, new Referencia('https://mg-laboratory.tistory.com/189', 'Acoplamiento de componentes', POO_KEY, 'SDP, ADP, SAP')
+    [Keys.POO_HERENCIA_COMPOSICION, new Referencia('https://devexperto.com/herencia-vs-composicion/', 'Herencia VS Composición', POO_KEY, 'Herencia VS Composición', '2021/06/06', '2025/03/20')],
+    [Keys.POO_ENLACES, new Referencia('https://www.geeksforgeeks.org/static-vs-dynamic-binding-in-java/', 'Enlace estatico & dinamico', POO_KEY, 'Enlaces', '2021/05/23', '2024/10/27')],
+    [Keys.POO_COUPLING_COMPONENTS, new Referencia('https://mg-laboratory.tistory.com/189', 'Acoplamiento de componentes', POO_KEY, 'SDP, ADP, SAP', '2022/02/25')
         .addRelatedItems(Keys.ARQUITECTURAS_IMPL_DESCOMPOSICION_MODULAR)
     ],
-    [Keys.POO_BEGINING, new Referencia('https://medium.com/javascript-scene/the-forgotten-history-of-oop-88d71b9b2d9f', 'Nacimiento de POO', POO_KEY, 'Inicios de POO')],
-    [Keys.POO_INMUTABILITY, new Referencia('https://www.campusmvp.es/recursos/post/programacion-funcional-inmutabilidad-y-funciones-puras.aspx', 'Inmutabilidad', POO_KEY, 'Inmutabilidad')],
-    [Keys.POO_TYPES_POLIMORFISMO, new Referencia('https://medium.com/lenguajes-y-dialectos-en-programaci%C3%B3n/polimorfismo-y-paradigmas-tipos-y-ejemplos-ca6a56093a66', 'Tipos de Polimorfismo', POO_KEY, 'Tipos de Polimorfismo')],
+    [Keys.POO_BEGINING, new Referencia('https://medium.com/javascript-scene/the-forgotten-history-of-oop-88d71b9b2d9f', 'Nacimiento de POO', POO_KEY, 'Inicios de POO', '2022/07/04')],
+    [Keys.POO_INMUTABILITY, new Referencia('https://www.campusmvp.es/recursos/post/programacion-funcional-inmutabilidad-y-funciones-puras.aspx', 'Inmutabilidad', POO_KEY, 'Inmutabilidad', '2022/09/11')],
+    [Keys.POO_TYPES_POLIMORFISMO, new Referencia('https://medium.com/lenguajes-y-dialectos-en-programaci%C3%B3n/polimorfismo-y-paradigmas-tipos-y-ejemplos-ca6a56093a66', 'Tipos de Polimorfismo', POO_KEY, 'Tipos de Polimorfismo', '2022/10/12')],
     [Keys.POO_FACTORY_METODS, new Referencia('https://www.baeldung.com/java-constructors-vs-static-factory-methods', 'Factory Methods', POO_KEY, 'Factory Methods', '2022/11/07')],
     [Keys.POO_INTERFACES_OVER_INHERITANCE, new Referencia('https://www.infoworld.com/article/2073649/why-extends-is-evil.html', 'Interfaces VS Herencia', POO_KEY, 'Interfaces VS Herencia', '2023/03/13')],
-    [Keys.POO_ENUMS, new Referencia('https://jarroba.com/enum-enumerados-en-java-con-ejemplos/', 'Enumeraciones', POO_KEY, 'Enumeraciones', '', '2025/12/07')
+    [Keys.POO_ENUMS, new Referencia('https://jarroba.com/enum-enumerados-en-java-con-ejemplos/', 'Enumeraciones', POO_KEY, 'Enumeraciones', '2024/04/06', '2025/12/07')
         .addRelatedItems(Keys.META_ESTRUCTURAS_VALUE_OBJECTS, Keys.ESTRATEGIAS_DESARROLLO_DDD)
         .addMoreReferences('https://blog.stackademic.com/stop-using-static-final-constants-java-enums-exist-for-a-reason-most-devs-learn-this-too-late-4cc346e93d8e')
     ],
-    [Keys.POO_COUPLING_AND_COHESION, new Referencia('https://ducmanhphan.github.io/2019-03-23-Coupling-and-Cohension-in-OOP/', 'Acoplamiento & Cohesion', POO_KEY, 'Acoplamiento & Cohesion', '', '2024/10/27')],
+    [Keys.POO_COUPLING_AND_COHESION, new Referencia('https://ducmanhphan.github.io/2019-03-23-Coupling-and-Cohension-in-OOP/', 'Acoplamiento & Cohesion', POO_KEY, 'Acoplamiento & Cohesion', '2024/10/27', '2024/10/28')],
     [Keys.POO_CALISTHENICS, new Referencia('https://keyvanakbary.com/object-calisthenics-mejora-tu-diseno-orientado-a-objetos/', 'Calistenia de Objetos', POO_KEY, 'Calistenia de Objetos', '2025/09/02')
         .addRelatedItems(Keys.CALIDAD_IF_ELSE, Keys.BUENAS_PRACTICAS_DEMETER, Keys.PRINCIPIOS_SOLID, Keys.BUENAS_PRACTICAS_COMPLEJIDAD, Keys.META_ESTRUCTURAS_VALUE_OBJECTS)
     ],
@@ -1419,32 +1419,32 @@ export const POO_REF = new Map<string, Referencia>([
 
 export const TESTING_KEY = 'Testing';
 export const TESTING_REF = new Map<string, Referencia>([
-    [Keys.TESTING_PRINCIPLES, new Referencia('https://www.hiberus.com/crecemos-contigo/siete-principios-que-deben-guiar-el-testing-de-software-segun-istqb/', 'Principios de testing (ISTQB)', TESTING_KEY, 'Principios de testing', '', '2025/04/05')
+    [Keys.TESTING_PRINCIPLES, new Referencia('https://www.hiberus.com/crecemos-contigo/siete-principios-que-deben-guiar-el-testing-de-software-segun-istqb/', 'Principios de testing (ISTQB)', TESTING_KEY, 'Principios de testing', '2021/02/21', '2025/04/05')
         .addRelatedItems(Keys.ESTRATEGIAS_DESARROLLO_SDLC, Keys.CALIDAD_ANALYST_QA)
     ],
-    [Keys.TESTING_MANIFIESTO, new Referencia('https://www.adictosaltrabajo.com/2019/12/18/testing-en-un-mundo-agile/', 'Testing manifiesto', TESTING_KEY, 'Testing manifiesto', '', '2025/08/19')
+    [Keys.TESTING_MANIFIESTO, new Referencia('https://www.adictosaltrabajo.com/2019/12/18/testing-en-un-mundo-agile/', 'Testing manifiesto', TESTING_KEY, 'Testing manifiesto', '2021/02/21', '2025/08/19')
         .addRelatedItems(Keys.ESTRATEGIAS_DESARROLLO_SDLC)
     ],
-    [Keys.TESTING_TYPES, new Referencia('https://www.certus.edu.pe/blog/pruebas-de-software-importancia/', 'Tipos de pruebas', TESTING_KEY, 'Tipos', '', '2024/07/11')],
-    [Keys.TESTING_BENEFICIOS, new Referencia('https://platzi.com/blog/testing-ventajas-formas-de-realizar-pruebas/', 'Beneficios del testing', TESTING_KEY, 'Beneficios')],
-    [Keys.TESTING_NAMING, new Referencia('https://www.petrikainulainen.net/programming/testing/writing-clean-tests-naming-matters/', 'Nombramiento de los componentes', TESTING_KEY, 'Nombramiento')],
-    [Keys.TESTING_FIRST, new Referencia('https://www.paradigmadigital.com/dev/principio-first-aumentar-la-calidad-tests-unitarios/', 'Principio FIRST', TESTING_KEY, 'Principio FIRST')],
-    [Keys.TESTING_DATA_SUT_DOC, new Referencia('https://www.javiergarzas.com/2015/09/que-estoy-probando-y-cuales-son-mis-dependencias-en-testing.html', 'SUT & DOC', TESTING_KEY, 'SUT & DOC', '', '2024/07/14')],
-    [Keys.TESTING_MOCKS, new Referencia('https://www.codurance.com/publications/2019/04/08/introduction-to-test-doubles', 'Mocks', TESTING_KEY, 'Mocks')],
+    [Keys.TESTING_TYPES, new Referencia('https://www.certus.edu.pe/blog/pruebas-de-software-importancia/', 'Tipos de pruebas', TESTING_KEY, 'Tipos', '2021/02/21', '2024/07/11')],
+    [Keys.TESTING_BENEFICIOS, new Referencia('https://platzi.com/blog/testing-ventajas-formas-de-realizar-pruebas/', 'Beneficios del testing', TESTING_KEY, 'Beneficios', '2021/02/21')],
+    [Keys.TESTING_NAMING, new Referencia('https://www.petrikainulainen.net/programming/testing/writing-clean-tests-naming-matters/', 'Nombramiento de los componentes', TESTING_KEY, 'Nombramiento', '2021/02/21')],
+    [Keys.TESTING_FIRST, new Referencia('https://www.paradigmadigital.com/dev/principio-first-aumentar-la-calidad-tests-unitarios/', 'Principio FIRST', TESTING_KEY, 'Principio FIRST', '2021/02/21')],
+    [Keys.TESTING_DATA_SUT_DOC, new Referencia('https://www.javiergarzas.com/2015/09/que-estoy-probando-y-cuales-son-mis-dependencias-en-testing.html', 'SUT & DOC', TESTING_KEY, 'SUT & DOC', '2021/02/21', '2024/07/14')],
+    [Keys.TESTING_MOCKS, new Referencia('https://www.codurance.com/publications/2019/04/08/introduction-to-test-doubles', 'Mocks', TESTING_KEY, 'Mocks', '2021/02/21')],
     [Keys.TESTING_AAA_GWT, new Referencia('https://medium.com/beyond-the-brackets/mastering-testing-patterns-aaa-gwt-and-beyond-3e7f21e37d88', 'Patrones de pruebas', TESTING_KEY, 'AAA & GWT', '2024/07/11', '2026/02/08')
         .addRelatedItems(Keys.PEOPLE_LANGUAGE_UBICUOS, Keys.ESTRATEGIAS_DESARROLLO_BDD, Keys.ESTRATEGIAS_DESARROLLO_TDD, Keys.PRINCIPIOS_DRY)
         .addMoreReferences('https://softwareengineering.stackexchange.com/questions/308160/differences-between-given-when-then-gwt-and-arrange-act-assert-aaa')
     ],
-    [Keys.TESTING_PIRAMIDE, new Referencia('https://medium.com/@wc.testing.qa/la-famosa-pir%C3%A1mide-de-cohn-y-la-dura-realidad-e1250dfbe5f3', 'Piramide de tests', TESTING_KEY, 'Piramide de tests', '', '2024/12/26')],
-    [Keys.TESTING_TRIANGULO, new Referencia('https://proyectosagiles.org/triangulo-hierro/', 'Triangulo de Hierro', TESTING_KEY, 'Triangulo de Hierro', '', '2026/02/07')
+    [Keys.TESTING_PIRAMIDE, new Referencia('https://medium.com/@wc.testing.qa/la-famosa-pir%C3%A1mide-de-cohn-y-la-dura-realidad-e1250dfbe5f3', 'Piramide de tests', TESTING_KEY, 'Piramide de tests', '2021/04/17', '2024/12/26')],
+    [Keys.TESTING_TRIANGULO, new Referencia('https://proyectosagiles.org/triangulo-hierro/', 'Triangulo de Hierro', TESTING_KEY, 'Triangulo de Hierro', '2021/04/17', '2026/02/07')
         .addMoreReferences('https://www.linkedin.com/posts/jgarzas_alcance-tiempo-y-coste-el-cliente-s%C3%B3lo-activity-7425237597343596544-7cpO/')
     ],
-    [Keys.TESTING_COBERTURA, new Referencia('https://www.atlassian.com/es/continuous-delivery/software-testing/code-coverage', 'Cobertura de pruebas', TESTING_KEY, 'Cobertura', '', '2026/10/30')
+    [Keys.TESTING_COBERTURA, new Referencia('https://www.atlassian.com/es/continuous-delivery/software-testing/code-coverage', 'Cobertura de pruebas', TESTING_KEY, 'Cobertura', '2021/04/17', '2026/10/30')
         .addRelatedItems(Keys.CALIDAD_CODING_PRINCIPLES, Keys.CD_CI_CI_CD)
         .addMoreReferences('https://stackoverflow.com/questions/22802698/whats-the-difference-between-dead-code-and-unreachable-code')
     ],
     [Keys.TESTING_FALSES_POSITIVES_NEGATIVES, new Referencia('https://www.browserstack.com/guide/false-positives-and-false-negatives-in-testing', 'Falsos positivos & Falsos negativos', TESTING_KEY, 'Falsos Resultados', '2024/07/11', '2025/04/26')],
-    [Keys.TESTING_QUALITY_ASSURANCE, new Referencia('https://www.bbvaapimarket.com/es/mundo-api/que-es-qa-y-por-que-no-debe-faltar-en-tu-proyecto/', '¿ Que es QA ?', TESTING_KEY, 'Quality Assurance', '', '2025/03/15')
+    [Keys.TESTING_QUALITY_ASSURANCE, new Referencia('https://www.bbvaapimarket.com/es/mundo-api/que-es-qa-y-por-que-no-debe-faltar-en-tu-proyecto/', '¿ Que es QA ?', TESTING_KEY, 'Quality Assurance', '2021/06/19', '2025/03/15')
         .addRelatedItems(Keys.PEOPLE_GESTION_EXPECTATIVAS)
     ],
     [Keys.TESTING_DATA_CREATION, new Referencia('https://www.linkedin.com/pulse/creating-test-data-object-mother-builder-patterns-alves-pimenta/', 'Patrones de creación de datos', TESTING_KEY, 'Creación de datos', '2024/07/11')],
@@ -1477,26 +1477,26 @@ export const TESTING_REF = new Map<string, Referencia>([
 
 export const TESTING_ADVANCED_KEY = 'Testing-Avanzado';
 export const TESTING_ADVANCED_REF = new Map<string, Referencia>([
-    [Keys.TESTING_ADVANCED_CAJA_NEGRA_CAJA_BLANCA, new Referencia('https://www.testermoderno.com/caja-blanca-vs-caja-negra/', 'Tests de Caja Negra & Caja Blanca', TESTING_ADVANCED_KEY, 'Caja Negra & Blanca', '', '2025/07/06')],
+    [Keys.TESTING_ADVANCED_CAJA_NEGRA_CAJA_BLANCA, new Referencia('https://www.testermoderno.com/caja-blanca-vs-caja-negra/', 'Tests de Caja Negra & Caja Blanca', TESTING_ADVANCED_KEY, 'Caja Negra & Blanca', '2021/09/23', '2025/07/06')],
     [Keys.TESTING_ADVANCED_VALOR_LIMITE, new Referencia('https://www.linkedin.com/pulse/an%C3%A1lisis-de-valores-l%C3%ADmite-asegurando-la-calidad-en-los-oscar-trejo-taeff/', 'Valores limite', TESTING_ADVANCED_KEY, 'Valores Limites', '2024/07/14', '2025/01/04')],
     [Keys.TESTING_CLASES_EQUIVALENCIA, new Referencia('https://katalon.com/resources-center/blog/equivalence-class-partitioning-guide', 'Clases de equivalencia', TESTING_ADVANCED_KEY, 'Equivalencias', '2024/07/14', '2025/07/07')],
     [Keys.TESTING_GRAFOS_CAUSA_EFECTO, new Referencia('https://www.softwaretestinghelp.com/cause-and-effect-graph-test-case-writing-technique/', 'Grafos Causa -> Efecto', TESTING_ADVANCED_KEY, 'Causa -> Efecto', '2024/07/14', '2025/07/07')],
-    [Keys.TESTING_ADVANCED_TYPES_TESTS, new Referencia('https://www.softwaretestinghelp.com/types-of-software-testing/', 'Clasificación de las pruebas', TESTING_ADVANCED_KEY, 'Tipos de pruebas')],
-    [Keys.TESTING_ADVANCED_OUTSIDE_INSIDE, new Referencia('https://www.adictosaltrabajo.com/2016/01/29/tdd-outside-in-vs-inside-out/', 'TDD: Outside-In VS Inside-out', TESTING_ADVANCED_KEY, 'Outside & Inside', '', '2024/07/14')
+    [Keys.TESTING_ADVANCED_TYPES_TESTS, new Referencia('https://www.softwaretestinghelp.com/types-of-software-testing/', 'Clasificación de las pruebas', TESTING_ADVANCED_KEY, 'Tipos de pruebas', '2021/10/15')],
+    [Keys.TESTING_ADVANCED_OUTSIDE_INSIDE, new Referencia('https://www.adictosaltrabajo.com/2016/01/29/tdd-outside-in-vs-inside-out/', 'TDD: Outside-In VS Inside-out', TESTING_ADVANCED_KEY, 'Outside & Inside', '2022/01/27', '2024/07/14')
         .addRelatedItems(Keys.ESTRATEGIAS_DESARROLLO_TDD)
     ],
-    [Keys.TESTING_ADVANCED_CASOS_DE_PRUEBA, new Referencia('https://medium.com/grupo-carricay/qu%C3%A9-son-los-casos-de-pruebas-4893799b5b84', 'Casos de prueba', TESTING_ADVANCED_KEY, 'Casos de prueba', '', '2026/03/18')
+    [Keys.TESTING_ADVANCED_CASOS_DE_PRUEBA, new Referencia('https://medium.com/grupo-carricay/qu%C3%A9-son-los-casos-de-pruebas-4893799b5b84', 'Casos de prueba', TESTING_ADVANCED_KEY, 'Casos de prueba', '2022/04/12', '2026/03/18')
         .addRelatedItems(Keys.USER_HISTORIES_USER_HISTORIES, Keys.ESTRATEGIAS_DESARROLLO_ATDD, Keys.AGILES_REQUISITOS_AGILES)
     ],
     [Keys.TESTING_ADVANCED_CORNER_AND_EDGE_CASE, new Referencia('https://www.educative.io/answers/corner-case-vs-edge-case', 'Corner Case Vs Edge Case', TESTING_ADVANCED_KEY, 'Corner & Edge Case', '2026/03/18')
         .addRelatedItems(Keys.USER_HISTORIES_USE_CASE_REQUISITOS)
     ],
-    [Keys.TESTING_ADVANCED_USES_CASES, new Referencia('https://blogs.encamina.com/piensa-en-software-desarrolla-en-colores/qa-caso-de-uso-vs-caso-de-prueba/', 'Casos de uso', TESTING_ADVANCED_KEY, 'Casos de uso', '', '2025/05/04')
+    [Keys.TESTING_ADVANCED_USES_CASES, new Referencia('https://blogs.encamina.com/piensa-en-software-desarrolla-en-colores/qa-caso-de-uso-vs-caso-de-prueba/', 'Casos de uso', TESTING_ADVANCED_KEY, 'Casos de uso', '2022/04/23', '2025/05/04')
         .addRelatedItems(Keys.USER_HISTORIES_USE_CASE_REQUISITOS, Keys.UML_USE_CASES)
     ],
-    [Keys.TESTING_ADVANCED_SMELLS_CODES_I, new Referencia('https://codingcraftsman.wordpress.com/2018/09/27/test-smells/', 'Smells codes en testing I', TESTING_ADVANCED_KEY, 'Smells codes en testing I')],
-    [Keys.TESTING_ADVANCED_SMELLS_CODES_II, new Referencia('https://codingcraftsman.wordpress.com/2018/09/27/test-smells/', 'Smells codes en testing II', TESTING_ADVANCED_KEY, 'Smells codes en testing II')],
-    [Keys.TESTING_ADVANCED_MUTATION, new Referencia('https://spa.myservername.com/what-is-mutation-testing', 'Tests de mutación', TESTING_ADVANCED_KEY, 'Pruebas de mutación')],
+    [Keys.TESTING_ADVANCED_SMELLS_CODES_I, new Referencia('https://codingcraftsman.wordpress.com/2018/09/27/test-smells/', 'Smells codes en testing I', TESTING_ADVANCED_KEY, 'Smells codes en testing I', '2022/06/01')],
+    [Keys.TESTING_ADVANCED_SMELLS_CODES_II, new Referencia('https://codingcraftsman.wordpress.com/2018/09/27/test-smells/', 'Smells codes en testing II', TESTING_ADVANCED_KEY, 'Smells codes en testing II', '2022/06/02')],
+    [Keys.TESTING_ADVANCED_MUTATION, new Referencia('https://spa.myservername.com/what-is-mutation-testing', 'Tests de mutación', TESTING_ADVANCED_KEY, 'Pruebas de mutación', '2022/06/06')],
     [Keys.TESTING_ADVANCED_ANTI_PATTERNS, new Referencia('https://agileinaflash.blogspot.com/2009/06/tdd-antipatterns.html', 'TDD Antipatrones', TESTING_ADVANCED_KEY, 'TDD Antipatrones', '2024/07/14')
         .addRelatedItems(Keys.ESTRATEGIAS_DESARROLLO_TDD, Keys.TESTING_DATA_SUT_DOC)
     ],
