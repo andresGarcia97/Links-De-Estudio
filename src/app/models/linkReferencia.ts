@@ -1111,7 +1111,10 @@ export const APIS_REF = new Map<string, Referencia>([
     [Keys.APIS_ARQUITECTURAL_STYLES, new Referencia('https://www.linkedin.com/feed/update/urn:li:activity:7095365669969350656/', 'Estilos de Arquitectura API', APIS_KEY, 'Estilos de Arquitectura API', '2023/09/08', '2025/05/25')
         .addMoreReferences('https://www.linkedin.com/posts/sahnlam_the-evolving-landscape-of-api-protocols-activity-7327908459499134976-QxHK/')
     ],
-    [Keys.APIS_URI, new Referencia('https://www.techtarget.com/whatis/definition/URI-Uniform-Resource-Identifier', 'Uniform Resource Identifier', APIS_KEY, 'URI & URL', '2023/11/03', '2025/08/09')],
+    [Keys.APIS_URI, new Referencia('https://www.techtarget.com/whatis/definition/URI-Uniform-Resource-Identifier', 'Uniform Resource Identifier', APIS_KEY, 'URI & URL', '2023/11/03', '2026/12/07')
+        .addMoreReferences(Keys.HARDWARE_PROTOCOLS, Keys.HARDWARE_MODEL_OSI)
+        .addMoreReferences('https://www.linkedin.com/posts/what-happens-when-you-type-a-url-in-a-browser-share-7528837355206569984-UBMF/')
+    ],
     [Keys.APIS_TESTING, new Referencia('https://blog.bytebytego.com/p/ep83-explaining-9-types-of-api-testing#%C2%A7explaining-types-of-api-testing', 'API Testing', APIS_KEY, 'Testing in APIs', '2023/11/13')],
     [Keys.APIS_IDEMPOTENCIA, new Referencia('https://restfulapi.net/idempotent-rest-apis/', 'APIs Idempotentes', APIS_KEY, 'APIs & Idempotencia', '2024/02/17', '2026/07/13')
         .addRelatedItems(Keys.MICROSERVICES_ADVANCED_IDEMPOTENCY_II)

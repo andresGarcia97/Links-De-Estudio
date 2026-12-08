@@ -267,7 +267,22 @@
     "&bull; <strong>Authority:</strong> Se compone de un nombre(dominio) registrado o una dirección IP, autenticacion(opcional), puerto(opcional) ",
     "&bull; <strong>Path:</strong> La ruta al recurso, separada por (/) y no puede empezar con (//)",
     "&bull; <strong>Query:</strong> Cadena de datos no jerarquicos, que suele ser una secuencia de pares atributo-valor, separados por (&) generalmente ",
-    "&bull; <strong>Fragment:</strong> Contiene un identificador que proporciona dirección a un recurso secundario, separado por (#) "
+    "&bull; <strong>Fragment:</strong> Contiene un identificador que proporciona dirección a un recurso secundario, separado por (#) ",
+    "",
+    "<strong>¿ Que pasa cuando se escribe una URL en el navegador ?</strong>",
+    "- <strong>Resolución DNS:</strong> El navegador necesita la dirección IP detras de cualquier sitio ",
+    " - <strong>TCP handshake:</strong> SYN (cliente) → SYN-ACK (servidor) → ACK (cliente) Tres paquetes, un viaje ida y vuelta ",
+    "  - <strong>TLS handshake:</strong> Tras TCP, el cliente y el servidor negocian el cifrado, el servidor presenta su certificado, el cliente lo verifica frente ",
+    "  &bull; A una CA de confianza acuerdan un conjunto de cifrados e intercambian claves, todo el tráfico posterior está cifrado ",
+    "   - <strong>HTTP Request:</strong> El navegador envía la petición y sus encabezados, el servidor enruta la solicitud hasta su servidor de aplicaciones ",
+    "    - <strong>Procesamiento:</strong> El servidor de aplicaciones gestiona la solicitud, autenticación, consultas a BD, caché, para construir finalmente la respuesta ",
+    "     - <strong>HTTP Response:</strong> El servidor retorna el estado de la petición, además de metadata util para el navegador ",
+    "      - <strong>Renderizado:</strong> ",
+    "      &bull; El navegador analiza HTML y construye el árbol del DOM ",
+    "      &bull; Enlaces y uso del CSS ",
+    "      &bull; Encuentra etiquetas de script: fetch, execute (puede bloquear el análisis si no es asíncrono o diferido) ",
+    "      &bull; Combina DOM + CSSOM en el árbol de renderizado, calcula el diseño y pinta los pixeles ",
+    "      &bull; Se realizan solicitudes adicionales de imágenes, fuentes y datos del API "
   ],
   "apiTesting": [
     "<strong>Pruebas de humo:</strong> Validación simple de que el API funcione y nada se rompa",
