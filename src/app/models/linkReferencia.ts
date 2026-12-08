@@ -1089,11 +1089,11 @@ export const APIS_REF = new Map<string, Referencia>([
         .addRelatedItems(Keys.VERSIONAMIENTO_DOCUMENTATION, Keys.ARQUITECTURAS_IMPL_CLIENTE_SERVIDOR)
         .addMoreReferences('https://www.computerweekly.com/es/definicion/Interfaz-de-programacion-de-aplicaciones-API')
     ],
-    [Keys.APIS_REST_FULL, new Referencia('https://www.enmilocalfunciona.io/servicios-web-restful-i-introduccion/', 'Rest & Restfull', APIS_KEY, 'Rest & RestFull', '', '2025/05/25')
+    [Keys.APIS_REST_FULL, new Referencia('https://www.enmilocalfunciona.io/servicios-web-restful-i-introduccion/', 'Rest & Restfull', APIS_KEY, 'Rest & RestFull', '2021/04/17', '2025/05/25')
         .addMoreReferences('https://aws.amazon.com/what-is/restful-api/')
     ],
-    [Keys.APIS_MADURITY, new Referencia('https://restfulapi.net/richardson-maturity-model/', 'Nivel de madurez de una API', APIS_KEY, 'Nivel de Madurez')],
-    [Keys.APIS_HTTP_CODES, new Referencia('https://developer.mozilla.org/es/docs/Web/HTTP/Status', 'Codigos Http', APIS_KEY, 'Codigos HTTP', '', '2026/09/28')],
+    [Keys.APIS_MADURITY, new Referencia('https://restfulapi.net/richardson-maturity-model/', 'Nivel de madurez de una API', APIS_KEY, 'Nivel de Madurez', '2021/06/29')],
+    [Keys.APIS_HTTP_CODES, new Referencia('https://developer.mozilla.org/es/docs/Web/HTTP/Status', 'Codigos Http', APIS_KEY, 'Codigos HTTP', '2021/12/12', '2026/09/28')],
     [Keys.APIS_HTTP_METHODS, new Referencia('https://newsletter.systemdesignclassroom.com/p/a-survival-kit-to-beat-apis-interview', 'Metodos HTTP', APIS_KEY, 'Metodos HTTP', '2026/09/28')
         .addRelatedItems(Keys.PERSISTENCY_CRUD, Keys.SECURITY_AUTHENTICATION_WAYS, Keys.VERSIONAMIENTO_VERSIONAMIENTO, Keys.PERSISTENCY_ADVANCED_UPSERT, Keys.BUILD_SINTAXIS_SEMANTICA)
         .addMoreReferences('https://escueladeprogramacion.net/blog/el-nuevo-metodo-http-query-rfc-10008-guia-de-implementacion')
@@ -1914,16 +1914,16 @@ export const UML_REF = new Map<string, Referencia>([
     [Keys.UML_CLASES, new Referencia('https://diagramasuml.com/diagrama-de-clases/', 'Diagrama de clases', UML_KEY, 'De Clases', '', '2025/04/28')
         .addRelatedItems(Keys.POO_POO, Keys.POO_COMPOSICION)
     ],
-    [Keys.UML_COMPONENTES, new Referencia('https://diagramasuml.com/componentes/', 'Diagrama de componentes', UML_KEY, 'De Componentes')],
-    [Keys.UML_DESPLIEGUE, new Referencia('https://diagramasuml.com/despliegue/', 'Diagrama de despliegue', UML_KEY, 'De Despliegue')],
-    [Keys.UML_USE_CASES, new Referencia('https://diagramasuml.com/casos-de-uso/', 'Diagrama de casos de uso', UML_KEY, 'Casos de Uso')],
-    [Keys.UML_SECUENCIA, new Referencia('https://diagramasuml.com/secuencia/', 'Diagrama de secuencia', UML_KEY, 'De Secuencia')],
-    [Keys.UML_ACTIVIDADES, new Referencia('https://diagramasuml.com/actividades/', 'Diagrama de actividades', UML_KEY, 'De Actividades')],
-    [Keys.UML_PAQUETES, new Referencia('https://diagramasuml.com/paquetes/', 'Diagrama de paquetes', UML_KEY, 'De Paquetes')],
-    [Keys.UML_STATES, new Referencia('https://diagramasuml.com/estados/', 'Diagrama de estados', UML_KEY, 'De Estados')],
+    [Keys.UML_COMPONENTES, new Referencia('https://diagramasuml.com/componentes/', 'Diagrama de componentes', UML_KEY, 'De Componentes', '2021/02/15')],
+    [Keys.UML_DESPLIEGUE, new Referencia('https://diagramasuml.com/despliegue/', 'Diagrama de despliegue', UML_KEY, 'De Despliegue', '2021/02/15')],
+    [Keys.UML_USE_CASES, new Referencia('https://diagramasuml.com/casos-de-uso/', 'Diagrama de casos de uso', UML_KEY, 'Casos de Uso', '2021/02/15')],
+    [Keys.UML_SECUENCIA, new Referencia('https://diagramasuml.com/secuencia/', 'Diagrama de secuencia', UML_KEY, 'De Secuencia', '2021/02/15')],
+    [Keys.UML_ACTIVIDADES, new Referencia('https://diagramasuml.com/actividades/', 'Diagrama de actividades', UML_KEY, 'De Actividades', '2021/02/15')],
+    [Keys.UML_PAQUETES, new Referencia('https://diagramasuml.com/paquetes/', 'Diagrama de paquetes', UML_KEY, 'De Paquetes', '2021/06/06')],
+    [Keys.UML_STATES, new Referencia('https://diagramasuml.com/estados/', 'Diagrama de estados', UML_KEY, 'De Estados', '2021/06/06')],
     [Keys.UML_4_1_VISTA, new Referencia('https://es.wikipedia.org/wiki/Modelo_de_Vistas_de_Arquitectura_4%2B1', 'Modelo 4+1 vistas', UML_KEY, '4+1 Vistas', '', '2025/07/10')],
-    [Keys.UML_TYPES, new Referencia('https://www.microsoft.com/es-co/microsoft-365/business-insights-ideas/resources/guide-to-uml-diagramming-and-database-modeling', 'Tipos de Diagramas', UML_KEY, 'Tipos de Diagramas')],
-    [Keys.UML_MODEL_C4, new Referencia('https://towardsdev.com/how-to-visualize-your-system-architecture-using-the-c4-model-247bd718e914', 'Modelo C4', UML_KEY, 'Model C4')]
+    [Keys.UML_TYPES, new Referencia('https://www.microsoft.com/es-co/microsoft-365/business-insights-ideas/resources/guide-to-uml-diagramming-and-database-modeling', 'Tipos de Diagramas', UML_KEY, 'Tipos de Diagramas', '2023/01/23')],
+    [Keys.UML_MODEL_C4, new Referencia('https://towardsdev.com/how-to-visualize-your-system-architecture-using-the-c4-model-247bd718e914', 'Modelo C4', UML_KEY, 'Model C4', '2024/04/28')]
 ]);
 
 export const VERSIONAMIENTO_KEY = 'Versionamiento';
@@ -1934,7 +1934,7 @@ export const VERSIONAMIENTO_REF = new Map<string, Referencia>([
     [Keys.VERSIONAMIENTO_MANAGEMENT_DEPENDENCIES, new Referencia('https://www.qodo.ai/glossary/software-dependency-management/', 'Gestores de dependencias', VERSIONAMIENTO_KEY, 'Gestores de dependencias', '', '2025/10/15')
         .addMoreReferences('https://www.hongkiat.com/blog/manage-dependencies-tools-webdev/')
     ],
-    [Keys.VERSIONAMIENTO_GRADLEW_VS_MAVEN, new Referencia('https://www.chakray.com/es/gradle-vs-maven-definiciones-diferencias/', 'Gradle VS Maven', VERSIONAMIENTO_KEY, 'Gradle VS Maven')],
+    [Keys.VERSIONAMIENTO_GRADLEW_VS_MAVEN, new Referencia('https://www.chakray.com/es/gradle-vs-maven-definiciones-diferencias/', 'Gradle VS Maven', VERSIONAMIENTO_KEY, 'Gradle VS Maven', '2021/02/11')],
     [Keys.VERSIONAMIENTO_VERSIONAMIENTO, new Referencia('https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7366133616688414722-wAeu/', 'Manejo de versiones', VERSIONAMIENTO_KEY, 'Versionamiento', '', '2025/08/27')
         .addRelatedItems(Keys.APIS_API_GOVERNANCE, Keys.APIS_MADURITY, Keys.APIS_URI, Keys.APIS_REST_FULL)
         .addMoreReferences('https://medium.com/@gaddamnaveen192/api-versioning-in-spring-boot-all-4-types-explained-with-examples-and-best-practices-9619e41d2b9e')
@@ -1942,7 +1942,7 @@ export const VERSIONAMIENTO_REF = new Map<string, Referencia>([
     [Keys.VERSIONAMIENTO_LICENSES, new Referencia('https://snyk.io/articles/open-source-licenses/', 'Tipos de licencias open source', VERSIONAMIENTO_KEY, 'Licencias Open Source', '', '2025/02/13')
         .addMoreReferences('https://www.bbvaapimarket.com/es/mundo-api/las-5-licencias-de-software-libre-mas-importantes-que-todo-desarrollador-debe-conocer/')
     ],
-    [Keys.VERSIONAMIENTO_DOCUMENTATION, new Referencia('https://shopify.engineering/good-documentation-productivity', 'Documentación & Productividad', VERSIONAMIENTO_KEY, 'Documentacion')],
+    [Keys.VERSIONAMIENTO_DOCUMENTATION, new Referencia('https://shopify.engineering/good-documentation-productivity', 'Documentación & Productividad', VERSIONAMIENTO_KEY, 'Documentacion', '2023/01/20')],
     [Keys.VERSIONAMIENTO_LICENSES_AND_DATA, new Referencia('https://medium.com/@torgo/whats-the-deal-with-open-source-open-data-and-open-standards-licenses-d769d8e30dc0', 'Licencias y Datos abiertos', VERSIONAMIENTO_KEY, 'Licencias & Datos', '2023/08/17')],
     [Keys.VERSIONAMIENTO_DEPENDENCIES_ORDER, new Referencia('https://www.baeldung.com/maven-dependencies-order', 'Orden de Dependencias', VERSIONAMIENTO_KEY, 'Orden', '2024/08/04')
         .addRelatedItems(Keys.META_ESTRUCTURAS_ESTRUCTURAS_DATOS_II)
@@ -1976,13 +1976,13 @@ export const VERSIONAMIENTO_REF = new Map<string, Referencia>([
 
 export const HARDWARE_KEY = 'Hardware';
 export const HARDWARE_REF = new Map<string, Referencia>([
-    [Keys.HARDWARE_VIRTUALIZACION, new Referencia('https://www.redhat.com/es/topics/virtualization/what-is-a-virtual-machine', 'Virtualización', HARDWARE_KEY, 'Virtualizacion')],
+    [Keys.HARDWARE_VIRTUALIZACION, new Referencia('https://www.redhat.com/es/topics/virtualization/what-is-a-virtual-machine', 'Virtualización', HARDWARE_KEY, 'Virtualizacion', '2021/12/03')],
     [Keys.HARDWARE_CLI, new Referencia('https://www.computerweekly.com/es/definicion/Interfaz-de-linea-de-comandos-o-CLI', 'Interfaz de Linea de Comandos', HARDWARE_KEY, 'CLI', '', '2024/06/11')],
-    [Keys.HARDWARE_ESCALAMIENTO, new Referencia('https://www.oscarblancarteblog.com/2017/03/07/escalabilidad-horizontal-y-vertical/', 'Escalamiento de un sistema', HARDWARE_KEY, 'Escalamiento', '', '2026/09/12')
+    [Keys.HARDWARE_ESCALAMIENTO, new Referencia('https://www.oscarblancarteblog.com/2017/03/07/escalabilidad-horizontal-y-vertical/', 'Escalamiento de un sistema', HARDWARE_KEY, 'Escalamiento', '2021/01/16', '2026/09/12')
         .addMoreReferences('https://koder.ai/es/blog/por-que-escalado-horizontal-mas-dificil-que-vertical')
     ],
-    [Keys.HARDWARE_NUBE_VS_VIRTUALIZACION, new Referencia('https://www.redhat.com/es/topics/cloud-computing/cloud-vs-virtualization', 'Nube VS Virtualizacion', HARDWARE_KEY, 'Nube VS VM')],
-    [Keys.HARDWARE_RENDERING, new Referencia('https://www.freecodecamp.org/news/what-exactly-is-client-side-rendering-and-hows-it-different-from-server-side-rendering-bd5c786b340d/', 'Server-side VS client-side rendering', HARDWARE_KEY, 'Rendering')],
+    [Keys.HARDWARE_NUBE_VS_VIRTUALIZACION, new Referencia('https://www.redhat.com/es/topics/cloud-computing/cloud-vs-virtualization', 'Nube VS Virtualizacion', HARDWARE_KEY, 'Nube VS VM', '2021/12/04')],
+    [Keys.HARDWARE_RENDERING, new Referencia('https://www.freecodecamp.org/news/what-exactly-is-client-side-rendering-and-hows-it-different-from-server-side-rendering-bd5c786b340d/', 'Server-side VS client-side rendering', HARDWARE_KEY, 'Rendering', '2021/12/04')],
     [Keys.HARDWARE_MODEL_OSI, new Referencia('https://www.cloudflare.com/es-es/learning/ddos/glossary/open-systems-interconnection-model-osi/', 'Modelo OSI', HARDWARE_KEY, 'Modelo OSI', '', '2025/04/23')
         .addRelatedItems(Keys.META_ESTRUCTURAS_SERIALIZATION_DESERIALIZATION)
     ],
@@ -1990,7 +1990,7 @@ export const HARDWARE_REF = new Map<string, Referencia>([
         .addRelatedItems(Keys.NUBE_LATENCY, Keys.PATRONES_ADVANCED_MESSAGING, Keys.SECURITY_CIBER_SECURITY)
         .addMoreReferences('https://www.baeldung.com/cs/multicast-vs-broadcast-anycast-unicast')
     ],
-    [Keys.HARDWARE_VIRTUAL_MACHINES_VS_CONTAINERS, new Referencia('https://cloudnativeislamabad.hashnode.dev/virtualization-vs-containerization', 'Maquinas Virtuales VS Contenedores', HARDWARE_KEY, 'VM VS Contenedores')],
+    [Keys.HARDWARE_VIRTUAL_MACHINES_VS_CONTAINERS, new Referencia('https://cloudnativeislamabad.hashnode.dev/virtualization-vs-containerization', 'Maquinas Virtuales VS Contenedores', HARDWARE_KEY, 'VM VS Contenedores', '2022/09/12')],
     [Keys.HARDWARE_FALSE_SHARING, new Referencia('https://www.easytechjunkie.com/what-is-false-sharing.htm', 'False Sharing', HARDWARE_KEY, 'False Sharing', '2022/12/29')],
     [Keys.HARDWARE_PROTOCOLS, new Referencia('https://www.solarwinds.com/resources/it-glossary/network-protocols', 'Network Protocols', HARDWARE_KEY, 'Network Protocols', '2024/06/11')],
     [Keys.HARDWARE_OPERATIVE_SYSTEM, new Referencia('https://medium.com/@oyebisijemil_41110/why-understanding-operating-systems-is-important-for-every-back-end-distributed-systems-engineers-fc8412af4c6c', 'Sistema Operativo', HARDWARE_KEY, 'Sistema Operativo', '2024/06/30')],
