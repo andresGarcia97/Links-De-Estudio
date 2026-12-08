@@ -338,7 +338,7 @@
     "&bull; Codificación de salida inadecuada en HTML, JavaScript, CSS, URL ",
     "&bull; cross-site scripting (XSS) "
   ],
-  "criptografia-post-cuantica": [
+  "criptografia-post-cuantica-I": [
     "- La criptografía postcuántica (Post-Quantum Cryptography o PQC) es una nueva generación de algoritmos criptográficos diseñados para proteger la información ",
     " - ante los futuros ordenadores cuanticos, sin necesitar hardware cuantico, funciona sobre los ordenadores y las redes actuales ",
     "- La implementación y migración a los nuevos estandares sera algo que llevara un tiempo considerable, por lo que algunos gobiernos y empresas ya han empezado ",
@@ -358,12 +358,17 @@
     "<em>P x Q = N</em>     Clave pública facil de generar ",
     "<em>N = P ? x Q ?</em> Clave privada computacionalmente casi imposible de alcanzar con recursos clasicos, no cuanticos ",
     "<strong>ECC:</strong> Utiliza problemas relacionados con el logaritmo discreto sobre curvas elípticas ",
-    "<em>Q = K ? x G</em> La seguridad depende de la dificultad de recuperar el escalar secreto K a partir del punto público Q y del punto generador G ",
-    "",
-    "<strong>RSA y la IA</strong>",
+    "<em>Q = K ? x G</em> La seguridad depende de la dificultad de recuperar el escalar secreto K a partir del punto público Q y del punto generador G "
+  ],
+  "criptografia-post-cuantica-II": [
     "- En noviembre del 2026 han existido rumores de que laboratorios de investigación de OpenAI y Anthropic habrian alcanzado avances cientificos capaces de ",
     " - comprometer los fundamentos matematicos del <em>RSA</em> algoritmo fundamental para la criptografia contemporanea ",
     "- La confirmación de que un determinado algoritmo criptográfico presenta una vulnerabilidad no implica automáticamente ",
-    " - la ocurrencia de un incidente de seguridad que afecte a datos personales, empresas o gobiernos "
+    " - la ocurrencia de un incidente de seguridad que afecte a datos personales, empresas o gobiernos ",
+    "",
+    "- El 2 de diciembre se hizo una declaración conjunta sobre la transición a la criptografia postcuántica ",
+    "- Declaración conjunta de Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI y Oracle ",
+    "- Este comunicado respalda las directrices emitidas por el gobierno de EEUU que insta a las organizaciones a adoptar los algoritmos ",
+    " - de los estándares de criptografía postcuántica (PQC) del Instituto Nacional de Estándares y Tecnología (NIST) y a acelerar la migración lo antes posible"
   ]
 }

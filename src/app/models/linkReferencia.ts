@@ -1586,15 +1586,15 @@ export const REFACTORING_REF = new Map<string, Referencia>([
 
 export const REQUISITOS_KEY = 'Requisitos';
 export const REQUISITOS_REF = new Map<string, Referencia>([
-    [Keys.REQUISITOS_FUNCIONALES, new Referencia('https://medium.com/@requeridosblog/requerimientos-funcionales-y-no-funcionales-ejemplos-y-tips-aa31cb59b22a', 'Requisitos funcionales', REQUISITOS_KEY, 'Funcionales')],
-    [Keys.REQUISITOS_NO_FUNCIONALES, new Referencia('https://medium.com/@requeridosblog/requerimientos-funcionales-y-no-funcionales-ejemplos-y-tips-aa31cb59b22a', 'Requisitos No funcionales', REQUISITOS_KEY, 'NO Funcionales')],
+    [Keys.REQUISITOS_FUNCIONALES, new Referencia('https://medium.com/@requeridosblog/requerimientos-funcionales-y-no-funcionales-ejemplos-y-tips-aa31cb59b22a', 'Requisitos funcionales', REQUISITOS_KEY, 'Funcionales', '2021/02/21')],
+    [Keys.REQUISITOS_NO_FUNCIONALES, new Referencia('https://medium.com/@requeridosblog/requerimientos-funcionales-y-no-funcionales-ejemplos-y-tips-aa31cb59b22a', 'Requisitos No funcionales', REQUISITOS_KEY, 'NO Funcionales', '2021/02/21')],
     [Keys.REQUISITOS_BUSINESS_VALUE, new Referencia('https://www.elproximopaso.net/2012/03/8-otra-maneras-de-definir-el-valor-de.html', 'El valor del negocio', REQUISITOS_KEY, 'El Negocio', '', '2024/09/27')
         .addRelatedItems(Keys.AGILES_MOSCOW_RICE)
     ],
     [Keys.REQUISITOS_AMBIGUITY, new Referencia('https://www.blmovil.com/la-importancia-de-una-buena-captura-de-requisitos-en-el-desarrollo-de-software/', 'Evitar la ambiguedad', REQUISITOS_KEY, 'Evitar la ambiguedad', '2024/09/27')],
-    [Keys.REQUISITOS_QUALITY, new Referencia('https://platzi.com/tutoriales/1248-pro-arquitectura/5498-atributos-de-calidad-de-un-producto-de-software/', 'Atributos de calidad', REQUISITOS_KEY, 'Atributos de calidad')],
-    [Keys.REQUISITOS_TRADE_OFF, new Referencia('https://medium.com/analysts-corner/those-other-requirements-quality-attributes-and-their-inescapable-tradeoffs-31dc0691974d', 'Sacrificios y ganancias', REQUISITOS_KEY, 'Trade-offs')],
-    [Keys.REQUISITOS_OBJETIVOS, new Referencia('https://www.pqforce.com/es/blog/objetivos-frente-a-requisitos-cual-es-la-diferencia/', 'Objetivos & Requisitos', REQUISITOS_KEY, 'Objetivos & Requisitos')],
+    [Keys.REQUISITOS_QUALITY, new Referencia('https://platzi.com/tutoriales/1248-pro-arquitectura/5498-atributos-de-calidad-de-un-producto-de-software/', 'Atributos de calidad', REQUISITOS_KEY, 'Atributos de calidad', '2021/02/21')],
+    [Keys.REQUISITOS_TRADE_OFF, new Referencia('https://medium.com/analysts-corner/those-other-requirements-quality-attributes-and-their-inescapable-tradeoffs-31dc0691974d', 'Sacrificios y ganancias', REQUISITOS_KEY, 'Trade-offs', '2021/06/22')],
+    [Keys.REQUISITOS_OBJETIVOS, new Referencia('https://www.pqforce.com/es/blog/objetivos-frente-a-requisitos-cual-es-la-diferencia/', 'Objetivos & Requisitos', REQUISITOS_KEY, 'Objetivos & Requisitos', '2022/10/10')],
     [Keys.REQUISITOS_REQUIREMENTS_CHANGE, new Referencia('https://www.javiergarzas.com/2021/04/en-un-sistema-software-los-requisitos-casi-siempre-van-a-cambiar.html', 'Los requisitos cambian', REQUISITOS_KEY, 'Cambios', '2024/03/10')],
     [Keys.REQUISITOS_REQUIREMENTS_ENGINEERING, new Referencia('https://xebrio.com/requirements-engineering/', 'Ingenieria y Toma de Requisitos', REQUISITOS_KEY, '¿ Como Tomarlos ?', '2024/09/27')
         .addRelatedItems(Keys.ESTRATEGIAS_DESARROLLO_SDLC)
@@ -1613,19 +1613,19 @@ export const REQUISITOS_REF = new Map<string, Referencia>([
 
 export const PRINCIPIOS_KEY = 'Principios';
 export const PRINCIPIOS_REF = new Map<string, Referencia>([
-    [Keys.PRINCIPIOS_SOLID, new Referencia('https://profile.es/blog/principios-solid-desarrollo-software-calidad/', 'Principios SOLID', PRINCIPIOS_KEY, 'SOLID')],
-    [Keys.PRINCIPIOS_KISS, new Referencia('https://manuelzapata.co/principio-kiss-keep-it-simple-stupid/', 'Mantenlo simple, estupido', PRINCIPIOS_KEY, 'KISS')],
-    [Keys.PRINCIPIOS_YAGNI, new Referencia('https://www.genbeta.com/desarrollo/la-navaja-de-occam-kiss-y-yagni-la-simplicidad-en-el-codigo-no-deberia-ser-solo-postureo-developer', 'No vas a necesitarlo', PRINCIPIOS_KEY, 'YAGNI', '', '2025/05/24')],
-    [Keys.PRINCIPIOS_OCCAM, new Referencia('https://www.genbeta.com/desarrollo/la-navaja-de-occam-kiss-y-yagni-la-simplicidad-en-el-codigo-no-deberia-ser-solo-postureo-developer', 'La navaja de Occam', PRINCIPIOS_KEY, 'Occam')],
+    [Keys.PRINCIPIOS_SOLID, new Referencia('https://profile.es/blog/principios-solid-desarrollo-software-calidad/', 'Principios SOLID', PRINCIPIOS_KEY, 'SOLID', '2021/01/09')],
+    [Keys.PRINCIPIOS_KISS, new Referencia('https://manuelzapata.co/principio-kiss-keep-it-simple-stupid/', 'Mantenlo simple, estupido', PRINCIPIOS_KEY, 'KISS', '2021/01/09')],
+    [Keys.PRINCIPIOS_YAGNI, new Referencia('https://www.genbeta.com/desarrollo/la-navaja-de-occam-kiss-y-yagni-la-simplicidad-en-el-codigo-no-deberia-ser-solo-postureo-developer', 'No vas a necesitarlo', PRINCIPIOS_KEY, 'YAGNI', '2021/01/09', '2025/05/24')],
+    [Keys.PRINCIPIOS_OCCAM, new Referencia('https://www.genbeta.com/desarrollo/la-navaja-de-occam-kiss-y-yagni-la-simplicidad-en-el-codigo-no-deberia-ser-solo-postureo-developer', 'La navaja de Occam', PRINCIPIOS_KEY, 'Occam', '2021/01/09')],
     [Keys.PRINCIPIOS_DRY, new Referencia('https://medium.com/@psdevraye/mastering-the-dry-principle-in-java-a-guide-to-cleaner-code-afd889bfca42', 'No te repitas', PRINCIPIOS_KEY, 'DRY', '', '2024/10/18')],
-    [Keys.PRINCIPIOS_HOLLYWOOD, new Referencia('https://www.genbeta.com/desarrollo/doce-principios-de-diseno-que-todo-desarrollador-deberia-conocer', 'No nos llames, nosotros te llamamos', PRINCIPIOS_KEY, 'Hollywood')],
-    [Keys.PRINCIPIOS_TELL_DONT_ASK, new Referencia('https://www.disrupciontecnologica.com/tell-dont-ask/', 'Dile, no le preguntes', PRINCIPIOS_KEY, 'Tell, Don´t Ask', '', '2025/12/07')
+    [Keys.PRINCIPIOS_HOLLYWOOD, new Referencia('https://www.genbeta.com/desarrollo/doce-principios-de-diseno-que-todo-desarrollador-deberia-conocer', 'No nos llames, nosotros te llamamos', PRINCIPIOS_KEY, 'Hollywood', '2021/01/19')],
+    [Keys.PRINCIPIOS_TELL_DONT_ASK, new Referencia('https://www.disrupciontecnologica.com/tell-dont-ask/', 'Dile, no le preguntes', PRINCIPIOS_KEY, 'Tell, Don´t Ask', '2025/02/02', '2025/12/07')
         .addRelatedItems(Keys.PATRONES_ENRICHED_MODEL, Keys.ARQUITECTURAS_CLEAN)
         .addMoreReferences('https://medium.com/@gopi_ck/561351353693')
     ],
-    [Keys.PRINCIPIOS_STUPID, new Referencia('https://williamdurand.fr/2013/07/30/from-stupid-to-solid-code/', 'NO seas S.T.U.P.I.D', PRINCIPIOS_KEY, 'STUPID')],
-    [Keys.PRINCIPIOS_TWICE_ONE, new Referencia('https://betterprogramming.pub/measure-twice-cut-once-isnt-very-agile-3af456d932b9', 'Mide 2 veces, Corta 1 vez', PRINCIPIOS_KEY, 'Mide 2 veces, Corta 1 vez')],
-    [Keys.PRINCIPIOS_DIVIDE_AND_CONQUER, new Referencia('https://es.khanacademy.org/computing/computer-science/algorithms/merge-sort/a/divide-and-conquer-algorithms', 'Divide y Conquistaras', PRINCIPIOS_KEY, 'Divide y venceras', '', '2025/08/10')
+    [Keys.PRINCIPIOS_STUPID, new Referencia('https://williamdurand.fr/2013/07/30/from-stupid-to-solid-code/', 'NO seas S.T.U.P.I.D', PRINCIPIOS_KEY, 'STUPID', '2021/08/09')],
+    [Keys.PRINCIPIOS_TWICE_ONE, new Referencia('https://betterprogramming.pub/measure-twice-cut-once-isnt-very-agile-3af456d932b9', 'Mide 2 veces, Corta 1 vez', PRINCIPIOS_KEY, 'Mide 2 veces, Corta 1 vez', '2022/08/14')],
+    [Keys.PRINCIPIOS_DIVIDE_AND_CONQUER, new Referencia('https://es.khanacademy.org/computing/computer-science/algorithms/merge-sort/a/divide-and-conquer-algorithms', 'Divide y Conquistaras', PRINCIPIOS_KEY, 'Divide y venceras', '2022/09/12', '2025/08/10')
         .addRelatedItems(Keys.EJECUCION_RECURSIVIDAD)
     ],
     [Keys.PRINCIPIOS_SOC, new Referencia('https://geeksprogramming.com/key-principles-in-software-and-acronyms/', 'Separacion de Conceptos', PRINCIPIOS_KEY, 'SOC', '2024/01/13')],
@@ -1644,11 +1644,11 @@ export const PRINCIPIOS_REF = new Map<string, Referencia>([
 
 export const SECURITY_KEY = 'Seguridad';
 export const SECURITY_REF = new Map<string, Referencia>([
-    [Keys.SECURITY_CIBER_SECURITY, new Referencia('https://latam.kaspersky.com/resource-center/definitions/what-is-cyber-security', 'Ciberseguridad y otras amenazas', SECURITY_KEY, 'Ciberseguridad')],
-    [Keys.SECURITY_CIA, new Referencia('https://www.computerweekly.com/es/opinion/Que-es-la-triada-de-la-CIA', 'Confidencialidad-Integridad-Accesibilidad ', SECURITY_KEY, 'CIA', '', '2024/06/16')],
-    [Keys.SECURITY_NO_REPUDIO, new Referencia('https://www.unir.net/ingenieria/revista/no-repudio-seguridad-informatica/', 'No repudio', SECURITY_KEY, 'NO Repudio')],
-    [Keys.SECURITY_MATRIZ_DE_RIESGOS, new Referencia('https://www.protek.com.py/novedades/objetivos-de-una-matriz-de-riesgos/', 'Matriz de Riesgo', SECURITY_KEY, 'Matriz de Riesgo', '', '2025/10/12')],
-    [Keys.SECURITY_CIAM, new Referencia('https://auth0.com/blog/why-do-you-need-ciam/', 'CIAM', SECURITY_KEY, 'CIAM')],
+    [Keys.SECURITY_CIBER_SECURITY, new Referencia('https://latam.kaspersky.com/resource-center/definitions/what-is-cyber-security', 'Ciberseguridad y otras amenazas', SECURITY_KEY, 'Ciberseguridad', '2021/06/14')],
+    [Keys.SECURITY_CIA, new Referencia('https://www.computerweekly.com/es/opinion/Que-es-la-triada-de-la-CIA', 'Confidencialidad-Integridad-Accesibilidad ', SECURITY_KEY, 'CIA', '2021/06/19', '2024/06/16')],
+    [Keys.SECURITY_NO_REPUDIO, new Referencia('https://www.unir.net/ingenieria/revista/no-repudio-seguridad-informatica/', 'No repudio', SECURITY_KEY, 'NO Repudio', '2021/06/29')],
+    [Keys.SECURITY_MATRIZ_DE_RIESGOS, new Referencia('https://www.protek.com.py/novedades/objetivos-de-una-matriz-de-riesgos/', 'Matriz de Riesgo', SECURITY_KEY, 'Matriz de Riesgo', '2021/06/29', '2025/10/12')],
+    [Keys.SECURITY_CIAM, new Referencia('https://auth0.com/blog/why-do-you-need-ciam/', 'CIAM', SECURITY_KEY, 'CIAM', '2022/06/30')],
     [Keys.SECURITY_LEAST_PRIVILEGE, new Referencia('https://www.cyberark.com/what-is/least-privilege/', 'Menor privilegio', SECURITY_KEY, 'Menor Privilegio', '2024/06/16')],
     [Keys.SECURITY_AUTHENTICATION_WAYS, new Referencia('https://medium.com/@iamprovidence/authentication-history-basic-digest-cookie-session-token-jwt-api-key-55d6c21be90b', 'Formas de Autenticación', SECURITY_KEY, 'Autenticación', '2024/07/21', '2025/09/28')
         .addRelatedItems(Keys.APIS_SECURITY)
@@ -1681,9 +1681,12 @@ export const SECURITY_REF = new Map<string, Referencia>([
         .addRelatedItems(Keys.SECURITY_ATTACK_OWASTOP, Keys.META_ESTRUCTURAS_SERIALIZATION_DESERIALIZATION, Keys.BUENAS_PRACTICAS_GOOD_HABITS_II, Keys.BUILD_SINTAXIS_SEMANTICA, Keys.APIS_ERRORS, Keys.META_ESTRUCTURAS_REGEX, Keys.CD_CI_DEV_SEC_OPS, Keys.APIS_SECURITY, Keys.META_CARACTERISTICAS_META_DATOS)
         .addMoreReferences('https://top10proactive.owasp.org/archive/2024/the-top-10/c3-validate-input-and-handle-exceptions', 'https://quality.arc42.org/approaches/input-sanitization-output-encoding')
     ],
-    [Keys.SECURITY_CRIPTOGRAFIA_POST_CUANTICA, new Referencia('https://www.fundacionbankinter.org/noticias/criptografia-post-cuantica/', 'Criptografia post-cuantica', SECURITY_KEY, 'Criptografia post-cuantica', '2026/12/06')
+    [Keys.SECURITY_CRIPTOGRAFIA_POST_CUANTICA_I, new Referencia('https://www.fundacionbankinter.org/noticias/criptografia-post-cuantica/', 'Criptografia post-cuantica I', SECURITY_KEY, 'Criptografia cuantica I', '2026/12/06')
         .addRelatedItems(Keys.BUENAS_PRACTICAS_COMPLEJIDAD_ALGORITMICA, Keys.ANALISIS_TIME_COMPLEXITY, Keys.ANALISIS_DATA_P_VS_NP)
         .addMoreReferences('https://sudbrackmadalena.com.br/es/publicaciones/puede-la-inteligencia-artificial-haber-roto-el-rsa', 'https://sudbrackmadalena.com.br/es/publicaciones/puede-la-inteligencia-artificial-haber-roto-el-rsa-parte-2')
+    ],
+    [Keys.SECURITY_CRIPTOGRAFIA_POST_CUANTICA_II, new Referencia('https://openai.com/index/joint-statement-post-quantum-cryptography/', 'Criptografia post-cuantica II', SECURITY_KEY, 'Criptografia cuantica II', '2026/12/07')
+        .addMoreReferences('https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities')
     ]
 ]);
 
@@ -1697,27 +1700,27 @@ export const SECURITY_ATTACKS_REF = new Map<string, Referencia>([
         .addRelatedItems(Keys.HARDWARE_PROTOCOLS, Keys.HARDWARE_MODEL_OSI, Keys.META_ESTRUCTURAS_SERIALIZATION_FORMATS)
         .addMoreReferences('https://www.redhat.com/es/topics/middleware/what-is-middleware')
     ],
-    [Keys.SECURITY_ATTACK_PROTOCOLOS, new Referencia('https://www.websecurity.digicert.com/es/es/security-topics/what-is-ssl-tls-https', 'SSL, TLS, HTTPS', SECURITY_ATTACKS_KEY, 'SSL, TLS, HTTPS', '', '2026/08/11')
+    [Keys.SECURITY_ATTACK_PROTOCOLOS, new Referencia('https://www.websecurity.digicert.com/es/es/security-topics/what-is-ssl-tls-https', 'SSL, TLS, HTTPS', SECURITY_ATTACKS_KEY, 'SSL, TLS, HTTPS', '2021/04/10', '2026/08/11')
         .addRelatedItems(Keys.HARDWARE_PROTOCOLS)
     ],
-    [Keys.SECURITY_ATTACK_PROXY, new Referencia('https://www.welivesecurity.com/la-es/2020/01/02/que-es-proxy-para-que-sirve/', 'Proxy & Proxy Inverso', SECURITY_ATTACKS_KEY, 'Proxy & Proxy Inverso', '', '2025/02/15')],
+    [Keys.SECURITY_ATTACK_PROXY, new Referencia('https://www.welivesecurity.com/la-es/2020/01/02/que-es-proxy-para-que-sirve/', 'Proxy & Proxy Inverso', SECURITY_ATTACKS_KEY, 'Proxy & Proxy Inverso', '2021/04/10', '2025/02/15')],
     [Keys.SECURITY_ATTACK_CSP, new Referencia('https://auth0.com/blog/from-zero-to-hero-with-csp/', 'Content Security Police', SECURITY_ATTACKS_KEY, 'CSP', '2022/11/07')],
     [Keys.SECURITY_ATTACK_CRSF, new Referencia('https://www.welivesecurity.com/la-es/2015/04/21/vulnerabilidad-cross-site-request-forgery-csrf/', 'Cross Site Request Forgery', SECURITY_ATTACKS_KEY, 'CSRF', '2023/01/06')],
-    [Keys.SECURITY_ATTACK_CONDICION_CARRERA_TOCTOU, new Referencia('https://ciberseguridad.com/amenzas/vulnerabilidades/condicion-de-carrera/', 'Race condition & TOCTOU', SECURITY_ATTACKS_KEY, 'Condición de Carrera', '', '2026/11/14')
+    [Keys.SECURITY_ATTACK_CONDICION_CARRERA_TOCTOU, new Referencia('https://ciberseguridad.com/amenzas/vulnerabilidades/condicion-de-carrera/', 'Race condition & TOCTOU', SECURITY_ATTACKS_KEY, 'Condición de Carrera', '2021/07/19', '2026/11/14')
         .addRelatedItems(Keys.EJECUCION_PROCESS_AND_THREADS, Keys.EJECUCION_CONCURRENCY_AND_PARALLELISM, Keys.MICROSERVICES_ADVANCED_DISTRIBUTED_LOCKING, Keys.PERSISTENCY_ACID, Keys.POO_INMUTABILITY)
         .addMoreReferences('https://dev.to/codewithveek/understanding-toctou-the-race-condition-hiding-in-your-code-43nh')
     ],
-    [Keys.SECURITY_ATTACK_ZERO_DAY, new Referencia('https://latam.kaspersky.com/resource-center/definitions/zero-day-exploit', 'Zero Day Exploit', SECURITY_ATTACKS_KEY, 'Zero Day')],
-    [Keys.SECURITY_ATTACK_LATERAL_CHANEL, new Referencia('https://ciberseguridad.com/amenzas/ataque-canal-lateral/', 'Ataques de canal lateral', SECURITY_ATTACKS_KEY, 'Canal lateral')],
+    [Keys.SECURITY_ATTACK_ZERO_DAY, new Referencia('https://latam.kaspersky.com/resource-center/definitions/zero-day-exploit', 'Zero Day Exploit', SECURITY_ATTACKS_KEY, 'Zero Day', '2022/01/03')],
+    [Keys.SECURITY_ATTACK_LATERAL_CHANEL, new Referencia('https://ciberseguridad.com/amenzas/ataque-canal-lateral/', 'Ataques de canal lateral', SECURITY_ATTACKS_KEY, 'Canal lateral', '2022/08/18')],
     [Keys.SECURITY_ATTACK_MODEL_OSI, new Referencia('https://blog.bytebytego.com/p/ep97-10-good-coding-principles-to#%C2%A7top-network-security-cheatsheet', 'Ataques contra el Modelo OSI', SECURITY_ATTACKS_KEY, 'Modelo OSI', '2024/03/21')
         .addRelatedItems(Keys.HARDWARE_MODEL_OSI)
     ],
-    [Keys.SECURITY_ATTACK_HONEYPOT, new Referencia('https://latam.kaspersky.com/resource-center/threats/what-is-a-honeypot', 'Honeypot', SECURITY_ATTACKS_KEY, 'Honeypot')],
-    [Keys.SECURITY_ATTACK_PENTEST, new Referencia('https://www.hiberus.com/crecemos-contigo/pentesting-owasp-fases-metodologia/', 'Testing de intrusión', SECURITY_ATTACKS_KEY, 'Pentest')],
-    [Keys.SECURITY_ATTACK_OWASTOP, new Referencia('https://owasp.org/Top10/2021/es/', 'OWASP Top 10', SECURITY_ATTACKS_KEY, 'OWASP Top 10', '', '2026/05/01')
+    [Keys.SECURITY_ATTACK_HONEYPOT, new Referencia('https://latam.kaspersky.com/resource-center/threats/what-is-a-honeypot', 'Honeypot', SECURITY_ATTACKS_KEY, 'Honeypot', '2022/01/03')],
+    [Keys.SECURITY_ATTACK_PENTEST, new Referencia('https://www.hiberus.com/crecemos-contigo/pentesting-owasp-fases-metodologia/', 'Testing de intrusión', SECURITY_ATTACKS_KEY, 'Pentest', '2022/04/28')],
+    [Keys.SECURITY_ATTACK_OWASTOP, new Referencia('https://owasp.org/Top10/2021/es/', 'OWASP Top 10', SECURITY_ATTACKS_KEY, 'OWASP Top 10', '2022/05/10', '2026/05/01')
         .addMoreReferences('https://owasp.org/Top10/2025/')
     ],
-    [Keys.SECURITY_ATTACK_STRIDE, new Referencia('https://www.softwaresecured.com/post/stride-threat-modelling', 'STRIDE', SECURITY_ATTACKS_KEY, 'STRIDE')],
+    [Keys.SECURITY_ATTACK_STRIDE, new Referencia('https://www.softwaresecured.com/post/stride-threat-modelling', 'STRIDE', SECURITY_ATTACKS_KEY, 'STRIDE', '2022/05/15')],
     [Keys.SECURITY_ATTACK_SUPPLY_CHAIN, new Referencia('https://www.cloudflare.com/es-es/learning/security/what-is-a-supply-chain-attack/', 'Supply Chain', SECURITY_ATTACKS_KEY, 'Supply Chain', '2026/06/14')
         .addMoreReferences('https://ecosistemastartup.com/glosario/supply-chain-que-es-guia-completa-2026/')
     ],
@@ -1744,28 +1747,28 @@ export const SMELL_CODES_REF = new Map<string, Referencia>([
 
 export const PERSISTENCY_KEY = 'Bases de Datos'
 export const PERSISTENCY_REF = new Map<string, Referencia>([
-    [Keys.PERSISTENCY_SQL, new Referencia('https://www.w3schools.com/sql/default.asp', '¿ Que es SQL ?', PERSISTENCY_KEY, 'SQL', '', '2025/06/25')],
-    [Keys.PERSISTENCY_DBMS, new Referencia('https://www.conectasoftware.com/magazine/glosario/dbms/', 'Software de Gestion de Bases de Datos', PERSISTENCY_KEY, 'DBMS', '', '2025/01/26')
+    [Keys.PERSISTENCY_SQL, new Referencia('https://www.w3schools.com/sql/default.asp', '¿ Que es SQL ?', PERSISTENCY_KEY, 'SQL', '2021/01/16', '2025/06/25')],
+    [Keys.PERSISTENCY_DBMS, new Referencia('https://www.conectasoftware.com/magazine/glosario/dbms/', 'Software de Gestion de Bases de Datos', PERSISTENCY_KEY, 'DBMS', '2021/04/04', '2025/01/26')
         .addMoreReferences('https://www.astera.com/es/type/blog/database-management-software/')
     ],
-    [Keys.PERSISTENCY_CRUD, new Referencia('https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/crud-las-principales-operaciones-de-bases-de-datos/', 'Create, Read, Update, Delete', PERSISTENCY_KEY, 'CRUD', '', '2026/04/27')],
+    [Keys.PERSISTENCY_CRUD, new Referencia('https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/crud-las-principales-operaciones-de-bases-de-datos/', 'Create, Read, Update, Delete', PERSISTENCY_KEY, 'CRUD', '2021/04/04', '2026/04/27')],
     [Keys.PERSISTENCY_JOINS, new Referencia('https://ingenieriadesoftware.es/tipos-sql-join-guia-referencia/', 'Tipos de Joins', PERSISTENCY_KEY, 'Joins', '2025/06/25', '2025/08/26')
         .addMoreReferences('https://vladmihalcea.com/sql-join-using/')
     ],
-    [Keys.PERSISTENCY_ALGEBRA_RELACIONAL, new Referencia('https://lienzos.uv.mx/Uploads/resources/LenguajeAlgebraRelacional_18e0.pdf', 'Algebra Relacional', PERSISTENCY_KEY, 'Algebra Relacional', '', '2024/06/07')],
+    [Keys.PERSISTENCY_ALGEBRA_RELACIONAL, new Referencia('https://lienzos.uv.mx/Uploads/resources/LenguajeAlgebraRelacional_18e0.pdf', 'Algebra Relacional', PERSISTENCY_KEY, 'Algebra Relacional', '2021/09/16', '2024/06/07')],
     [Keys.PERSISTENCY_DL, new Referencia('https://www.linkedin.com/posts/brijpandeyji_a-solid-grasp-of-sql-is-crucial-for-anyone-activity-7240803134258782208-ElvO/', 'DQL, DDL, DML, DCL, TCL', PERSISTENCY_KEY, 'DQL, DDL, DML, DCL, TCL', '2024/09/15', '2025/01/26')],
     [Keys.PERSISTENCY_INTEGRITY, new Referencia('https://intelligent-ds.com/blog/what-is-referential-integrity', 'Integridad Referencial', PERSISTENCY_KEY, 'Integridad', '2024/06/09', '2025/06/25')
         .addMoreReferences('https://platzi.com/blog/que-es-ddl-dml-dcl-y-tcl-integridad-referencial/')
     ],
-    [Keys.PERSISTENCY_ERD, new Referencia('https://www.lucidchart.com/pages/es/que-es-un-diagrama-entidad-relacion', 'Diagrama Entidad Relación', PERSISTENCY_KEY, 'ERD', '', '2025/01/04')],
-    [Keys.PERSISTENCY_NORMALIZATION, new Referencia('https://www.datacamp.com/es/tutorial/normalization-in-sql', 'Normalización', PERSISTENCY_KEY, 'Normalización', '', '2025/02/17')
+    [Keys.PERSISTENCY_ERD, new Referencia('https://www.lucidchart.com/pages/es/que-es-un-diagrama-entidad-relacion', 'Diagrama Entidad Relación', PERSISTENCY_KEY, 'ERD', '2021/01/16', '2025/01/04')],
+    [Keys.PERSISTENCY_NORMALIZATION, new Referencia('https://www.datacamp.com/es/tutorial/normalization-in-sql', 'Normalización', PERSISTENCY_KEY, 'Normalización', '2021/01/16', '2025/02/17')
         .addMoreReferences('https://docs.microsoft.com/en-us/office/troubleshoot/access/database-normalization-description')
     ],
     [Keys.PERSISTENCY_HOW_NORMALIZATION, new Referencia('https://medium.com/@artemkhrenov/understanding-database-normalization-from-1nf-to-bcnf-3893fac16fc9', 'Como Normalizar', PERSISTENCY_KEY, 'Como Normalizar', '2025/12/08')
         .addRelatedItems(Keys.PRINCIPIOS_STUPID, Keys.TESTING_ADVANCED_CHARGE)
     ],
     [Keys.PERSISTENCY_DENORMALIZATION, new Referencia('https://www.datacamp.com/es/tutorial/denormalization', 'Desnormalización', PERSISTENCY_KEY, 'Desnormalización', '2025/02/05', '2026/10/12')],
-    [Keys.PERSISTENCY_ACID, new Referencia('https://dosideas.com/noticias/base-de-datos/973-acid-en-las-bases-de-datos', 'Esquema ACID', PERSISTENCY_KEY, 'ACID', '', '2026/01/15')
+    [Keys.PERSISTENCY_ACID, new Referencia('https://dosideas.com/noticias/base-de-datos/973-acid-en-las-bases-de-datos', 'Esquema ACID', PERSISTENCY_KEY, 'ACID', '2021/01/16', '2026/01/15')
         .addRelatedItems(Keys.FRAMEWORKS_TRANSACTIONAL_I, Keys.FRAMEWORKS_TRANSACTIONAL_II, Keys.EJECUCION_DEAD_LOCKS)
     ],
     [Keys.PERSISTENCY_CONSTRAINTS, new Referencia('https://www.w3schools.com/sql/sql_constraints.asp', 'Constraints', PERSISTENCY_KEY, 'Constraints', '2023/10/03')],
@@ -1805,7 +1808,7 @@ export const PERSISTENCY_INTERMEDIATE_REF = new Map<string, Referencia>([
         .addRelatedItems(Keys.EJECUCION_RECURSIVIDAD)
     ],
     [Keys.PERSISTENCY_INTERMEDIATE_ADVANCED_SQL_ORDER_EXECUTION, new Referencia('https://matam-kirankumar.medium.com/sql-query-order-of-execution-37001da1462', 'Orden de Ejecución', PERSISTENCY_INTERMEDIATE_KEY, 'Orden de Ejecución', '2023/08/13')],
-    [Keys.PERSISTENCY_INTERMEDIATE_INDICES, new Referencia('https://www.adesso.es/es/noticias/blog/indices-de-bases-de-datos-la-clave-para-la-optimizacion-del-rendimiento.jsp', 'Indices & Indices compuestos/parciales', PERSISTENCY_INTERMEDIATE_KEY, 'Indices', '', '2026/05/26')
+    [Keys.PERSISTENCY_INTERMEDIATE_INDICES, new Referencia('https://www.adesso.es/es/noticias/blog/indices-de-bases-de-datos-la-clave-para-la-optimizacion-del-rendimiento.jsp', 'Indices & Indices compuestos/parciales', PERSISTENCY_INTERMEDIATE_KEY, 'Indices', '2021/12/16', '2026/05/26')
         .addRelatedItems(Keys.META_ESTRUCTURAS_ESTRUCTURAS_DATOS_II, Keys.PERSISTENCY_INTERMEDIATE_ADVANCED_SARGEABLE)
         .addMoreReferences('https://use-the-index-luke.com/es/sql/where/%C3%ADndices-parciales', 'https://medium.com/@anas-issath/83f4939a8441')
     ],
@@ -1819,17 +1822,17 @@ export const PERSISTENCY_INTERMEDIATE_REF = new Map<string, Referencia>([
         .addRelatedItems(Keys.ANALISIS_PROJECTIONS)
         .addMoreReferences('https://medium.com/@hnasr/how-slow-is-select-8d4308ca1f0c', 'https://www.thoughtspot.com/data-trends/data-modeling/optimizing-sql-queries', 'https://www.datacamp.com/blog/sql-query-optimization')
     ],
-    [Keys.PERSISTENCY_INTERMEDIATE_ORM, new Referencia('https://aws.amazon.com/es/what-is/object-relational-mapping/', 'Mapeo Objeto-Relacional (ORM)', PERSISTENCY_INTERMEDIATE_KEY, 'ORM', '', '2026/05/23')
+    [Keys.PERSISTENCY_INTERMEDIATE_ORM, new Referencia('https://aws.amazon.com/es/what-is/object-relational-mapping/', 'Mapeo Objeto-Relacional (ORM)', PERSISTENCY_INTERMEDIATE_KEY, 'ORM', '2021/01/28', '2026/05/23')
         .addRelatedItems(Keys.POO_POO)
     ],
-    [Keys.PERSISTENCY_INTERMEDIATE_N_1_SELECTS, new Referencia('https://stackoverflow.com/questions/97197/what-is-the-n1-selects-problem-in-orm-object-relational-mapping', 'N + 1 Problem', PERSISTENCY_INTERMEDIATE_KEY, 'N + 1', '', '2026/02/21')
+    [Keys.PERSISTENCY_INTERMEDIATE_N_1_SELECTS, new Referencia('https://stackoverflow.com/questions/97197/what-is-the-n1-selects-problem-in-orm-object-relational-mapping', 'N + 1 Problem', PERSISTENCY_INTERMEDIATE_KEY, 'N + 1', '2021/12/06', '2026/02/21')
         .addMoreReferences('https://medium.com/lets-code-future/i-reduced-our-api-response-time-from-3s-to-80ms-with-one-java-change-0f7938e28bb7')
     ],
     [Keys.PERSISTENCY_INTERMEDIATE_DATA_BASE_OBJECTS, new Referencia('https://www.geeksforgeeks.org/dbms/database-objects-in-dbms/', 'Database Objects', PERSISTENCY_INTERMEDIATE_KEY, 'Database Objects', '2025/06/24')
         .addRelatedItems(Keys.PARADIGMAS_IMPERATIVO)
         .addMoreReferences('https://medium.com/@madu.sharadika/stored-procedures-views-and-triggers-in-sql-3845708d0ee7')
     ],
-    [Keys.PERSISTENCY_INTERMEDIATE_SQL_NO_SQL, new Referencia('https://medium.com/@eugeniomendoza/c%C3%B3mo-saber-si-necesitas-una-base-de-datos-nosql-b6cfd5bb7d9b', 'SQL ó NoSql', PERSISTENCY_INTERMEDIATE_KEY, 'SQL ó NoSql', '', '2024/06/06')],
+    [Keys.PERSISTENCY_INTERMEDIATE_SQL_NO_SQL, new Referencia('https://medium.com/@eugeniomendoza/c%C3%B3mo-saber-si-necesitas-una-base-de-datos-nosql-b6cfd5bb7d9b', 'SQL ó NoSql', PERSISTENCY_INTERMEDIATE_KEY, 'SQL ó NoSql', '2022/07/04', '2024/06/06')],
     [Keys.PERSISTENCY_INTERMEDIATE_CHOOSE_DB, new Referencia('https://medium.com/@akovtun/the-five-questions-to-pick-a-database-a-decision-tree-for-sql-nosql-cache-and-search-f62facca7566', 'Como escoger una DB', PERSISTENCY_INTERMEDIATE_KEY, 'Escoger una DB', '2026/08/15')
         .addRelatedItems(Keys.PERSISTENCY_DB_TYPES, Keys.META_CARACTERISTICAS_CACHE, Keys.PERSISTENCY_ACID, Keys.PERSISTENCY_ADVANCED_BASE, Keys.PERSISTENCY_ADVANCED_CONSISTENCY_EVENTUAL)
         .addMoreReferences('https://levelup.gitconnected.com/the-only-database-mental-model-you-need-and-where-to-actually-study-each-piece-aa07f1e0c0be')
@@ -1841,16 +1844,16 @@ export const PERSISTENCY_INTERMEDIATE_REF = new Map<string, Referencia>([
 
 export const PERSISTENCY_ADVANCED_KEY = 'DB Avanzado'
 export const PERSISTENCY_ADVANCED_REF = new Map<string, Referencia>([
-    [Keys.PERSISTENCY_ADVANCED_NO_SQL, new Referencia('https://pandorafms.com/blog/es/bases-de-datos-nosql/', 'Bases de Datos NO SQL', PERSISTENCY_ADVANCED_KEY, 'NoSQL', '', '2025/06/27')],
-    [Keys.PERSISTENCY_ADVANCED_NO_SQL_TYPES, new Referencia('https://www.instaclustr.com/education/nosql-database/nosql-databases-types-use-cases-and-8-databases-to-try/', 'Tipos de DB No SQL', PERSISTENCY_ADVANCED_KEY, 'Tipos NoSQL', '', '2025/08/23')
+    [Keys.PERSISTENCY_ADVANCED_NO_SQL, new Referencia('https://pandorafms.com/blog/es/bases-de-datos-nosql/', 'Bases de Datos NO SQL', PERSISTENCY_ADVANCED_KEY, 'NoSQL', '2021/01/16', '2025/06/27')],
+    [Keys.PERSISTENCY_ADVANCED_NO_SQL_TYPES, new Referencia('https://www.instaclustr.com/education/nosql-database/nosql-databases-types-use-cases-and-8-databases-to-try/', 'Tipos de DB No SQL', PERSISTENCY_ADVANCED_KEY, 'Tipos NoSQL', '2021/04/04', '2025/08/23')
         .addRelatedItems(Keys.NUBE_CAP_TEOREMA)
         .addMoreReferences('https://www.mongodb.com/es/resources/basics/databases/nosql-explained', 'https://docs.aws.amazon.com/whitepapers/latest/choosing-an-aws-nosql-database/types-of-nosql-databases.html')
     ],
-    [Keys.PERSISTENCY_ADVANCED_CONSISTENCY, new Referencia('https://www.scylladb.com/glossary/consistency-models/', 'Consistencia', PERSISTENCY_ADVANCED_KEY, 'Consistencia', '', '2025/03/13')
+    [Keys.PERSISTENCY_ADVANCED_CONSISTENCY, new Referencia('https://www.scylladb.com/glossary/consistency-models/', 'Consistencia', PERSISTENCY_ADVANCED_KEY, 'Consistencia', '2021/07/19', '2025/03/13')
         .addRelatedItems(Keys.NUBE_CAP_TEOREMA)
         .addMoreReferences('https://medium.com/@gabanox/consistencia-eventual-en-s3-6ba5b2ecd721')
     ],
-    [Keys.PERSISTENCY_ADVANCED_BOYCE_CODD, new Referencia('https://normalizacionunit4.blogspot.com/2019/05/46-forma-normal-boyce-codd.html', 'Boyce-Codd', PERSISTENCY_ADVANCED_KEY, 'Boyce-Codd', '', '2026/06/20')
+    [Keys.PERSISTENCY_ADVANCED_BOYCE_CODD, new Referencia('https://normalizacionunit4.blogspot.com/2019/05/46-forma-normal-boyce-codd.html', 'Boyce-Codd', PERSISTENCY_ADVANCED_KEY, 'Boyce-Codd', '2022/01/23', '2026/06/20')
         .addRelatedItems(Keys.PERSISTENCY_NORMALIZATION, Keys.PERSISTENCY_HOW_NORMALIZATION)
     ],
     [Keys.PERSISTENCY_ADVANCED_NEW_SQL, new Referencia('https://www.baeldung.com/sql/database-newsql-intro', 'NewSQL', PERSISTENCY_ADVANCED_KEY, 'NewSQL', '2025/06/26')
