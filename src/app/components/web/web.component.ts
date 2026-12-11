@@ -1,6 +1,6 @@
 import { Component, inject, OnInit } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
-import { BUENAS_PRACTICAS_KEY, CI_CD_KEY, CONOCIMIENTO_PSICOLOGICO_KEY, CONTENEDORES_KEY, FRAMEWORKS_KEY, LinkReferencia,
+import { BUENAS_PRACTICAS_KEY, CI_CD_KEY, CONOCIMIENTO_PSICOLOGICO_KEY, CONTENEDORES_KEY, FRAMEWORKS_KEY, LEYES_KEY, LinkReferencia,
   NUBE_KEY, SECURITY_KEY, WEB_REF }
 from 'src/app/models/linkReferencia';
 import { Item, PreviousAndNextSection } from 'src/app/models/models';
@@ -35,6 +35,7 @@ export class WebComponent implements OnInit {
     this.relatedSections.set(FRAMEWORKS_KEY,       routes.get(FRAMEWORKS_KEY)!);
     this.relatedSections.set(SECURITY_KEY,         routes.get(SECURITY_KEY)!);
     this.relatedSections.set(CI_CD_KEY,            routes.get(CI_CD_KEY)!);
+    this.relatedSections.set(LEYES_KEY,            routes.get(LEYES_KEY)!);
     this.relatedSections.set(NUBE_KEY,             routes.get(NUBE_KEY)!);
     this.previousAndNextSection = new PreviousAndNextSection(
       CONTENEDORES_KEY,             routes.get(CONTENEDORES_KEY)!,

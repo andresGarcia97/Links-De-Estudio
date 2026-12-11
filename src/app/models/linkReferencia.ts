@@ -2030,7 +2030,10 @@ export const WEB_REF = new Map<string, Referencia>([
         .addMoreReferences('https://www.somoscafeina.com/articles/que-es-el-look-and-feel-de-un-sitio-web-y-por-que-es-importante')
     ],
     [Keys.WEB_USER_INTERFACE, new Referencia('https://pensamientodigital.wordpress.com/diseno-de-interfases-de-usuario/', 'Interfaces de usuario', WEB_KEY, 'UI', '2021/09/26')],
-    [Keys.WEB_USER_XPERIENCE, new Referencia('https://www.coursera.org/articles/ui-vs-ux-design', 'Experiencia de usuario', WEB_KEY, 'UX', '2021/11/21')],
+    [Keys.WEB_USER_XPERIENCE, new Referencia('https://www.coursera.org/articles/ui-vs-ux-design', 'Experiencia de usuario', WEB_KEY, 'UX', '2021/11/21', '2026/12/10')
+        .addMoreReferences(Keys.REQUISITOS_QUALITY, Keys.NEURO_MARKETING_BUYER_PERSON, Keys.ANALISIS_OPINIONATED_NO)
+        .addMoreReferences('https://lawsofux.com/es/')
+    ],
     [Keys.WEB_LOGOS, new Referencia('https://franciscotorreblanca.es/logotipo-imagotipo-isotipo-e-isologo/', 'Logotipo, Imagotipo, Isotipo, Isologo', WEB_KEY, 'Logos', '2021/10/15')],
     [Keys.WEB_GESTALT, new Referencia('https://imborrable.com/blog/teoria-de-la-gestalt/', 'Teoria de Gestalt', WEB_KEY, 'Teoria de Gestalt', '2021/12/12')],
     [Keys.WEB_SSR_CSR_SSG_ISG, new Referencia('https://medium.com/@prashantramnyc/server-side-rendering-ssr-vs-client-side-rendering-csr-vs-pre-rendering-using-static-site-89f2d05182ef', 'SSR vs CSR vs SSG', WEB_KEY, 'SSR vs CSR vs SSG', '2022/11/20')],

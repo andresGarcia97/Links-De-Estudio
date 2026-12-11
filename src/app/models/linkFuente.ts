@@ -53,8 +53,9 @@ export const SYSTEM_DESIGN = new Map([
     ['arquitecturesStyles', { titulo: 'Estilos arquitectonicos', referencia: 'https://blog.bytebytego.com/p/ep68-top-architectural-styles#%C2%A7top-architectural-styles' }],
     ['eventDrivenArquitectures', { titulo: 'Event Driven Visuals', referencia: 'https://serverlessland.com/event-driven-architecture/visuals/' }],
     ['interviews', { titulo: 'Entrevistas', referencia: 'https://github.com/DevCaress/guia-entrevistas-de-programacion' }],
-    ['designInterviews-I', { titulo: 'System Design resources I', referencia: 'https://github.com/karanpratapsingh/system-design' }],
-    ['designInterviews-II', { titulo: 'System Design resources II', referencia: 'https://medium.com/javarevisited/system-design-cheatsheet-4607e716db5a' }]
+    ['designInterviews-I', { titulo: 'System Design resource I', referencia: 'https://github.com/karanpratapsingh/system-design' }],
+    ['designInterviews-II', { titulo: 'System Design resource II', referencia: 'https://medium.com/javarevisited/system-design-cheatsheet-4607e716db5a' }],
+    ['designInterviews-III', { titulo: 'System Design resource III', referencia: 'https://designed-to-scale.vercel.app/#/' }]
 ]);
 
 export const SQL = new Map([
