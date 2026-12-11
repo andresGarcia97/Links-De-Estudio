@@ -526,15 +526,15 @@ export const BUILD_REF = new Map<string, Referencia>([
 export const EJECUCION_KEY = 'Ejecucion';
 export const EJECUCION_REF = new Map<string, Referencia>([
     [Keys.EJECUCION_REFLEXION, new Referencia('https://levelup.gitconnected.com/reflecting-on-java-unveiling-the-magic-of-reflection-7140a465ff6b', 'Auto mutabilidad del codigo', EJECUCION_KEY, 'Reflexión', '2021/06/17', '2024/07/12')],
-    [Keys.EJECUCION_PROCESS_AND_THREADS, new Referencia('https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7282264394716090368-bJfF/', 'Procesos & Hilos', EJECUCION_KEY, 'Procesos & Hilos', '', '2026/03/28')
+    [Keys.EJECUCION_PROCESS_AND_THREADS, new Referencia('https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7282264394716090368-bJfF/', 'Procesos & Hilos', EJECUCION_KEY, 'Procesos & Hilos', '2021/07/19', '2026/03/28')
         .addRelatedItems(Keys.HARDWARE_OPERATIVE_SYSTEM)
         .addMoreReferences('https://facturapp.weebly.com/hilos.html', 'https://medium.com/@akovtun/concurrency-parallelism-processes-threads-thread-safe-systems-1d4e7d351824')
     ],
-    [Keys.EJECUCION_CONCURRENCY_AND_PARALLELISM, new Referencia('https://www.linkedin.com/feed/update/urn:li:activity:7209404927750615040/', 'Concurrencia & Paralelismo', EJECUCION_KEY, 'Concurrencia/Paralelismo', '', '2026/03/28')
+    [Keys.EJECUCION_CONCURRENCY_AND_PARALLELISM, new Referencia('https://www.linkedin.com/feed/update/urn:li:activity:7209404927750615040/', 'Concurrencia & Paralelismo', EJECUCION_KEY, 'Concurrencia/Paralelismo', '2021/09/16', '2026/03/28')
         .addRelatedItems(Keys.SYSTEM_DESIGN_FAILS_I, Keys.HARDWARE_IO_BOUND_CPU_BOUND, Keys.HARDWARE_FALSE_SHARING)
         .addMoreReferences('https://www.baeldung.com/cs/concurrency-vs-parallelism', 'https://medium.com/@akovtun/concurrency-parallelism-processes-threads-thread-safe-systems-1d4e7d351824')
     ],
-    [Keys.EJECUCION_RECURSIVIDAD, new Referencia('https://codigofacilito.com/articles/articulo_16_10_2019_16_22_35', 'Recursividad', EJECUCION_KEY, 'Recursividad', '', '2026/09/27')
+    [Keys.EJECUCION_RECURSIVIDAD, new Referencia('https://codigofacilito.com/articles/articulo_16_10_2019_16_22_35', 'Recursividad', EJECUCION_KEY, 'Recursividad', '2022/02/15', '2026/09/27')
         .addRelatedItems(Keys.BUILD_CALLS_AND_INVOCATION)
     ],
     [Keys.EJECUCION_BACKTRACKING, new Referencia('https://www.ecured.cu/Vuelta_atr%C3%A1s_(backtracking)', 'Back Tracking', EJECUCION_KEY, 'Back tracking', '2022/02/21')],
@@ -1591,7 +1591,7 @@ export const REQUISITOS_KEY = 'Requisitos';
 export const REQUISITOS_REF = new Map<string, Referencia>([
     [Keys.REQUISITOS_FUNCIONALES, new Referencia('https://medium.com/@requeridosblog/requerimientos-funcionales-y-no-funcionales-ejemplos-y-tips-aa31cb59b22a', 'Requisitos funcionales', REQUISITOS_KEY, 'Funcionales', '2021/02/21')],
     [Keys.REQUISITOS_NO_FUNCIONALES, new Referencia('https://medium.com/@requeridosblog/requerimientos-funcionales-y-no-funcionales-ejemplos-y-tips-aa31cb59b22a', 'Requisitos No funcionales', REQUISITOS_KEY, 'NO Funcionales', '2021/02/21')],
-    [Keys.REQUISITOS_BUSINESS_VALUE, new Referencia('https://www.elproximopaso.net/2012/03/8-otra-maneras-de-definir-el-valor-de.html', 'El valor del negocio', REQUISITOS_KEY, 'El Negocio', '', '2024/09/27')
+    [Keys.REQUISITOS_BUSINESS_VALUE, new Referencia('https://www.elproximopaso.net/2012/03/8-otra-maneras-de-definir-el-valor-de.html', 'El valor del negocio', REQUISITOS_KEY, 'El Negocio', '2021/02/21', '2024/09/27')
         .addRelatedItems(Keys.AGILES_MOSCOW_RICE)
     ],
     [Keys.REQUISITOS_AMBIGUITY, new Referencia('https://www.blmovil.com/la-importancia-de-una-buena-captura-de-requisitos-en-el-desarrollo-de-software/', 'Evitar la ambiguedad', REQUISITOS_KEY, 'Evitar la ambiguedad', '2024/09/27')],
@@ -1620,7 +1620,7 @@ export const PRINCIPIOS_REF = new Map<string, Referencia>([
     [Keys.PRINCIPIOS_KISS, new Referencia('https://manuelzapata.co/principio-kiss-keep-it-simple-stupid/', 'Mantenlo simple, estupido', PRINCIPIOS_KEY, 'KISS', '2021/01/09')],
     [Keys.PRINCIPIOS_YAGNI, new Referencia('https://www.genbeta.com/desarrollo/la-navaja-de-occam-kiss-y-yagni-la-simplicidad-en-el-codigo-no-deberia-ser-solo-postureo-developer', 'No vas a necesitarlo', PRINCIPIOS_KEY, 'YAGNI', '2021/01/09', '2025/05/24')],
     [Keys.PRINCIPIOS_OCCAM, new Referencia('https://www.genbeta.com/desarrollo/la-navaja-de-occam-kiss-y-yagni-la-simplicidad-en-el-codigo-no-deberia-ser-solo-postureo-developer', 'La navaja de Occam', PRINCIPIOS_KEY, 'Occam', '2021/01/09')],
-    [Keys.PRINCIPIOS_DRY, new Referencia('https://medium.com/@psdevraye/mastering-the-dry-principle-in-java-a-guide-to-cleaner-code-afd889bfca42', 'No te repitas', PRINCIPIOS_KEY, 'DRY', '', '2024/10/18')],
+    [Keys.PRINCIPIOS_DRY, new Referencia('https://medium.com/@psdevraye/mastering-the-dry-principle-in-java-a-guide-to-cleaner-code-afd889bfca42', 'No te repitas', PRINCIPIOS_KEY, 'DRY', '2021/01/09', '2024/10/18')],
     [Keys.PRINCIPIOS_HOLLYWOOD, new Referencia('https://www.genbeta.com/desarrollo/doce-principios-de-diseno-que-todo-desarrollador-deberia-conocer', 'No nos llames, nosotros te llamamos', PRINCIPIOS_KEY, 'Hollywood', '2021/01/19')],
     [Keys.PRINCIPIOS_TELL_DONT_ASK, new Referencia('https://www.disrupciontecnologica.com/tell-dont-ask/', 'Dile, no le preguntes', PRINCIPIOS_KEY, 'Tell, Don´t Ask', '2025/02/02', '2025/12/07')
         .addRelatedItems(Keys.PATRONES_ENRICHED_MODEL, Keys.ARQUITECTURAS_CLEAN)
@@ -1913,8 +1913,8 @@ export const PERSISTENCY_ADVANCED_REF = new Map<string, Referencia>([
 
 export const UML_KEY = 'UML';
 export const UML_REF = new Map<string, Referencia>([
-    [Keys.UML_DIAGRAMS, new Referencia('https://diagramasuml.com/', 'Lenguaje Unificado de Modelado', UML_KEY, '¿ Que es UML ?', '', '2026/01/28')],
-    [Keys.UML_CLASES, new Referencia('https://diagramasuml.com/diagrama-de-clases/', 'Diagrama de clases', UML_KEY, 'De Clases', '', '2025/04/28')
+    [Keys.UML_DIAGRAMS, new Referencia('https://diagramasuml.com/', 'Lenguaje Unificado de Modelado', UML_KEY, '¿ Que es UML ?', '2021/01/16', '2026/01/28')],
+    [Keys.UML_CLASES, new Referencia('https://diagramasuml.com/diagrama-de-clases/', 'Diagrama de clases', UML_KEY, 'De Clases', '2021/02/15', '2025/04/28')
         .addRelatedItems(Keys.POO_POO, Keys.POO_COMPOSICION)
     ],
     [Keys.UML_COMPONENTES, new Referencia('https://diagramasuml.com/componentes/', 'Diagrama de componentes', UML_KEY, 'De Componentes', '2021/02/15')],
@@ -1924,25 +1924,25 @@ export const UML_REF = new Map<string, Referencia>([
     [Keys.UML_ACTIVIDADES, new Referencia('https://diagramasuml.com/actividades/', 'Diagrama de actividades', UML_KEY, 'De Actividades', '2021/02/15')],
     [Keys.UML_PAQUETES, new Referencia('https://diagramasuml.com/paquetes/', 'Diagrama de paquetes', UML_KEY, 'De Paquetes', '2021/06/06')],
     [Keys.UML_STATES, new Referencia('https://diagramasuml.com/estados/', 'Diagrama de estados', UML_KEY, 'De Estados', '2021/06/06')],
-    [Keys.UML_4_1_VISTA, new Referencia('https://es.wikipedia.org/wiki/Modelo_de_Vistas_de_Arquitectura_4%2B1', 'Modelo 4+1 vistas', UML_KEY, '4+1 Vistas', '', '2025/07/10')],
+    [Keys.UML_4_1_VISTA, new Referencia('https://es.wikipedia.org/wiki/Modelo_de_Vistas_de_Arquitectura_4%2B1', 'Modelo 4+1 vistas', UML_KEY, '4+1 Vistas', '2021/02/21', '2025/07/10')],
     [Keys.UML_TYPES, new Referencia('https://www.microsoft.com/es-co/microsoft-365/business-insights-ideas/resources/guide-to-uml-diagramming-and-database-modeling', 'Tipos de Diagramas', UML_KEY, 'Tipos de Diagramas', '2023/01/23')],
     [Keys.UML_MODEL_C4, new Referencia('https://towardsdev.com/how-to-visualize-your-system-architecture-using-the-c4-model-247bd718e914', 'Modelo C4', UML_KEY, 'Model C4', '2024/04/28')]
 ]);
 
 export const VERSIONAMIENTO_KEY = 'Versionamiento';
 export const VERSIONAMIENTO_REF = new Map<string, Referencia>([
-    [Keys.VERSIONAMIENTO_MANAGEMENT_VERSIONS, new Referencia('https://david-estevez.gitbooks.io/the-git-the-bad-and-the-ugly/content/es/control-de-versiones.html', 'Gestor de versiones', VERSIONAMIENTO_KEY, 'Gestor de Versiones', '', '2025/04/10')
+    [Keys.VERSIONAMIENTO_MANAGEMENT_VERSIONS, new Referencia('https://david-estevez.gitbooks.io/the-git-the-bad-and-the-ugly/content/es/control-de-versiones.html', 'Gestor de versiones', VERSIONAMIENTO_KEY, 'Gestor de Versiones', '2021/01/10', '2025/04/10')
         .addRelatedItems(Keys.GIT_STRUCTURE_AND_CONCEPTS)
     ],
-    [Keys.VERSIONAMIENTO_MANAGEMENT_DEPENDENCIES, new Referencia('https://www.qodo.ai/glossary/software-dependency-management/', 'Gestores de dependencias', VERSIONAMIENTO_KEY, 'Gestores de dependencias', '', '2025/10/15')
+    [Keys.VERSIONAMIENTO_MANAGEMENT_DEPENDENCIES, new Referencia('https://www.qodo.ai/glossary/software-dependency-management/', 'Gestores de dependencias', VERSIONAMIENTO_KEY, 'Gestores de dependencias', '2021/02/11', '2025/10/15')
         .addMoreReferences('https://www.hongkiat.com/blog/manage-dependencies-tools-webdev/')
     ],
     [Keys.VERSIONAMIENTO_GRADLEW_VS_MAVEN, new Referencia('https://www.chakray.com/es/gradle-vs-maven-definiciones-diferencias/', 'Gradle VS Maven', VERSIONAMIENTO_KEY, 'Gradle VS Maven', '2021/02/11')],
-    [Keys.VERSIONAMIENTO_VERSIONAMIENTO, new Referencia('https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7366133616688414722-wAeu/', 'Manejo de versiones', VERSIONAMIENTO_KEY, 'Versionamiento', '', '2025/08/27')
+    [Keys.VERSIONAMIENTO_VERSIONAMIENTO, new Referencia('https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7366133616688414722-wAeu/', 'Manejo de versiones', VERSIONAMIENTO_KEY, 'Versionamiento', '2021/02/21', '2025/08/27')
         .addRelatedItems(Keys.APIS_API_GOVERNANCE, Keys.APIS_MADURITY, Keys.APIS_URI, Keys.APIS_REST_FULL)
         .addMoreReferences('https://medium.com/@gaddamnaveen192/api-versioning-in-spring-boot-all-4-types-explained-with-examples-and-best-practices-9619e41d2b9e')
     ],
-    [Keys.VERSIONAMIENTO_LICENSES, new Referencia('https://snyk.io/articles/open-source-licenses/', 'Tipos de licencias open source', VERSIONAMIENTO_KEY, 'Licencias Open Source', '', '2025/02/13')
+    [Keys.VERSIONAMIENTO_LICENSES, new Referencia('https://snyk.io/articles/open-source-licenses/', 'Tipos de licencias open source', VERSIONAMIENTO_KEY, 'Licencias Open Source', '2021/11/05', '2025/02/13')
         .addMoreReferences('https://www.bbvaapimarket.com/es/mundo-api/las-5-licencias-de-software-libre-mas-importantes-que-todo-desarrollador-debe-conocer/')
     ],
     [Keys.VERSIONAMIENTO_DOCUMENTATION, new Referencia('https://shopify.engineering/good-documentation-productivity', 'Documentación & Productividad', VERSIONAMIENTO_KEY, 'Documentacion', '2023/01/20')],
@@ -1963,7 +1963,7 @@ export const VERSIONAMIENTO_REF = new Map<string, Referencia>([
         .addRelatedItems(Keys.SYSTEM_DESIGN_QUEUES, Keys.ANALISIS_DATA_BATCH_VS_STREAM, Keys.LEYES_LEHMAN, Keys.TESTING_CONTRACT_TESTING, Keys.META_ESTRUCTURAS_SERIALIZATION_DESERIALIZATION)
         .addMoreReferences('https://docs.solace.com/Schema-Registry/schema-registry-best-practices.htm')
     ],
-    [Keys.VERSIONAMIENTO_CHANGELOG, new Referencia('https://keepachangelog.com/es-ES/1.1.0/', 'Changelog', VERSIONAMIENTO_KEY, 'Changelog', '', '2026/01/02')
+    [Keys.VERSIONAMIENTO_CHANGELOG, new Referencia('https://keepachangelog.com/es-ES/1.1.0/', 'Changelog', VERSIONAMIENTO_KEY, 'Changelog', '2026/01/02', '2026/01/02')
         .addRelatedItems(Keys.CD_CI_DEPLOYMENT_PATTERNS, Keys.GIT_COMMITS_PRACTICES)
         .addMoreReferences('https://github.com/olivierlacan/keep-a-changelog/blob/main/CHANGELOG.md')
     ],
@@ -1980,13 +1980,13 @@ export const VERSIONAMIENTO_REF = new Map<string, Referencia>([
 export const HARDWARE_KEY = 'Hardware';
 export const HARDWARE_REF = new Map<string, Referencia>([
     [Keys.HARDWARE_VIRTUALIZACION, new Referencia('https://www.redhat.com/es/topics/virtualization/what-is-a-virtual-machine', 'Virtualización', HARDWARE_KEY, 'Virtualizacion', '2021/12/03')],
-    [Keys.HARDWARE_CLI, new Referencia('https://www.computerweekly.com/es/definicion/Interfaz-de-linea-de-comandos-o-CLI', 'Interfaz de Linea de Comandos', HARDWARE_KEY, 'CLI', '', '2024/06/11')],
+    [Keys.HARDWARE_CLI, new Referencia('https://www.computerweekly.com/es/definicion/Interfaz-de-linea-de-comandos-o-CLI', 'Interfaz de Linea de Comandos', HARDWARE_KEY, 'CLI', '2021/09/11', '2024/06/11')],
     [Keys.HARDWARE_ESCALAMIENTO, new Referencia('https://www.oscarblancarteblog.com/2017/03/07/escalabilidad-horizontal-y-vertical/', 'Escalamiento de un sistema', HARDWARE_KEY, 'Escalamiento', '2021/01/16', '2026/09/12')
         .addMoreReferences('https://koder.ai/es/blog/por-que-escalado-horizontal-mas-dificil-que-vertical')
     ],
     [Keys.HARDWARE_NUBE_VS_VIRTUALIZACION, new Referencia('https://www.redhat.com/es/topics/cloud-computing/cloud-vs-virtualization', 'Nube VS Virtualizacion', HARDWARE_KEY, 'Nube VS VM', '2021/12/04')],
     [Keys.HARDWARE_RENDERING, new Referencia('https://www.freecodecamp.org/news/what-exactly-is-client-side-rendering-and-hows-it-different-from-server-side-rendering-bd5c786b340d/', 'Server-side VS client-side rendering', HARDWARE_KEY, 'Rendering', '2021/12/04')],
-    [Keys.HARDWARE_MODEL_OSI, new Referencia('https://www.cloudflare.com/es-es/learning/ddos/glossary/open-systems-interconnection-model-osi/', 'Modelo OSI', HARDWARE_KEY, 'Modelo OSI', '', '2025/04/23')
+    [Keys.HARDWARE_MODEL_OSI, new Referencia('https://www.cloudflare.com/es-es/learning/ddos/glossary/open-systems-interconnection-model-osi/', 'Modelo OSI', HARDWARE_KEY, 'Modelo OSI', '2022/04/17', '2025/04/23')
         .addRelatedItems(Keys.META_ESTRUCTURAS_SERIALIZATION_DESERIALIZATION)
     ],
     [Keys.HARDWARE_ROUTING_MESSAGES, new Referencia('https://www.redhat.com/es/blog/architectural-messaging-patterns', 'Enrutamiento de Mensajes', HARDWARE_KEY, 'Routing', '2025/09/15')
@@ -2025,8 +2025,8 @@ export const WEB_REF = new Map<string, Referencia>([
     [Keys.WEB_SPA, new Referencia('https://desarrolloweb.com/articulos/que-es-una-spa.html', 'Single Page Aplication', WEB_KEY, 'SPA', '2021/03/27')],
     [Keys.WEB_PWA, new Referencia('https://www.iebschool.com/blog/progressive-web-apps-analitica-usabilidad/', 'Progressive Web App', WEB_KEY, 'PWA', '2021/03/27')],
     [Keys.WEB_SEO, new Referencia('https://www.40defiebre.com/guia-seo/que-es-seo-por-que-necesito', 'Search Engine Optimization', WEB_KEY, 'SEO', '2021/03/27')],
-    [Keys.WEB_SPACE, new Referencia('https://heyjaime.com/blog/espacio-negativo/', 'El uso del espacio para diseñar', WEB_KEY, 'Espacio Negativo', '', '2024/12/13')],
-    [Keys.WEB_DISEÑO, new Referencia('https://seocom.agency/es/blog/diseno-grafico-web/', 'Diseño grafico', WEB_KEY, 'Diseño Grafico', '', '2026/03/23')
+    [Keys.WEB_SPACE, new Referencia('https://heyjaime.com/blog/espacio-negativo/', 'El uso del espacio para diseñar', WEB_KEY, 'Espacio Negativo', '2021/03/27', '2024/12/13')],
+    [Keys.WEB_DISEÑO, new Referencia('https://seocom.agency/es/blog/diseno-grafico-web/', 'Diseño grafico', WEB_KEY, 'Diseño Grafico', '2021/03/27', '2026/03/23')
         .addMoreReferences('https://www.somoscafeina.com/articles/que-es-el-look-and-feel-de-un-sitio-web-y-por-que-es-importante')
     ],
     [Keys.WEB_USER_INTERFACE, new Referencia('https://pensamientodigital.wordpress.com/diseno-de-interfases-de-usuario/', 'Interfaces de usuario', WEB_KEY, 'UI', '2021/09/26')],
@@ -2162,11 +2162,11 @@ export const MICRO_SERVICES_REF = new Map<string, Referencia>([
     [Keys.MICROSERVICES_BENEFITS, new Referencia('https://www.milanjovanovic.tech/blog/understanding-microservices-core-concepts-and-benefits', 'Beneficios de Microservicios', MICRO_SERVICES_KEY, 'Beneficios', '2025/06/09')
         .addRelatedItems(Keys.ANALISIS_BOUNDED_CONTEXT, Keys.REQUISITOS_BUSINESS_VALUE, Keys.META_ESTRUCTURAS_LAYERS_SOFTWARE, Keys.APIS_REST_VS_MESSAGING, Keys.NUBE_FALACIES_DYSTRIBUTED_SYSTEMS, Keys.LEYES_CONWAY, Keys.CD_CI_DEV_OPS, Keys.APIS_IDEMPOTENCIA, Keys.SYSTEM_DESIGN_SYSTEM_TYPES_I, Keys.PERSISTENCY_ADVANCED_CONSISTENCY, Keys.ARQUITECTURAS_IMPL_MONOLITOS)
     ],
-    [Keys.MICROSERVICES_ARQUITECTURAS, new Referencia('https://martinfowler.com/articles/microservices.html', 'Microservicios & Arquitectura', MICRO_SERVICES_KEY, 'Arquitecturas', '', '2026/06/27')
+    [Keys.MICROSERVICES_ARQUITECTURAS, new Referencia('https://martinfowler.com/articles/microservices.html', 'Microservicios & Arquitectura', MICRO_SERVICES_KEY, 'Arquitecturas', '2021/01/09', '2026/06/27')
         .addRelatedItems(Keys.ARQUITECTURAS_IMPL_EVENT_DRIVEN, Keys.ARQUITECTURAS_IMPL_STYLES_I)
         .addMoreReferences('https://aws.amazon.com/es/microservices/')
     ],
-    [Keys.MICROSERVICES_BEST_PRACTICES, new Referencia('https://www.linkedin.com/posts/nelsonamigoscode_systemdesign-coding-interviewtips-activity-7206618794188750848-lNtj/', 'Microservicios, buenas practicas', MICRO_SERVICES_KEY, 'Buenas Practicas', '', '2024/08/17')
+    [Keys.MICROSERVICES_BEST_PRACTICES, new Referencia('https://www.linkedin.com/posts/nelsonamigoscode_systemdesign-coding-interviewtips-activity-7206618794188750848-lNtj/', 'Microservicios, buenas practicas', MICRO_SERVICES_KEY, 'Buenas Practicas', '2024/08/17', '2024/08/18')
         .addRelatedItems(Keys.PRINCIPIOS_KISS, Keys.MICROSERVICES_ARQUITECTURAS, Keys.ARQUITECTURAS_IMPL_EVENT_DRIVEN)
     ],
     [Keys.MICROSERVICES_TRADEOFFS, new Referencia('https://martinfowler.com/articles/microservice-trade-offs.html', 'Microservicios Tradeoffs', MICRO_SERVICES_KEY, 'Pros & Contras', '2025/01/18')
@@ -2276,7 +2276,7 @@ export const OBSERVABILIDAD_REF = new Map<string, Referencia>([
         .addRelatedItems(Keys.NUBE_DISPONIBILITY, Keys.HARDWARE_ESCALAMIENTO, Keys.SYSTEM_DESIGN_RESILIENCE, Keys.SYSTEM_DESIGN_SINGLE_POINT_OF_FAILURE)
         .addMoreReferences("https://medium.com/@yvmmfyd/escalabilidad-y-elasticidad-sin-complicaciones-una-gu%C3%ADa-para-ingenieros-de-datos-fd598c97a349", 'https://www.geeksforgeeks.org/operating-systems/redundancy-in-system-design/')
     ],
-    [Keys.OBSERVABILIDAD_MONITORING, new Referencia('https://www.hiberus.com/crecemos-contigo/uso-de-los-apm-monitoreo-del-rendimiento-de-aplicaciones/', 'Aplication Performance Management', OBSERVABILIDAD_KEY, 'Monitoreo(APM)', '', '2026/03/10')
+    [Keys.OBSERVABILIDAD_MONITORING, new Referencia('https://www.hiberus.com/crecemos-contigo/uso-de-los-apm-monitoreo-del-rendimiento-de-aplicaciones/', 'Aplication Performance Management', OBSERVABILIDAD_KEY, 'Monitoreo(APM)', '2022/04/29', '2026/03/10')
         .addRelatedItems(Keys.HARDWARE_IO_BOUND_CPU_BOUND, Keys.BUENAS_PRACTICAS_LOGGING, Keys.CD_CI_MONITORING)
     ],
     [Keys.OBSERVABILIDAD_MONITORING_AND_ALERTS, new Referencia('https://edgedelta.com/company/blog/monitoring-and-alerting-best-practices', 'Monitoreo & Alertas', OBSERVABILIDAD_KEY, 'Monitoreo & Alertas', '2025/10/12')
