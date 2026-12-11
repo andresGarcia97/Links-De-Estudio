@@ -58,9 +58,14 @@ export class GlosarioComponent implements OnInit {
     console.info("%c Temas practicos: " + this.fuentes.size, "color:white; font-size: 16px;background:#1976d2; font-weight: bold;");
 
     const componentsWithDate = Array.from(this.componentes.values());
-    const temasWithOutRevision = componentsWithDate.filter((ref: Referencia) => ref.dateRead === '' && ref.dateUpdate === '');
-    //console.table(temasWithOutRevision.map(({ component, tittle }) => ({ component, tittle })));
-    console.info("%c Temas sin fecha: " + temasWithOutRevision.length, "color:white; font-size: 16px;background:#dd0031; font-weight: bold;");
+
+    //const temasWithOutRead = componentsWithDate.filter((ref: Referencia) => ref.dateRead === '');
+    //console.table(temasWithOutRead.map(({ component, tittle }) => ({ component, tittle })));
+    //console.info("%c Temas sin readDate: " + temasWithOutRead.length, "color:white; font-size: 16px;background:#dd0031; font-weight: bold;");
+
+    //const temasWithOutUpdate = componentsWithDate.filter((ref: Referencia) => ref.dateUpdate === '');
+    //console.table(temasWithOutUpdate.map(({ component, tittle }) => ({ component, tittle })));
+    //console.info("%c Temas sin readUpadte: " + temasWithOutUpdate.length, "color:white; font-size: 16px;background:#dd0031; font-weight: bold;");
 
     function getYearlyStats(references: Referencia[], year: string) {
       const reads = references.filter(ref => ref.dateRead?.includes(year)).length;
@@ -68,7 +73,7 @@ export class GlosarioComponent implements OnInit {
       return { year, reads, updates, total: (reads + updates) };
     }
 
-    const years = ['2026', '2025', '2024', '2023', '2022', '2021'];
+    const years = ['2027','2026', '2025', '2024', '2023', '2022', '2021'];
     const stats = years.map(year => getYearlyStats(componentsWithDate, year));
     console.table(stats);
   }
