@@ -1611,6 +1611,9 @@ export const REQUISITOS_REF = new Map<string, Referencia>([
     [Keys.REQUISITOS_BRD_PRD_SDD_TDD, new Referencia('https://medium.com/@habibullah.diu/understanding-brd-prd-sdd-tsd-the-blueprint-of-modern-software-engineering-689aac9acc0b', 'BRD, PRD, SDD, TSD', REQUISITOS_KEY, 'BRD, PRD, SDD, TSD', '2026/07/20')
         .addRelatedItems(Keys.ESTRATEGIAS_DESARROLLO_SDLC, Keys.VERSIONAMIENTO_DOCUMENT_ARQUITECTURE, Keys.LEYES_LEHMAN, Keys.CALIDAD_ANALYST_QA, Keys.CD_CI_DEV_OPS, Keys.ANALISIS_HIGH_LEVEL_VS_LOW_LEVEL, Keys.PEOPLE_PRODUCT_CHALLENGES, Keys.ESTRATEGIAS_DESARROLLO_BOTTOM_UP_AND_TOP_DOWN)
         .addMoreReferences('https://asana.com/es/resources/business-requirements-document-template', 'https://www.atlassian.com/es/agile/product-management/requirements', 'https://www.atlassian.com/work-management/knowledge-sharing/documentation/software-design-document', 'https://refact.co/insights/digital-product/technical-specification-document')
+    ],
+    [Keys.REQUISITOS_REQUIREMENTS_IA, new Referencia('https://www.linkedin.com/posts/jgarzas_con-ia-qu%C3%A9-viene-despu%C3%A9s-de-historias-share-7529484621475102720-wFdp/', 'Requisitos para la IA', REQUISITOS_KEY, 'Requisitos para la IA', '2026/12/13')
+        .addRelatedItems(Keys.USER_HISTORIES_USER_HISTORIES, Keys.METODOLOGIAS_SPEC_DRIVEN_DEVELOPMENT)
     ]
 ]);
 

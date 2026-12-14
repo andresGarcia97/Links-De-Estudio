@@ -268,5 +268,17 @@
     "- PRD Mantiene el producto claro ",
     "- SDD Mantiene la arquitectura solida ",
     "- TSD Mantiene a los desarrolladores enfocados "
+  ],
+  "requirements-IA": [
+    "- Saber especificar lo que se quiere a la IA es fundamental para obtener buenos resultados ",
+    "- Que las formas hayan cambiado, no significa que los requisitos desaparezcan, muchas veces suelen estar inmersos ",
+    "",
+    "- Primero fue mediante documentos que rapidamente se quedaban desactualizados ",
+    "- Despues llegaron las Historias de usuario y herramientas como Jira para su gestión eficiente ",
+    "- En tiempos actuales con la IA, se usan archivos planos en multiples formatos, aunque el más comun es Markdown ",
+    "",
+    "<strong>Intent:</strong> Escribes el problema y el resultado que buscas, no la solución ",
+    "<strong>Specs:</strong> El contrato con la IA antes del código, la IA redacta, tu revisas y aceptas ",
+    "<strong>Prototipo:</strong> Mediante <em>vibe coding</em> se crea una app basica funcional lista para una demostración "
   ]
 }
