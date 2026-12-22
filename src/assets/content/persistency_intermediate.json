@@ -459,5 +459,28 @@
         "- <strong>idleTimeout:</strong> Tiempo de inactividad tras el cual se cierra una conexión, reduciendo el consumo en momentos valle ",
         "- <strong>statementTimeout:</strong> Tiempo maximo que puede durar el uso de una ejecución, evitando que se bloquee indefinidamente ",
         "- <strong>connectionLifetime:</strong> Tiempo permitido para que una conexión viva, una vez cumplido se reciclara la conexión "
+    ],
+    "pagination": [
+        "- Cargar contenido es algo basico para cualquier API, por lo que escoger la forma incorrecta pueden generar retrasos considerables ",
+        "",
+        "<strong>Offset pagination:</strong> Es el método en el que se le pide a la base de datos que omita un número fijo de filas y devuelva la página siguiente ",
+        "- Aunque suele ser el metodo por defecto, tiene un problema con grandes volumenes de datos, para descartar las paginas anteriores ",
+        " - no existe un atajo que ayude a <em>saltar</em> entre paginas, en su lugar cada pagina debe consultar y ordenar para descartar todo lo anterior",
+        "- Puede omitir y/o repetir filas, ya que no es una consulta fija que use el resultado anterior, cualquier datos insertado/removido posterior mueve ",
+        " - de manera consecuente, esto no es raro en especial si la fuente de datos esta en constantes movimiento ",
+        "",
+        "<strong>keyset pagination:</strong> Devuelve la página siguiente filtrando por el valor de la última fila que se vio ",
+        "- La base de datos puede saltar directamente a esa posición, y consultar la página 900 cuesta igual que la 20 ",
+        "- Para un correcto funcionamiento debe tener una o un conjunto clave de ordenación único, de manera que siempre se puedan romper cualquier empate ",
+        "",
+        "<strong>Cursor pagination:</strong> Es un contrato a nivel de API, en lugar de devolver <em>la página 3</em> devueve un token opaco que codifica ",
+        " - donde comienza la siguiente página, y el cliente lo envia de vuelta para continuar con la siguiente página ",
+        "- Esta misma opacidad puede convertirse en un problema, si la por debajo se usa <em>offset</em> ",
+        "",
+        "<strong>¿ Como determinar que estrategia usar ?</strong>",
+        "<strong>Acceso:</strong> El lector se desplaza por la fuente de datos (anterior y siguiente) (keyset o cursor) ? o puede saltar directamente a la página 37 de 200 ? (offset) ",
+        "<strong>Estabilidad:</strong> Se pueden insertar/reordenar/eliminar filas entre cargas de páginas ? offset solo es seguro si los datos estan estaticos (historico) ",
+        "<strong>Orden:</strong> Para que keyset sea confiable, se debería usar una columna inmutable y unica o incluir el ID para desempatar ",
+        "<strong>Escala:</strong> Paginas pequeñas no suelen tener problemas con offset, pero tablas muy grandes que solo crecen, es mejor tener en cuenta keyset "
     ]
 }

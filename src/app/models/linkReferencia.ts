@@ -1845,6 +1845,10 @@ export const PERSISTENCY_INTERMEDIATE_REF = new Map<string, Referencia>([
     ],
     [Keys.PERSISTENCY_INTERMEDIATE_CONNECTION_POOL, new Referencia('https://medium.com/@artemkhrenov/connection-pooling-patterns-optimizing-database-connections-for-scalable-applications-159e78281389', 'Pool de conexiones', PERSISTENCY_INTERMEDIATE_KEY, 'Connection pool', '2026/10/05')
         .addRelatedItems(Keys.FRAMEWORKS_SPRING_JPA_RELATIONS, Keys.PERSISTENCY_ADVANCED_UNKNOWN_PROBLEMS_I, Keys.PERSISTENCY_CRUD, Keys.SYSTEM_DESIGN_FAILS_I)
+    ],
+    [Keys.PERSISTENCY_INTERMEDIATE_PAGINATION, new Referencia('https://medium.com/womenintechnology/offset-keyset-or-cursor-how-to-choose-a-pagination-method-bdb68b7932e1', 'Paginación', PERSISTENCY_INTERMEDIATE_KEY, 'Paginación', '2026/12/17')
+        .addRelatedItems(Keys.APIS_STANDARS)
+        .addMoreReferences('https://www.linkedin.com/posts/6-types-of-api-pagination-and-why-page-10000-share-7536476266644971520-ajo_/')
     ]
 ]);
 
