@@ -77,6 +77,27 @@
     "- Curva de aprendizaje durante su implementación, además de problemas de compatibilidad con modelos y esquemas ya existentes ",
     "- Sigue sin haber un estandar entre los multiples motores que ya existen "
   ],
+  "database-locks": [
+    "- Diagnosticar un bloqueo y saber porque sucedio son 2 acciones distintas; dominar ambas indica un profundo conocimiento de cómo funciona una transacción ",
+    "",
+    "<strong>Row-level lock:</strong> Solo se bloquea la fila que es afectada por la transacción, permitiendo una alta concurrencia sobre la tabla ",
+    "- Común en sistemas <strong>OLTP</strong> como bancos, comercio eléctronico, o cualquier sistema con escrituras concurrentes en registros individuales ",
+    "",
+    "<strong>Table-level lock:</strong> Bloquea toda la tabla y restringe la concurrencia mientras se ejecutan operaciones que pueden entrar en conflicto ",
+    "- Ideal para migaciones masivas, cambios de esquemas, operaciones de DDL, o trabajos por lotes ",
+    "",
+    "<strong>Page-level lock:</strong> Bloquea un bloque fijo en el disco, mayor que una fila pero menor que toda la tabla, es el punto intermedio ",
+    "- Lo aplica el motor al procesar muchas filas contiguas sin bloquear toda la tabla como en trabajos por lotes ",
+    "",
+    "<strong>Shared lock (read lock):</strong> Varias transacciones pueden mantener un bloqueo compartido que no permite escrituras ",
+    "- Se usa en SELECT ... FOR SHARE para leer datos que no deben cambiar, sin frenar a otros lectores ",
+    "",
+    "<strong>Exclusive lock (write lock):</strong> Solo puede ser retenido por una transacción, excluyendo a otras transacciones ",
+    "- Se usa en INSERT, UPDATE o DELETE para impedir que otra transacción modifique la misma fila antes del commit ",
+    "",
+    "<strong>Intent lock:</strong> Señala en la tabla que una transacción bloqueará filas o páginas, e impide bloqueos de tabla que sean incompatibles ",
+    "- Lo usan motores con bloqueo jerárquico (tabla -> página -> fila) para detectar conflictos rápido "
+  ],
   "optimistic-pessimistic-locking": [
     "- En entornos de alta concurrencia es inevitable que haya conflictos o colisiones, por lo que en las BD se suelen usar 2 estrategias ",
     "",

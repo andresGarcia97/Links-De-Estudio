@@ -561,7 +561,7 @@ export const EJECUCION_REF = new Map<string, Referencia>([
         .addMoreReferences('https://medium.com/@premchandu.in/7-cache-eviction-strategies-you-should-know-0bc4f08fd414')
     ],
     [Keys.EJECUCION_DEAD_LOCKS, new Referencia('https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7288797053613166592-CNce/', 'DeadLocks - Bloqueos', EJECUCION_KEY, 'DeadLocks - Bloqueos', '2025/01/26')
-        .addRelatedItems(Keys.PERSISTENCY_ADVANCED_LOCKING, Keys.PERSISTENCY_DBMS, Keys.PERSISTENCY_DL)
+        .addRelatedItems(Keys.PERSISTENCY_ADVANCED_LOCKING, Keys.PERSISTENCY_DBMS, Keys.PERSISTENCY_DQL_DDL_DML_DCL_TCL)
     ],
     [Keys.EJECUCION_ASINCRONISMO, new Referencia('https://code.likeagirl.io/concurrency-parallelism-async-47312e0be553', 'Asincronismo', EJECUCION_KEY, 'Asincronismo', '2026/03/30')
         .addRelatedItems(Keys.HARDWARE_LAWS_SCALABILITY, Keys.MALAS_PRACTICAS_CALLBACK_HELL, Keys.HARDWARE_IO_BOUND_CPU_BOUND, Keys.POO_INMUTABILITY, Keys.META_ESTRUCTURAS_MAQUINA_ESTADOS)
@@ -1762,7 +1762,10 @@ export const PERSISTENCY_REF = new Map<string, Referencia>([
         .addMoreReferences('https://vladmihalcea.com/sql-join-using/')
     ],
     [Keys.PERSISTENCY_ALGEBRA_RELACIONAL, new Referencia('https://lienzos.uv.mx/Uploads/resources/LenguajeAlgebraRelacional_18e0.pdf', 'Algebra Relacional', PERSISTENCY_KEY, 'Algebra Relacional', '2021/09/16', '2024/06/07')],
-    [Keys.PERSISTENCY_DL, new Referencia('https://www.linkedin.com/posts/brijpandeyji_a-solid-grasp-of-sql-is-crucial-for-anyone-activity-7240803134258782208-ElvO/', 'DQL, DDL, DML, DCL, TCL', PERSISTENCY_KEY, 'DQL, DDL, DML, DCL, TCL', '2024/09/15', '2025/01/26')],
+    [Keys.PERSISTENCY_DQL_DDL_DML_DCL_TCL, new Referencia('https://www.linkedin.com/posts/brijpandeyji_a-solid-grasp-of-sql-is-crucial-for-anyone-activity-7240803134258782208-ElvO/', 'DQL, DDL, DML, DCL, TCL', PERSISTENCY_KEY, 'DQL, DDL, DML, DCL, TCL', '2024/09/15', '2026/12/23')
+        .addRelatedItems(Keys.PERSISTENCY_INTERMEDIATE_DATA_BASE_OBJECTS)
+        .addMoreReferences('https://www.geeksforgeeks.org/sql/sql-ddl-dql-dml-dcl-tcl-commands/')
+    ],
     [Keys.PERSISTENCY_INTEGRITY, new Referencia('https://intelligent-ds.com/blog/what-is-referential-integrity', 'Integridad Referencial', PERSISTENCY_KEY, 'Integridad', '2024/06/09', '2025/06/25')
         .addMoreReferences('https://platzi.com/blog/que-es-ddl-dml-dcl-y-tcl-integridad-referencial/')
     ],
@@ -1870,7 +1873,10 @@ export const PERSISTENCY_ADVANCED_REF = new Map<string, Referencia>([
         .addRelatedItems(Keys.ANALISIS_DATA_OLAP_OLTP, Keys.NUBE_FALACIES_DYSTRIBUTED_SYSTEMS, Keys.HARDWARE_ESCALAMIENTO, Keys.NUBE_PACELC)
         .addMoreReferences('https://www.linkedin.com/pulse/bases-de-datos-sql-vs-nosql-newsql-jos%C3%A9-tello-villalobos/')
     ],
-    [Keys.PERSISTENCY_ADVANCED_LOCKING, new Referencia('https://vladmihalcea.com/optimistic-vs-pessimistic-locking/', 'Bloqueo Optimista & Pesimista', PERSISTENCY_ADVANCED_KEY, 'Bloqueos', '2024/06/17')
+    [Keys.PERSISTENCY_ADVANCED_DATABSE_LOCKING, new Referencia('https://www.linkedin.com/posts/8-types-of-database-locks-and-when-each-share-7533623958294753280-S292/', 'Tipos de Bloqueo', PERSISTENCY_ADVANCED_KEY, 'Tipos de Bloqueo', '2026/12/23')
+        .addRelatedItems(Keys.EJECUCION_DEAD_LOCKS, Keys.FRAMEWORKS_TRANSACTIONAL_I, Keys.FRAMEWORKS_TRANSACTIONAL_II, Keys.ANALISIS_DATA_OLAP_OLTP, Keys.EJECUCION_CONCURRENCY_AND_PARALLELISM, Keys.VERSIONAMIENTO_DATABASE_VERSION_CONTROL, Keys.PERSISTENCY_DQL_DDL_DML_DCL_TCL)
+    ],
+    [Keys.PERSISTENCY_ADVANCED_LOCKING, new Referencia('https://vladmihalcea.com/optimistic-vs-pessimistic-locking/', 'Bloqueo Optimista & Pesimista', PERSISTENCY_ADVANCED_KEY, 'Optimista & Pesimista', '2024/06/17')
         .addRelatedItems(Keys.EJECUCION_DEAD_LOCKS, Keys.FRAMEWORKS_TRANSACTIONAL_I, Keys.FRAMEWORKS_TRANSACTIONAL_II)
         .addMoreReferences('https://www.baeldung.com/jpa-optimistic-locking', 'https://www.baeldung.com/jpa-pessimistic-locking')
     ],
