@@ -184,9 +184,13 @@ export const ANALISIS_REF = new Map<string, Referencia>([
 
 export const SYSTEM_DESIGN_KEY = 'System-Design';
 export const SYSTEM_DESIGN_REF = new Map<string, Referencia>([
-    [Keys.SYSTEM_DESIGN_QUEUES, new Referencia('https://levelup.gitconnected.com/message-queues-in-system-design-0440a1221023', 'Message Queues in System Design', SYSTEM_DESIGN_KEY, 'Message Queues', '2024/09/01', '2025/09/21')
+    [Keys.SYSTEM_DESIGN_QUEUES, new Referencia('https://levelup.gitconnected.com/message-queues-in-system-design-0440a1221023', 'Colas in System Design', SYSTEM_DESIGN_KEY, 'Message Queues', '2024/09/01', '2025/09/21')
         .addRelatedItems(Keys.META_ESTRUCTURAS_ESTRUCTURAS_DATOS_II, Keys.APIS_REST_VS_MESSAGING, Keys.PATRONES_ADVANCED_MESSAGING, Keys.ANALISIS_DATA_BATCH_VS_STREAM, Keys.MICROSERVICES_ADVANCED_IDEMPOTENCY_I)
         .addMoreReferences('https://solace.com/products/event-broker/messaging-patterns-queue-types/', 'https://airbyte.com/data-engineering-resources/rabbitmq-vs-kafka')
+    ],
+    [Keys.SYSTEM_DESIGN_QUEUES_UNBOUNDED, new Referencia('https://dev.to/tpmsh/unbounded-queues-the-silent-killer-of-production-services-4me3', 'Colas ilimitadas', SYSTEM_DESIGN_KEY, 'Unbounded Queues', '2026/12/25')
+        .addRelatedItems(Keys.MICROSERVICES_ADVANCED_PROCESSING_ARCHETYPES, Keys.APIS_LATENCY_THROUGHPUT_BANDWITH, Keys.EJECUCION_PROCESS_AND_THREADS, Keys.MICROSERVICES_PUSH_POLL, Keys.PARADIGMAS_REACTIVO, Keys.MICROSERVICES_ADVANCED_PRODUCER_CONSUMER_PROBLEM, Keys.APIS_HTTP_CODES)
+        .addMoreReferences('https://sre.google/sre-book/addressing-cascading-failures/')
     ],
     [Keys.SYSTEM_DESIGN_CONCEPTS_I, new Referencia('https://www.linkedin.com/posts/brijpandeyji_top-12-system-design-concepts-every-developer-activity-7238729739065069568-h1t6/', 'System Design Concepts I', SYSTEM_DESIGN_KEY, 'System Design Concepts I', '2024/09/29')
         .addMoreReferences('https://medium.com/womenintechnology/28-core-system-design-concepts-explained-through-the-failures-they-prevent-35af0377520f')

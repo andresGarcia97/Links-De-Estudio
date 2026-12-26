@@ -631,6 +631,7 @@ export const ANALISIS_ASYNCHRONUS_WORKFLOW = 'asynchronus-workflow';
 export const ANALISIS_EXCEPTION_DESIGN = 'designExceptions';
 export const ANALISIS_FAIL_FAST_FAIL_SAFE = 'fail-fast-fail-safe';
 export const SYSTEM_DESIGN_QUEUES = 'queueSystemDesign';
+export const SYSTEM_DESIGN_QUEUES_UNBOUNDED = 'queues-unbounded';
 export const SYSTEM_DESIGN_CONCEPTS_I = 'systemDesignConcepts-I';
 export const SYSTEM_DESIGN_CONCEPTS_II = 'systemDesignConcepts-II';
 export const SYSTEM_DESIGN_CONCEPTS_III = 'systemDesignConcepts-III';

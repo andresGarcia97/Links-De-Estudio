@@ -41,6 +41,26 @@
     "&bull; Para mucho trafico use colas no exclusivas y consumidores en competencia para distribuir las cargas de trabajo ",
     "&bull; Para enrutamientos especificos como notificaciones se pueden usar colas particionadas y con prioridades si se necesitan alertas "
   ],
+  "queues-unbounded": [
+    "- Una cola ilimitada es aquella que no fija un máximo de tareas en espera, aunque los recursos que la sostienen son finitos ",
+    "- Se tiene una cantidad cada vez más limitada de procesamiento para atender a esta cola que sigue aceptando más tareas ",
+    "",
+    "- El modelo mental esperado de una cola es:",
+    "&bull; <em>Los hilos están ocupados, las tareas se acumulan, los hilos terminan, la cola se vacía</em> ",
+    "- Pero con una cola saturada o que esta sufriendo por latencia suele ser:",
+    "&bull; <em>Los hilos están ocupados esperando respuestas de la base de datos, las tareas siguen llegando y se acumulan</em>",
+    " <em>la cola crece indefinidamente, la memoria se llena, el recolector de basura no da abasto, todo se bloquea</em>",
+    "",
+    "- El verdadero problema es que estas colas no protegen ante una sobrecarga, y en operación normal ese riesgo pasa desapercibido ",
+    "- Provocan picos de latencia, fallos en cascada, perdida de tareas, incongruencias durante el procesamiento, etc.. ",
+    "",
+    "<strong>Como solucionarlo</strong> ",
+    "&bull; Rechazar e informar del fallo cuando se exceda el limite (503) ",
+    "&bull; Aplicar <em>backpressure</em> señalar al productor que reduzca su ritmo y ralentizar la ingesta antes de saturar al consumidor ",
+    "&bull; Descartar explicitamente mensajes que permitan perdida de datos y sin que se haga de manera silenciosa ",
+    "&bull; Busqueda de cuellos de botellas y mejoras sobre el algoritmo de procesamiento usado ",
+    "&bull; Ajustes de recursos, si este problema sucede con regularidad o bajo cargas consideradas normales "
+  ],
   "systemDesignConcepts-I": [
     "<strong>Colas de mensajes distribuidas:</strong> Habilita la comunicacion asincrona entre componentes ",
     "- Mejora la resiliencia y la escalabilidad de los sistemas, evitando fallos en cascada entre productores y consumidores ",
