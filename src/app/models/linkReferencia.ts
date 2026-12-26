@@ -2279,6 +2279,10 @@ export const MICRO_SERVICES_ADVANCED_REF = new Map<string, Referencia>([
     [Keys.MICROSERVICES_ADVANCED_EVENT_LOSS_DUPLICATION_REPROCESING, new Referencia('https://codefarm0.medium.com/how-to-handle-event-loss-duplicate-events-and-reprocessing-in-event-driven-architecture-70b57dff6a2e', 'Duplicación, Perdida y Reprocesamiento', MICRO_SERVICES_ADVANCED_KEY, 'Manejo de Eventos', '2026/11/07')
         .addRelatedItems(Keys.PERSISTENCY_ADVANCED_CONSISTENCY_EVENTUAL, Keys.ARQUITECTURAS_IMPL_EVENT_DRIVEN, Keys.ANALISIS_DELIVERY_GUARANTEE, Keys.ANALISIS_PROJECTIONS, Keys.COMPILACION_DETERMINISTIC_NON_DETERMINISTIC, Keys.SECURITY_HASHING_ENCRYPTION, Keys.PERSISTENCY_ADVANCED_UPSERT, Keys.MICROSERVICES_PUSH_POLL)
         .addMoreReferences('https://martinfowler.com/eaaDev/EventSourcing.html')
+    ],
+    [Keys.MICROSERVICES_ADVANCED_DURABLE_EXECUTION, new Referencia('https://temporal.io/blog/what-is-durable-execution', 'Ejecución duradera', MICRO_SERVICES_ADVANCED_KEY, 'Durable Execution', '2026/12/26')
+        .addRelatedItems(Keys.PATRONES_ADVANCED_RESILIENCIA, Keys.PATRONES_ADVANCED_PERSISTENCE_PATTERNS, Keys.ARQUITECTURAS_IMPL_EVENT_DRIVEN, Keys.EJECUCION_EXPRESIONES_CRON, Keys.META_ESTRUCTURAS_MAQUINA_ESTADOS, Keys.APIS_IDEMPOTENCIA, Keys.COMPILACION_DETERMINISTIC_NON_DETERMINISTIC)
+        .addMoreReferences('https://temporal.io/blog/what-is-durable-execution')
     ]
 ]);
 

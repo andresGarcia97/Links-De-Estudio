@@ -468,5 +468,27 @@
     "<strong>¿ Que hacer cuando no existe un identificador de eventos ?:</strong> Existen 2 caminos que dependen de las restricciones ",
     "&bull; <strong>Hash:</strong> Generado a partir del contenido que se recibe, con los campos que sean estables ",
     "&bull; <strong>Upsert:</strong> Se pueden actualizar campos especificos segun las condiciones siempre que sea de manera segura "
+  ],
+  "durable-execution": [
+    "- Las tareas de larga duración y los flujos complejos en sistemas distribuidos suelen ser difíciles de gestionar ",
+    "- A menudo implican la gestión de procesos asíncronos y síncronos que involucran algún estado y que deben ser tolerantes a fallos ",
+    "- Gran parte del código se dedica a manejar fallos, más que a la lógica de negocio que realmente se necesita ejecutar ",
+    "",
+    "- La ejecución duradera es un enfoque que guarda el progreso para reanudar tras fallos o interrupciones sin empezar de cero ",
+    "- Permite a los desarrolladores escribir software fiable con menos esfuerzo y centrarse en lo que la aplicación debe lograr ",
+    "- Mediante reintentos automaticos y persistencia del estado, se externalizan aspectos transversales que no son de interes para la tarea en cuestión ",
+    "",
+    "<strong>Principios a considerar</strong>",
+    "&bull; <strong>Ejecución incremental:</strong> Cada paso de una función se ejecuta de forma independiente de los demás, respetando la secuencia ",
+    "&bull; <strong>El tiempo no es un obstáculo:</strong> El flujo puede durar desde milisegundos hasta meses, según los límites de la plataforma ",
+    "&bull; <strong>Persistencia del estado:</strong> Guarda el resultado de cada paso, para garantizar que no se pierda el progreso ",
+    "&bull; <strong>Tolerancia a fallos:</strong> Si un paso falla, se reitenta según su politica, y se reutilizan los resultados previos (pasos completados) ",
+    "&bull; <strong>Idempotencia:</strong> Reintentar un paso no debe duplicar efectos, un reintento puede ejecutar la misma operación más de una vez (cobros, correos, etc.) ",
+    "&bull; <strong>Determinismo:</strong> Al reanudar, el flujo debe seguir el mismo camino ",
+    "",
+    "<strong>Casos de uso</strong>",
+    "- Flujos de trabajo con múltiples pasos ",
+    "- Flujos de trabajo basados en eventos ",
+    "- Flujos de trabajo que contemplan tareas programadas o recurrentes "
   ]
 }
